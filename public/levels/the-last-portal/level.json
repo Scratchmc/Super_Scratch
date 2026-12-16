@@ -1,0 +1,4121 @@
+{
+  "id": "the-last-portal",
+  "version": 1,
+  "name": "THE LAST PORTAL",
+  "difficulty": "Hard",
+  "tutorial": false,
+  "targetTime": 60,
+  "story": "De invasie heeft de aarde verwoest. In een verlaten laboratorium vindt een overlever de sporen van een laatste experiment. Achter een scheve kast vervormt de lucht. Waarheen leidt het zwarte gat?",
+  "goal": "Ontdek de doorgang achter de kast. Vind het serum aan de andere kant.",
+  "instructions": "← → bewegen · Spatie springen · ↑ kast openen of doorgang gebruiken.",
+  "makers": [
+    {
+      "name": "Teun",
+      "avatar": "#7357C8",
+      "avatarAsset": "teun"
+    },
+    {
+      "name": "Daan",
+      "avatar": "#39B9B0",
+      "avatarAsset": "daan"
+    }
+  ],
+  "palette": {
+    "sky": "#15152f",
+    "far": "#22223e",
+    "near": "#464166",
+    "ground": "#262239",
+    "accent": "#79fbea"
+  },
+  "character": {
+    "name": "De overlever",
+    "color": "#bc936f",
+    "visual": {
+      "asset": "survivor",
+      "fit": "native",
+      "offsetX": -6,
+      "offsetY": -11,
+      "animations": {
+        "idle": {
+          "frames": [
+            0
+          ]
+        },
+        "walk": {
+          "frames": [
+            0,
+            1,
+            0,
+            2
+          ],
+          "fps": 10
+        },
+        "jump": {
+          "frames": [
+            3
+          ]
+        },
+        "fall": {
+          "frames": [
+            4
+          ]
+        },
+        "hurt": {
+          "frames": [
+            5
+          ]
+        },
+        "victory": {
+          "frames": [
+            6,
+            7
+          ],
+          "fps": 3
+        }
+      }
+    }
+  },
+  "world": {
+    "width": 15520,
+    "height": 540
+  },
+  "spawn": {
+    "x": 70,
+    "y": 422
+  },
+  "music": {
+    "tempo": 98,
+    "notes": [
+      45,
+      48,
+      52,
+      48,
+      43,
+      47,
+      50,
+      47,
+      40,
+      45,
+      48,
+      45,
+      43,
+      47,
+      52,
+      47
+    ]
+  },
+  "goals": [
+    {
+      "condition": {
+        "type": "keys",
+        "ids": [
+          "serum"
+        ]
+      },
+      "label": "Serum gevonden"
+    }
+  ],
+  "events": [
+    {
+      "id": "warm-room",
+      "when": [
+        {
+          "condition": {
+            "type": "visit",
+            "ids": [
+              "living-room"
+            ]
+          },
+          "label": "Woonkamer bereikt"
+        }
+      ],
+      "actions": [
+        {
+          "type": "music",
+          "tempo": 86,
+          "notes": [
+            60,
+            64,
+            67,
+            72,
+            67,
+            64,
+            62,
+            65,
+            69,
+            67,
+            64,
+            60
+          ]
+        },
+        {
+          "type": "message",
+          "text": "Een woonkamer? Zoek het serum in de laatste kast."
+        }
+      ]
+    },
+    {
+      "id": "serum-discovered",
+      "when": [
+        {
+          "condition": {
+            "type": "keys",
+            "ids": [
+              "serum"
+            ]
+          },
+          "label": "Serum gevonden"
+        }
+      ],
+      "actions": [
+        {
+          "type": "message",
+          "text": "De wereld is nog niet verloren... Breng het serum naar de vlag."
+        }
+      ]
+    }
+  ],
+  "assets": {
+    "survivor": {
+      "src": "assets/the-last-portal/survivor.png",
+      "type": "sheet",
+      "frameWidth": 55,
+      "frameHeight": 43,
+      "frameCount": 8
+    },
+    "heavy": {
+      "src": "assets/the-last-portal/heavy.png",
+      "type": "sheet",
+      "frameWidth": 56,
+      "frameHeight": 39,
+      "frameCount": 4
+    },
+    "scout": {
+      "src": "assets/the-last-portal/scout.png",
+      "type": "sheet",
+      "frameWidth": 56,
+      "frameHeight": 35,
+      "frameCount": 4
+    },
+    "wardrobe": {
+      "src": "assets/the-last-portal/wardrobe.png",
+      "type": "sheet",
+      "frameWidth": 73,
+      "frameHeight": 96,
+      "frameCount": 2
+    },
+    "vortex": {
+      "src": "assets/the-last-portal/vortex.png",
+      "type": "sheet",
+      "frameWidth": 112,
+      "frameHeight": 112,
+      "frameCount": 12
+    },
+    "serum": {
+      "src": "assets/the-last-portal/serum.png",
+      "type": "image"
+    },
+    "flag": {
+      "src": "assets/the-last-portal/flag.png",
+      "type": "image"
+    },
+    "finish": {
+      "src": "assets/the-last-portal/finish.png",
+      "type": "image"
+    },
+    "tile": {
+      "src": "assets/the-last-portal/tile.png",
+      "type": "image"
+    },
+    "wood": {
+      "src": "assets/the-last-portal/wood.png",
+      "type": "image"
+    },
+    "acid": {
+      "src": "assets/the-last-portal/acid.png",
+      "type": "sheet",
+      "frameWidth": 80,
+      "frameHeight": 25,
+      "frameCount": 4
+    },
+    "tank": {
+      "src": "assets/the-last-portal/tank.png",
+      "type": "sheet",
+      "frameWidth": 52,
+      "frameHeight": 91,
+      "frameCount": 4
+    },
+    "terminal": {
+      "src": "assets/the-last-portal/terminal.png",
+      "type": "sheet",
+      "frameWidth": 67,
+      "frameHeight": 65,
+      "frameCount": 4
+    },
+    "debris": {
+      "src": "assets/the-last-portal/debris.png",
+      "type": "sheet",
+      "frameWidth": 24,
+      "frameHeight": 24,
+      "frameCount": 4
+    },
+    "alarm": {
+      "src": "assets/the-last-portal/alarm.png",
+      "type": "sheet",
+      "frameWidth": 44,
+      "frameHeight": 22,
+      "frameCount": 4
+    },
+    "sofa": {
+      "src": "assets/the-last-portal/sofa.png",
+      "type": "image"
+    },
+    "tv": {
+      "src": "assets/the-last-portal/tv.png",
+      "type": "sheet",
+      "frameWidth": 90,
+      "frameHeight": 72,
+      "frameCount": 4
+    },
+    "plant": {
+      "src": "assets/the-last-portal/plant.png",
+      "type": "sheet",
+      "frameWidth": 56,
+      "frameHeight": 67,
+      "frameCount": 8
+    },
+    "bookcase": {
+      "src": "assets/the-last-portal/bookcase.png",
+      "type": "image"
+    },
+    "table": {
+      "src": "assets/the-last-portal/table.png",
+      "type": "image"
+    },
+    "skyline": {
+      "src": "assets/the-last-portal/skyline.png",
+      "type": "image"
+    },
+    "labwall": {
+      "src": "assets/the-last-portal/labwall.png",
+      "type": "image"
+    },
+    "roomwall": {
+      "src": "assets/the-last-portal/roomwall.png",
+      "type": "image"
+    },
+    "riftwall": {
+      "src": "assets/the-last-portal/riftwall.png",
+      "type": "image"
+    },
+    "cables": {
+      "src": "assets/the-last-portal/cables.png",
+      "type": "image"
+    },
+    "teun": {
+      "src": "assets/the-last-portal/teun.png",
+      "type": "image"
+    },
+    "daan": {
+      "src": "assets/the-last-portal/daan.png",
+      "type": "image"
+    },
+    "cover": {
+      "src": "assets/the-last-portal/cover.png",
+      "type": "image"
+    },
+    "ending": {
+      "src": "assets/the-last-portal/ending.png",
+      "type": "image"
+    },
+    "transfer": {
+      "type": "audio",
+      "src": "assets/the-last-portal/transfer.wav"
+    },
+    "alien-hit": {
+      "type": "audio",
+      "src": "assets/the-last-portal/alien-hit.wav"
+    },
+    "hope": {
+      "type": "audio",
+      "src": "assets/the-last-portal/hope.wav"
+    },
+    "illustrated-cover": {
+      "type": "image",
+      "src": "assets/the-last-portal/illustrated-cover.png"
+    }
+  },
+  "background": {
+    "layers": [
+      {
+        "id": "ruined-city",
+        "visual": {
+          "asset": "skyline"
+        },
+        "width": 960,
+        "height": 540,
+        "parallax": 0.36
+      },
+      {
+        "id": "labwall-0",
+        "x": 0,
+        "width": 1920,
+        "height": 540,
+        "visual": {
+          "asset": "labwall",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": false
+      },
+      {
+        "id": "labwall-1920",
+        "x": 1920,
+        "width": 1920,
+        "height": 540,
+        "visual": {
+          "asset": "labwall",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": false
+      },
+      {
+        "id": "labwall-3840",
+        "x": 3840,
+        "width": 1920,
+        "height": 540,
+        "visual": {
+          "asset": "labwall",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": false
+      },
+      {
+        "id": "labwall-5760",
+        "x": 5760,
+        "width": 1920,
+        "height": 540,
+        "visual": {
+          "asset": "labwall",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": false
+      },
+      {
+        "id": "labwall-7680",
+        "x": 7680,
+        "width": 630,
+        "height": 540,
+        "visual": {
+          "asset": "labwall",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": false
+      },
+      {
+        "id": "riftwall-8310",
+        "x": 8310,
+        "width": 1920,
+        "height": 540,
+        "visual": {
+          "asset": "riftwall",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": false
+      },
+      {
+        "id": "riftwall-10230",
+        "x": 10230,
+        "width": 250,
+        "height": 540,
+        "visual": {
+          "asset": "riftwall",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": false
+      },
+      {
+        "id": "roomwall-10480",
+        "x": 10480,
+        "width": 1920,
+        "height": 540,
+        "visual": {
+          "asset": "roomwall",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": false
+      },
+      {
+        "id": "roomwall-12400",
+        "x": 12400,
+        "width": 1920,
+        "height": 540,
+        "visual": {
+          "asset": "roomwall",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": false
+      },
+      {
+        "id": "roomwall-14320",
+        "x": 14320,
+        "width": 1200,
+        "height": 540,
+        "visual": {
+          "asset": "roomwall",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": false
+      },
+      {
+        "id": "cables-0",
+        "x": 0,
+        "width": 1920,
+        "height": 540,
+        "visual": {
+          "asset": "cables",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": true
+      },
+      {
+        "id": "cables-1920",
+        "x": 1920,
+        "width": 1920,
+        "height": 540,
+        "visual": {
+          "asset": "cables",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": true
+      },
+      {
+        "id": "cables-3840",
+        "x": 3840,
+        "width": 1920,
+        "height": 540,
+        "visual": {
+          "asset": "cables",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": true
+      },
+      {
+        "id": "cables-5760",
+        "x": 5760,
+        "width": 1920,
+        "height": 540,
+        "visual": {
+          "asset": "cables",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": true
+      },
+      {
+        "id": "cables-7680",
+        "x": 7680,
+        "width": 590,
+        "height": 540,
+        "visual": {
+          "asset": "cables",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": true
+      }
+    ]
+  },
+  "presentation": {
+    "card": "illustrated-cover",
+    "story": "illustrated-cover",
+    "completion": "ending"
+  },
+  "objects": [
+    {
+      "id": "lab-floor-0",
+      "kind": "ground",
+      "x": 0,
+      "y": 452,
+      "w": 690,
+      "h": 74,
+      "visual": {
+        "asset": "tile",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "lab-acid-0",
+      "kind": "lava",
+      "x": 690,
+      "y": 516,
+      "w": 132,
+      "h": 22,
+      "visual": {
+        "asset": "acid",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "lab-lift-0",
+      "kind": "movingY",
+      "x": 730,
+      "y": 414,
+      "w": 62,
+      "h": 18,
+      "range": 17,
+      "speed": 30,
+      "visual": {
+        "asset": "tile"
+      }
+    },
+    {
+      "id": "lab-floor-1",
+      "kind": "ground",
+      "x": 822,
+      "y": 452,
+      "w": 768,
+      "h": 74,
+      "visual": {
+        "asset": "tile",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "lab-acid-1",
+      "kind": "lava",
+      "x": 1590,
+      "y": 516,
+      "w": 132,
+      "h": 22,
+      "visual": {
+        "asset": "acid",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "lab-lift-1",
+      "kind": "movingX",
+      "x": 1633,
+      "y": 416,
+      "w": 58,
+      "h": 18,
+      "range": 19,
+      "speed": 40,
+      "visual": {
+        "asset": "tile"
+      }
+    },
+    {
+      "id": "lab-floor-2",
+      "kind": "ground",
+      "x": 1722,
+      "y": 452,
+      "w": 748,
+      "h": 74,
+      "visual": {
+        "asset": "tile",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "lab-acid-2",
+      "kind": "lava",
+      "x": 2470,
+      "y": 516,
+      "w": 132,
+      "h": 22,
+      "visual": {
+        "asset": "acid",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "lab-lift-2",
+      "kind": "movingY",
+      "x": 2510,
+      "y": 414,
+      "w": 62,
+      "h": 18,
+      "range": 17,
+      "speed": 30,
+      "visual": {
+        "asset": "tile"
+      }
+    },
+    {
+      "id": "lab-floor-3",
+      "kind": "ground",
+      "x": 2602,
+      "y": 452,
+      "w": 678,
+      "h": 74,
+      "visual": {
+        "asset": "tile",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "lab-acid-3",
+      "kind": "lava",
+      "x": 3280,
+      "y": 516,
+      "w": 132,
+      "h": 22,
+      "visual": {
+        "asset": "acid",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "lab-lift-3",
+      "kind": "movingX",
+      "x": 3323,
+      "y": 416,
+      "w": 58,
+      "h": 18,
+      "range": 19,
+      "speed": 40,
+      "visual": {
+        "asset": "tile"
+      }
+    },
+    {
+      "id": "lab-floor-4",
+      "kind": "ground",
+      "x": 3412,
+      "y": 452,
+      "w": 738,
+      "h": 74,
+      "visual": {
+        "asset": "tile",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "lab-acid-4",
+      "kind": "lava",
+      "x": 4150,
+      "y": 516,
+      "w": 132,
+      "h": 22,
+      "visual": {
+        "asset": "acid",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "lab-lift-4",
+      "kind": "movingY",
+      "x": 4190,
+      "y": 414,
+      "w": 62,
+      "h": 18,
+      "range": 17,
+      "speed": 30,
+      "visual": {
+        "asset": "tile"
+      }
+    },
+    {
+      "id": "lab-floor-5",
+      "kind": "ground",
+      "x": 4282,
+      "y": 452,
+      "w": 768,
+      "h": 74,
+      "visual": {
+        "asset": "tile",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "lab-acid-5",
+      "kind": "lava",
+      "x": 5050,
+      "y": 516,
+      "w": 132,
+      "h": 22,
+      "visual": {
+        "asset": "acid",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "lab-lift-5",
+      "kind": "movingX",
+      "x": 5093,
+      "y": 416,
+      "w": 58,
+      "h": 18,
+      "range": 19,
+      "speed": 40,
+      "visual": {
+        "asset": "tile"
+      }
+    },
+    {
+      "id": "lab-floor-6",
+      "kind": "ground",
+      "x": 5182,
+      "y": 452,
+      "w": 658,
+      "h": 74,
+      "visual": {
+        "asset": "tile",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "lab-acid-6",
+      "kind": "lava",
+      "x": 5840,
+      "y": 516,
+      "w": 132,
+      "h": 22,
+      "visual": {
+        "asset": "acid",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "lab-lift-6",
+      "kind": "movingY",
+      "x": 5880,
+      "y": 414,
+      "w": 62,
+      "h": 18,
+      "range": 17,
+      "speed": 30,
+      "visual": {
+        "asset": "tile"
+      }
+    },
+    {
+      "id": "lab-floor-7",
+      "kind": "ground",
+      "x": 5972,
+      "y": 452,
+      "w": 628,
+      "h": 74,
+      "visual": {
+        "asset": "tile",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "lab-acid-7",
+      "kind": "lava",
+      "x": 6600,
+      "y": 516,
+      "w": 132,
+      "h": 22,
+      "visual": {
+        "asset": "acid",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "lab-lift-7",
+      "kind": "movingX",
+      "x": 6643,
+      "y": 416,
+      "w": 58,
+      "h": 18,
+      "range": 19,
+      "speed": 40,
+      "visual": {
+        "asset": "tile"
+      }
+    },
+    {
+      "id": "lab-floor-8",
+      "kind": "ground",
+      "x": 6732,
+      "y": 452,
+      "w": 548,
+      "h": 74,
+      "visual": {
+        "asset": "tile",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "lab-acid-8",
+      "kind": "lava",
+      "x": 7280,
+      "y": 516,
+      "w": 132,
+      "h": 22,
+      "visual": {
+        "asset": "acid",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "lab-lift-8",
+      "kind": "movingY",
+      "x": 7320,
+      "y": 414,
+      "w": 62,
+      "h": 18,
+      "range": 17,
+      "speed": 30,
+      "visual": {
+        "asset": "tile"
+      }
+    },
+    {
+      "id": "lab-floor-end",
+      "kind": "ground",
+      "x": 7412,
+      "y": 452,
+      "w": 738,
+      "h": 74,
+      "visual": {
+        "asset": "tile",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "rift-floor-0",
+      "kind": "ground",
+      "x": 8350,
+      "y": 452,
+      "w": 520,
+      "h": 74,
+      "visual": {
+        "asset": "tile",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "rift-acid-0",
+      "kind": "lava",
+      "x": 8870,
+      "y": 516,
+      "w": 132,
+      "h": 22,
+      "visual": {
+        "asset": "acid",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "rift-lift-0",
+      "kind": "movingY",
+      "x": 8910,
+      "y": 414,
+      "w": 62,
+      "h": 18,
+      "range": 17,
+      "speed": 30,
+      "visual": {
+        "asset": "tile"
+      }
+    },
+    {
+      "id": "rift-floor-1",
+      "kind": "ground",
+      "x": 9002,
+      "y": 452,
+      "w": 558,
+      "h": 74,
+      "visual": {
+        "asset": "tile",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "rift-acid-1",
+      "kind": "lava",
+      "x": 9560,
+      "y": 516,
+      "w": 132,
+      "h": 22,
+      "visual": {
+        "asset": "acid",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "rift-lift-1",
+      "kind": "movingX",
+      "x": 9603,
+      "y": 416,
+      "w": 58,
+      "h": 18,
+      "range": 19,
+      "speed": 40,
+      "visual": {
+        "asset": "tile"
+      }
+    },
+    {
+      "id": "rift-floor-end",
+      "kind": "ground",
+      "x": 9692,
+      "y": 452,
+      "w": 708,
+      "h": 74,
+      "visual": {
+        "asset": "tile",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "room-floor-0",
+      "kind": "ground",
+      "x": 10600,
+      "y": 452,
+      "w": 940,
+      "h": 74,
+      "visual": {
+        "asset": "wood",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "room-lift-0",
+      "kind": "movingY",
+      "x": 11580,
+      "y": 414,
+      "w": 62,
+      "h": 18,
+      "range": 17,
+      "speed": 30,
+      "visual": {
+        "asset": "wood"
+      }
+    },
+    {
+      "id": "room-floor-1",
+      "kind": "ground",
+      "x": 11672,
+      "y": 452,
+      "w": 968,
+      "h": 74,
+      "visual": {
+        "asset": "wood",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "room-lift-1",
+      "kind": "movingX",
+      "x": 12683,
+      "y": 416,
+      "w": 58,
+      "h": 18,
+      "range": 19,
+      "speed": 40,
+      "visual": {
+        "asset": "wood"
+      }
+    },
+    {
+      "id": "room-floor-2",
+      "kind": "ground",
+      "x": 12772,
+      "y": 452,
+      "w": 868,
+      "h": 74,
+      "visual": {
+        "asset": "wood",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "room-lift-2",
+      "kind": "movingY",
+      "x": 13680,
+      "y": 414,
+      "w": 62,
+      "h": 18,
+      "range": 17,
+      "speed": 30,
+      "visual": {
+        "asset": "wood"
+      }
+    },
+    {
+      "id": "room-floor-3",
+      "kind": "ground",
+      "x": 13772,
+      "y": 452,
+      "w": 628,
+      "h": 74,
+      "visual": {
+        "asset": "wood",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "room-lift-3",
+      "kind": "movingX",
+      "x": 14443,
+      "y": 416,
+      "w": 58,
+      "h": 18,
+      "range": 19,
+      "speed": 40,
+      "visual": {
+        "asset": "wood"
+      }
+    },
+    {
+      "id": "room-floor-end",
+      "kind": "ground",
+      "x": 14532,
+      "y": 452,
+      "w": 988,
+      "h": 74,
+      "visual": {
+        "asset": "wood",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "step-0",
+      "kind": "platform",
+      "x": 1210,
+      "y": 387,
+      "w": 118,
+      "h": 20,
+      "visual": {
+        "asset": "tile"
+      }
+    },
+    {
+      "id": "high-coin-0",
+      "kind": "coin",
+      "x": 1270,
+      "y": 350,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "step-1",
+      "kind": "platform",
+      "x": 2130,
+      "y": 380,
+      "w": 118,
+      "h": 20,
+      "visual": {
+        "asset": "tile"
+      }
+    },
+    {
+      "id": "high-coin-1",
+      "kind": "coin",
+      "x": 2190,
+      "y": 343,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "step-2",
+      "kind": "platform",
+      "x": 2860,
+      "y": 373,
+      "w": 118,
+      "h": 20,
+      "visual": {
+        "asset": "tile"
+      }
+    },
+    {
+      "id": "high-coin-2",
+      "kind": "coin",
+      "x": 2920,
+      "y": 336,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "step-3",
+      "kind": "platform",
+      "x": 3660,
+      "y": 387,
+      "w": 118,
+      "h": 20,
+      "visual": {
+        "asset": "tile"
+      }
+    },
+    {
+      "id": "high-coin-3",
+      "kind": "coin",
+      "x": 3720,
+      "y": 350,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "step-4",
+      "kind": "platform",
+      "x": 4620,
+      "y": 380,
+      "w": 118,
+      "h": 20,
+      "visual": {
+        "asset": "tile"
+      }
+    },
+    {
+      "id": "high-coin-4",
+      "kind": "coin",
+      "x": 4680,
+      "y": 343,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "step-5",
+      "kind": "platform",
+      "x": 5520,
+      "y": 373,
+      "w": 118,
+      "h": 20,
+      "visual": {
+        "asset": "tile"
+      }
+    },
+    {
+      "id": "high-coin-5",
+      "kind": "coin",
+      "x": 5580,
+      "y": 336,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "step-6",
+      "kind": "platform",
+      "x": 6240,
+      "y": 387,
+      "w": 118,
+      "h": 20,
+      "visual": {
+        "asset": "tile"
+      }
+    },
+    {
+      "id": "high-coin-6",
+      "kind": "coin",
+      "x": 6300,
+      "y": 350,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "step-7",
+      "kind": "platform",
+      "x": 7030,
+      "y": 380,
+      "w": 118,
+      "h": 20,
+      "visual": {
+        "asset": "tile"
+      }
+    },
+    {
+      "id": "high-coin-7",
+      "kind": "coin",
+      "x": 7090,
+      "y": 343,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "step-8",
+      "kind": "platform",
+      "x": 7690,
+      "y": 373,
+      "w": 118,
+      "h": 20,
+      "visual": {
+        "asset": "tile"
+      }
+    },
+    {
+      "id": "high-coin-8",
+      "kind": "coin",
+      "x": 7750,
+      "y": 336,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "step-9",
+      "kind": "platform",
+      "x": 8560,
+      "y": 387,
+      "w": 118,
+      "h": 20,
+      "visual": {
+        "asset": "tile"
+      }
+    },
+    {
+      "id": "high-coin-9",
+      "kind": "coin",
+      "x": 8620,
+      "y": 350,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "step-10",
+      "kind": "platform",
+      "x": 9270,
+      "y": 380,
+      "w": 118,
+      "h": 20,
+      "visual": {
+        "asset": "tile"
+      }
+    },
+    {
+      "id": "high-coin-10",
+      "kind": "coin",
+      "x": 9330,
+      "y": 343,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "step-11",
+      "kind": "platform",
+      "x": 9860,
+      "y": 373,
+      "w": 118,
+      "h": 20,
+      "visual": {
+        "asset": "tile"
+      }
+    },
+    {
+      "id": "high-coin-11",
+      "kind": "coin",
+      "x": 9920,
+      "y": 336,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "step-12",
+      "kind": "platform",
+      "x": 11180,
+      "y": 387,
+      "w": 118,
+      "h": 20,
+      "visual": {
+        "asset": "wood"
+      }
+    },
+    {
+      "id": "high-coin-12",
+      "kind": "coin",
+      "x": 11240,
+      "y": 350,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "step-13",
+      "kind": "platform",
+      "x": 12280,
+      "y": 380,
+      "w": 118,
+      "h": 20,
+      "visual": {
+        "asset": "wood"
+      }
+    },
+    {
+      "id": "high-coin-13",
+      "kind": "coin",
+      "x": 12340,
+      "y": 343,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "step-14",
+      "kind": "platform",
+      "x": 13330,
+      "y": 373,
+      "w": 118,
+      "h": 20,
+      "visual": {
+        "asset": "wood"
+      }
+    },
+    {
+      "id": "high-coin-14",
+      "kind": "coin",
+      "x": 13390,
+      "y": 336,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "step-15",
+      "kind": "platform",
+      "x": 14210,
+      "y": 387,
+      "w": 118,
+      "h": 20,
+      "visual": {
+        "asset": "wood"
+      }
+    },
+    {
+      "id": "high-coin-15",
+      "kind": "coin",
+      "x": 14270,
+      "y": 350,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "step-16",
+      "kind": "platform",
+      "x": 14890,
+      "y": 380,
+      "w": 118,
+      "h": 20,
+      "visual": {
+        "asset": "wood"
+      }
+    },
+    {
+      "id": "high-coin-16",
+      "kind": "coin",
+      "x": 14950,
+      "y": 343,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "alien-0",
+      "kind": "enemy",
+      "x": 1740,
+      "y": 404,
+      "w": 76,
+      "h": 48,
+      "visual": {
+        "asset": "heavy",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      },
+      "enemy": {
+        "name": "Biomechanische wachter",
+        "behavior": {
+          "move": "patrol",
+          "range": 40,
+          "speed": 36
+        }
+      }
+    },
+    {
+      "id": "alien-1",
+      "kind": "enemy",
+      "x": 2700,
+      "y": 423,
+      "w": 47,
+      "h": 29,
+      "visual": {
+        "asset": "scout",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      },
+      "enemy": {
+        "name": "Verkenner",
+        "behavior": {
+          "move": "patrol",
+          "range": 40,
+          "speed": 84
+        }
+      }
+    },
+    {
+      "id": "alien-2",
+      "kind": "enemy",
+      "x": 3120,
+      "y": 404,
+      "w": 76,
+      "h": 48,
+      "visual": {
+        "asset": "heavy",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      },
+      "enemy": {
+        "name": "Biomechanische wachter",
+        "behavior": {
+          "move": "patrol",
+          "range": 40,
+          "speed": 36
+        }
+      }
+    },
+    {
+      "id": "alien-3",
+      "kind": "enemy",
+      "x": 3560,
+      "y": 423,
+      "w": 47,
+      "h": 29,
+      "visual": {
+        "asset": "scout",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      },
+      "enemy": {
+        "name": "Verkenner",
+        "behavior": {
+          "move": "patrol",
+          "range": 40,
+          "speed": 84
+        }
+      }
+    },
+    {
+      "id": "alien-4",
+      "kind": "enemy",
+      "x": 3950,
+      "y": 404,
+      "w": 76,
+      "h": 48,
+      "visual": {
+        "asset": "heavy",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      },
+      "enemy": {
+        "name": "Biomechanische wachter",
+        "behavior": {
+          "move": "patrol",
+          "range": 40,
+          "speed": 36
+        }
+      }
+    },
+    {
+      "id": "alien-5",
+      "kind": "enemy",
+      "x": 4450,
+      "y": 423,
+      "w": 47,
+      "h": 29,
+      "visual": {
+        "asset": "scout",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      },
+      "enemy": {
+        "name": "Verkenner",
+        "behavior": {
+          "move": "patrol",
+          "range": 40,
+          "speed": 84
+        }
+      }
+    },
+    {
+      "id": "alien-6",
+      "kind": "enemy",
+      "x": 4780,
+      "y": 404,
+      "w": 76,
+      "h": 48,
+      "visual": {
+        "asset": "heavy",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      },
+      "enemy": {
+        "name": "Biomechanische wachter",
+        "behavior": {
+          "move": "patrol",
+          "range": 40,
+          "speed": 36
+        }
+      }
+    },
+    {
+      "id": "alien-7",
+      "kind": "enemy",
+      "x": 5360,
+      "y": 423,
+      "w": 47,
+      "h": 29,
+      "visual": {
+        "asset": "scout",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      },
+      "enemy": {
+        "name": "Verkenner",
+        "behavior": {
+          "move": "patrol",
+          "range": 40,
+          "speed": 84
+        }
+      }
+    },
+    {
+      "id": "lab-checkpoint",
+      "kind": "checkpoint",
+      "x": 5600,
+      "y": 380,
+      "w": 95,
+      "h": 72,
+      "visual": {
+        "asset": "flag",
+        "fit": "native",
+        "offsetY": 9
+      },
+      "respawn": {
+        "x": 5652,
+        "y": 422
+      }
+    },
+    {
+      "id": "room-checkpoint",
+      "kind": "checkpoint",
+      "x": 10640,
+      "y": 380,
+      "w": 95,
+      "h": 72,
+      "visual": {
+        "asset": "flag",
+        "fit": "native",
+        "offsetY": 9
+      },
+      "respawn": {
+        "x": 10692,
+        "y": 422
+      }
+    },
+    {
+      "id": "lab-prop-0",
+      "kind": "decoration",
+      "x": 165,
+      "y": 315,
+      "w": 67,
+      "h": 105,
+      "visual": {
+        "asset": "terminal",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "alarm-0",
+      "kind": "decoration",
+      "x": 232,
+      "y": 137,
+      "w": 55,
+      "h": 26,
+      "visual": {
+        "asset": "alarm",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 3
+          }
+        }
+      }
+    },
+    {
+      "id": "lab-coin-0",
+      "kind": "coin",
+      "x": 270,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "lab-prop-1",
+      "kind": "decoration",
+      "x": 430,
+      "y": 297,
+      "w": 105,
+      "h": 125,
+      "visual": {
+        "asset": "tank",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lab-coin-1",
+      "kind": "coin",
+      "x": 535,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "lab-prop-2",
+      "kind": "decoration",
+      "x": 695,
+      "y": 279,
+      "w": 67,
+      "h": 105,
+      "visual": {
+        "asset": "terminal",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lab-coin-2",
+      "kind": "coin",
+      "x": 800,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "lab-prop-3",
+      "kind": "decoration",
+      "x": 960,
+      "y": 315,
+      "w": 105,
+      "h": 125,
+      "visual": {
+        "asset": "tank",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "alarm-3",
+      "kind": "decoration",
+      "x": 1027,
+      "y": 137,
+      "w": 55,
+      "h": 26,
+      "visual": {
+        "asset": "alarm",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 3
+          }
+        }
+      }
+    },
+    {
+      "id": "lab-coin-3",
+      "kind": "coin",
+      "x": 1065,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "lab-prop-4",
+      "kind": "decoration",
+      "x": 1225,
+      "y": 297,
+      "w": 67,
+      "h": 105,
+      "visual": {
+        "asset": "terminal",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lab-coin-4",
+      "kind": "coin",
+      "x": 1330,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "lab-prop-5",
+      "kind": "decoration",
+      "x": 1490,
+      "y": 279,
+      "w": 105,
+      "h": 125,
+      "visual": {
+        "asset": "tank",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lab-coin-5",
+      "kind": "coin",
+      "x": 1595,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "lab-prop-6",
+      "kind": "decoration",
+      "x": 1755,
+      "y": 315,
+      "w": 67,
+      "h": 105,
+      "visual": {
+        "asset": "terminal",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "alarm-6",
+      "kind": "decoration",
+      "x": 1822,
+      "y": 137,
+      "w": 55,
+      "h": 26,
+      "visual": {
+        "asset": "alarm",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 3
+          }
+        }
+      }
+    },
+    {
+      "id": "lab-coin-6",
+      "kind": "coin",
+      "x": 1860,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "lab-prop-7",
+      "kind": "decoration",
+      "x": 2020,
+      "y": 297,
+      "w": 105,
+      "h": 125,
+      "visual": {
+        "asset": "tank",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lab-coin-7",
+      "kind": "coin",
+      "x": 2125,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "lab-prop-8",
+      "kind": "decoration",
+      "x": 2285,
+      "y": 279,
+      "w": 67,
+      "h": 105,
+      "visual": {
+        "asset": "terminal",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lab-coin-8",
+      "kind": "coin",
+      "x": 2390,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "lab-prop-9",
+      "kind": "decoration",
+      "x": 2550,
+      "y": 315,
+      "w": 105,
+      "h": 125,
+      "visual": {
+        "asset": "tank",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "alarm-9",
+      "kind": "decoration",
+      "x": 2617,
+      "y": 137,
+      "w": 55,
+      "h": 26,
+      "visual": {
+        "asset": "alarm",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 3
+          }
+        }
+      }
+    },
+    {
+      "id": "lab-coin-9",
+      "kind": "coin",
+      "x": 2655,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "lab-prop-10",
+      "kind": "decoration",
+      "x": 2815,
+      "y": 297,
+      "w": 67,
+      "h": 105,
+      "visual": {
+        "asset": "terminal",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lab-coin-10",
+      "kind": "coin",
+      "x": 2920,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "lab-prop-11",
+      "kind": "decoration",
+      "x": 3080,
+      "y": 279,
+      "w": 105,
+      "h": 125,
+      "visual": {
+        "asset": "tank",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lab-coin-11",
+      "kind": "coin",
+      "x": 3185,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "lab-prop-12",
+      "kind": "decoration",
+      "x": 3345,
+      "y": 315,
+      "w": 67,
+      "h": 105,
+      "visual": {
+        "asset": "terminal",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "alarm-12",
+      "kind": "decoration",
+      "x": 3412,
+      "y": 137,
+      "w": 55,
+      "h": 26,
+      "visual": {
+        "asset": "alarm",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 3
+          }
+        }
+      }
+    },
+    {
+      "id": "lab-coin-12",
+      "kind": "coin",
+      "x": 3450,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "lab-prop-13",
+      "kind": "decoration",
+      "x": 3610,
+      "y": 297,
+      "w": 105,
+      "h": 125,
+      "visual": {
+        "asset": "tank",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lab-coin-13",
+      "kind": "coin",
+      "x": 3715,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "lab-prop-14",
+      "kind": "decoration",
+      "x": 3875,
+      "y": 279,
+      "w": 67,
+      "h": 105,
+      "visual": {
+        "asset": "terminal",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lab-coin-14",
+      "kind": "coin",
+      "x": 3980,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "lab-prop-15",
+      "kind": "decoration",
+      "x": 4140,
+      "y": 315,
+      "w": 105,
+      "h": 125,
+      "visual": {
+        "asset": "tank",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "alarm-15",
+      "kind": "decoration",
+      "x": 4207,
+      "y": 137,
+      "w": 55,
+      "h": 26,
+      "visual": {
+        "asset": "alarm",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 3
+          }
+        }
+      }
+    },
+    {
+      "id": "lab-coin-15",
+      "kind": "coin",
+      "x": 4245,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "lab-prop-16",
+      "kind": "decoration",
+      "x": 4405,
+      "y": 297,
+      "w": 67,
+      "h": 105,
+      "visual": {
+        "asset": "terminal",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lab-coin-16",
+      "kind": "coin",
+      "x": 4510,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "lab-prop-17",
+      "kind": "decoration",
+      "x": 4670,
+      "y": 279,
+      "w": 105,
+      "h": 125,
+      "visual": {
+        "asset": "tank",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lab-coin-17",
+      "kind": "coin",
+      "x": 4775,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "lab-prop-18",
+      "kind": "decoration",
+      "x": 4935,
+      "y": 315,
+      "w": 67,
+      "h": 105,
+      "visual": {
+        "asset": "terminal",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "alarm-18",
+      "kind": "decoration",
+      "x": 5002,
+      "y": 137,
+      "w": 55,
+      "h": 26,
+      "visual": {
+        "asset": "alarm",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 3
+          }
+        }
+      }
+    },
+    {
+      "id": "lab-coin-18",
+      "kind": "coin",
+      "x": 5040,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "lab-prop-19",
+      "kind": "decoration",
+      "x": 5200,
+      "y": 297,
+      "w": 105,
+      "h": 125,
+      "visual": {
+        "asset": "tank",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lab-coin-19",
+      "kind": "coin",
+      "x": 5305,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "lab-prop-20",
+      "kind": "decoration",
+      "x": 5465,
+      "y": 279,
+      "w": 67,
+      "h": 105,
+      "visual": {
+        "asset": "terminal",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lab-coin-20",
+      "kind": "coin",
+      "x": 5570,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "lab-prop-21",
+      "kind": "decoration",
+      "x": 5730,
+      "y": 315,
+      "w": 105,
+      "h": 125,
+      "visual": {
+        "asset": "tank",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "alarm-21",
+      "kind": "decoration",
+      "x": 5797,
+      "y": 137,
+      "w": 55,
+      "h": 26,
+      "visual": {
+        "asset": "alarm",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 3
+          }
+        }
+      }
+    },
+    {
+      "id": "lab-coin-21",
+      "kind": "coin",
+      "x": 5835,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "lab-prop-22",
+      "kind": "decoration",
+      "x": 5995,
+      "y": 297,
+      "w": 67,
+      "h": 105,
+      "visual": {
+        "asset": "terminal",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lab-coin-22",
+      "kind": "coin",
+      "x": 6100,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "lab-prop-23",
+      "kind": "decoration",
+      "x": 6260,
+      "y": 279,
+      "w": 105,
+      "h": 125,
+      "visual": {
+        "asset": "tank",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lab-coin-23",
+      "kind": "coin",
+      "x": 6365,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "lab-prop-24",
+      "kind": "decoration",
+      "x": 6525,
+      "y": 315,
+      "w": 67,
+      "h": 105,
+      "visual": {
+        "asset": "terminal",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "alarm-24",
+      "kind": "decoration",
+      "x": 6592,
+      "y": 137,
+      "w": 55,
+      "h": 26,
+      "visual": {
+        "asset": "alarm",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 3
+          }
+        }
+      }
+    },
+    {
+      "id": "lab-coin-24",
+      "kind": "coin",
+      "x": 6630,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "lab-prop-25",
+      "kind": "decoration",
+      "x": 6790,
+      "y": 297,
+      "w": 105,
+      "h": 125,
+      "visual": {
+        "asset": "tank",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lab-coin-25",
+      "kind": "coin",
+      "x": 6895,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "lab-prop-26",
+      "kind": "decoration",
+      "x": 7055,
+      "y": 279,
+      "w": 67,
+      "h": 105,
+      "visual": {
+        "asset": "terminal",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lab-coin-26",
+      "kind": "coin",
+      "x": 7160,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "lab-prop-27",
+      "kind": "decoration",
+      "x": 7320,
+      "y": 315,
+      "w": 105,
+      "h": 125,
+      "visual": {
+        "asset": "tank",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "alarm-27",
+      "kind": "decoration",
+      "x": 7387,
+      "y": 137,
+      "w": 55,
+      "h": 26,
+      "visual": {
+        "asset": "alarm",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 3
+          }
+        }
+      }
+    },
+    {
+      "id": "lab-coin-27",
+      "kind": "coin",
+      "x": 7425,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "lab-prop-28",
+      "kind": "decoration",
+      "x": 7585,
+      "y": 297,
+      "w": 67,
+      "h": 105,
+      "visual": {
+        "asset": "terminal",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lab-coin-28",
+      "kind": "coin",
+      "x": 7690,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "cabinet-hint",
+      "kind": "decoration",
+      "x": 7680,
+      "y": 293,
+      "w": 40,
+      "h": 25,
+      "visual": {
+        "asset": "alarm",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      },
+      "text": "De kast staat scheef. Druk ↑ bij de kier."
+    },
+    {
+      "id": "secret-cabinet",
+      "kind": "teleporter",
+      "x": 7920,
+      "y": 339,
+      "w": 110,
+      "h": 113,
+      "visual": {
+        "asset": "wardrobe"
+      },
+      "portal": {
+        "destination": {
+          "x": 8410,
+          "y": 422
+        }
+      }
+    },
+    {
+      "id": "secret-marker",
+      "kind": "secret",
+      "x": 8400,
+      "y": 409,
+      "w": 55,
+      "h": 43,
+      "visual": {
+        "asset": "debris",
+        "alpha": 0
+      }
+    },
+    {
+      "id": "return-lab",
+      "kind": "teleporter",
+      "x": 8360,
+      "y": 375,
+      "w": 37,
+      "h": 77,
+      "visual": {
+        "asset": "wardrobe"
+      },
+      "portal": {
+        "destination": {
+          "x": 7830,
+          "y": 422
+        }
+      }
+    },
+    {
+      "id": "drifting-0",
+      "kind": "decoration",
+      "x": 8450,
+      "y": 130,
+      "w": 27,
+      "h": 25,
+      "visual": {
+        "asset": "debris",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 12,
+        "period": 2
+      }
+    },
+    {
+      "id": "drifting-1",
+      "kind": "decoration",
+      "x": 8549,
+      "y": 171,
+      "w": 34,
+      "h": 33,
+      "visual": {
+        "asset": "debris",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      },
+      "motion": {
+        "axis": "y",
+        "distance": 21,
+        "period": 2.5
+      }
+    },
+    {
+      "id": "drifting-2",
+      "kind": "decoration",
+      "x": 8648,
+      "y": 212,
+      "w": 41,
+      "h": 41,
+      "visual": {
+        "asset": "debris",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 30,
+        "period": 3
+      }
+    },
+    {
+      "id": "drifting-3",
+      "kind": "decoration",
+      "x": 8747,
+      "y": 253,
+      "w": 48,
+      "h": 49,
+      "visual": {
+        "asset": "debris",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      },
+      "motion": {
+        "axis": "y",
+        "distance": 39,
+        "period": 3.5
+      }
+    },
+    {
+      "id": "drifting-4",
+      "kind": "decoration",
+      "x": 8846,
+      "y": 294,
+      "w": 27,
+      "h": 25,
+      "visual": {
+        "asset": "debris",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 12,
+        "period": 2
+      }
+    },
+    {
+      "id": "drifting-5",
+      "kind": "decoration",
+      "x": 8945,
+      "y": 335,
+      "w": 34,
+      "h": 33,
+      "visual": {
+        "asset": "debris",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      },
+      "motion": {
+        "axis": "y",
+        "distance": 21,
+        "period": 2.5
+      }
+    },
+    {
+      "id": "drifting-6",
+      "kind": "decoration",
+      "x": 9044,
+      "y": 156,
+      "w": 41,
+      "h": 41,
+      "visual": {
+        "asset": "debris",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 30,
+        "period": 3
+      }
+    },
+    {
+      "id": "drifting-7",
+      "kind": "decoration",
+      "x": 9143,
+      "y": 197,
+      "w": 48,
+      "h": 49,
+      "visual": {
+        "asset": "debris",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      },
+      "motion": {
+        "axis": "y",
+        "distance": 39,
+        "period": 3.5
+      }
+    },
+    {
+      "id": "drifting-8",
+      "kind": "decoration",
+      "x": 9242,
+      "y": 238,
+      "w": 27,
+      "h": 25,
+      "visual": {
+        "asset": "debris",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 12,
+        "period": 2
+      }
+    },
+    {
+      "id": "drifting-9",
+      "kind": "decoration",
+      "x": 9341,
+      "y": 279,
+      "w": 34,
+      "h": 33,
+      "visual": {
+        "asset": "debris",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      },
+      "motion": {
+        "axis": "y",
+        "distance": 21,
+        "period": 2.5
+      }
+    },
+    {
+      "id": "drifting-10",
+      "kind": "decoration",
+      "x": 9440,
+      "y": 320,
+      "w": 41,
+      "h": 41,
+      "visual": {
+        "asset": "debris",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 30,
+        "period": 3
+      }
+    },
+    {
+      "id": "drifting-11",
+      "kind": "decoration",
+      "x": 9539,
+      "y": 141,
+      "w": 48,
+      "h": 49,
+      "visual": {
+        "asset": "debris",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      },
+      "motion": {
+        "axis": "y",
+        "distance": 39,
+        "period": 3.5
+      }
+    },
+    {
+      "id": "drifting-12",
+      "kind": "decoration",
+      "x": 9638,
+      "y": 182,
+      "w": 27,
+      "h": 25,
+      "visual": {
+        "asset": "debris",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 12,
+        "period": 2
+      }
+    },
+    {
+      "id": "drifting-13",
+      "kind": "decoration",
+      "x": 9737,
+      "y": 223,
+      "w": 34,
+      "h": 33,
+      "visual": {
+        "asset": "debris",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      },
+      "motion": {
+        "axis": "y",
+        "distance": 21,
+        "period": 2.5
+      }
+    },
+    {
+      "id": "drifting-14",
+      "kind": "decoration",
+      "x": 9836,
+      "y": 264,
+      "w": 41,
+      "h": 41,
+      "visual": {
+        "asset": "debris",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 30,
+        "period": 3
+      }
+    },
+    {
+      "id": "drifting-15",
+      "kind": "decoration",
+      "x": 9935,
+      "y": 305,
+      "w": 48,
+      "h": 49,
+      "visual": {
+        "asset": "debris",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      },
+      "motion": {
+        "axis": "y",
+        "distance": 39,
+        "period": 3.5
+      }
+    },
+    {
+      "id": "drifting-16",
+      "kind": "decoration",
+      "x": 10034,
+      "y": 346,
+      "w": 27,
+      "h": 25,
+      "visual": {
+        "asset": "debris",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 12,
+        "period": 2
+      }
+    },
+    {
+      "id": "drifting-17",
+      "kind": "decoration",
+      "x": 10133,
+      "y": 167,
+      "w": 34,
+      "h": 33,
+      "visual": {
+        "asset": "debris",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5
+          }
+        }
+      },
+      "motion": {
+        "axis": "y",
+        "distance": 21,
+        "period": 2.5
+      }
+    },
+    {
+      "id": "pull",
+      "kind": "zone",
+      "x": 9880,
+      "y": 245,
+      "w": 440,
+      "h": 207,
+      "visual": {
+        "asset": "debris",
+        "alpha": 0
+      },
+      "zone": {
+        "forceX": 95
+      }
+    },
+    {
+      "id": "spring-final",
+      "kind": "spring",
+      "x": 10039,
+      "y": 423,
+      "w": 47,
+      "h": 29
+    },
+    {
+      "id": "black-hole",
+      "kind": "teleporter",
+      "x": 10205,
+      "y": 305,
+      "w": 155,
+      "h": 147,
+      "visual": {
+        "asset": "vortex",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "fps": 12
+          }
+        }
+      },
+      "portal": {
+        "activation": "auto",
+        "destination": {
+          "x": 10680,
+          "y": 422
+        }
+      }
+    },
+    {
+      "id": "living-room",
+      "kind": "objective",
+      "x": 10720,
+      "y": 358,
+      "w": 125,
+      "h": 94
+    },
+    {
+      "id": "furniture-0",
+      "kind": "decoration",
+      "x": 10710,
+      "y": 371,
+      "w": 158,
+      "h": 77,
+      "visual": {
+        "asset": "sofa",
+        "depth": -8
+      }
+    },
+    {
+      "id": "room-coin-0",
+      "kind": "coin",
+      "x": 10793,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "furniture-1",
+      "kind": "decoration",
+      "x": 10942,
+      "y": 357,
+      "w": 105,
+      "h": 91,
+      "visual": {
+        "asset": "tv",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 2
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "room-coin-1",
+      "kind": "coin",
+      "x": 11025,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "furniture-2",
+      "kind": "decoration",
+      "x": 11174,
+      "y": 409,
+      "w": 108,
+      "h": 39,
+      "visual": {
+        "asset": "table",
+        "depth": -8
+      }
+    },
+    {
+      "id": "room-coin-2",
+      "kind": "coin",
+      "x": 11257,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "furniture-3",
+      "kind": "decoration",
+      "x": 11406,
+      "y": 357,
+      "w": 69,
+      "h": 91,
+      "visual": {
+        "asset": "plant",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "fps": 2
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "room-coin-3",
+      "kind": "coin",
+      "x": 11489,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "furniture-4",
+      "kind": "decoration",
+      "x": 11638,
+      "y": 303,
+      "w": 110,
+      "h": 145,
+      "visual": {
+        "asset": "bookcase",
+        "depth": -8
+      }
+    },
+    {
+      "id": "room-coin-4",
+      "kind": "coin",
+      "x": 11721,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "furniture-5",
+      "kind": "decoration",
+      "x": 11870,
+      "y": 371,
+      "w": 158,
+      "h": 77,
+      "visual": {
+        "asset": "sofa",
+        "depth": -8
+      }
+    },
+    {
+      "id": "room-coin-5",
+      "kind": "coin",
+      "x": 11953,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "furniture-6",
+      "kind": "decoration",
+      "x": 12102,
+      "y": 357,
+      "w": 105,
+      "h": 91,
+      "visual": {
+        "asset": "tv",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 2
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "room-coin-6",
+      "kind": "coin",
+      "x": 12185,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "furniture-7",
+      "kind": "decoration",
+      "x": 12334,
+      "y": 409,
+      "w": 108,
+      "h": 39,
+      "visual": {
+        "asset": "table",
+        "depth": -8
+      }
+    },
+    {
+      "id": "room-coin-7",
+      "kind": "coin",
+      "x": 12417,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "furniture-8",
+      "kind": "decoration",
+      "x": 12566,
+      "y": 357,
+      "w": 69,
+      "h": 91,
+      "visual": {
+        "asset": "plant",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "fps": 2
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "room-coin-8",
+      "kind": "coin",
+      "x": 12649,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "furniture-9",
+      "kind": "decoration",
+      "x": 12798,
+      "y": 303,
+      "w": 110,
+      "h": 145,
+      "visual": {
+        "asset": "bookcase",
+        "depth": -8
+      }
+    },
+    {
+      "id": "room-coin-9",
+      "kind": "coin",
+      "x": 12881,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "furniture-10",
+      "kind": "decoration",
+      "x": 13030,
+      "y": 371,
+      "w": 158,
+      "h": 77,
+      "visual": {
+        "asset": "sofa",
+        "depth": -8
+      }
+    },
+    {
+      "id": "room-coin-10",
+      "kind": "coin",
+      "x": 13113,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "furniture-11",
+      "kind": "decoration",
+      "x": 13262,
+      "y": 357,
+      "w": 105,
+      "h": 91,
+      "visual": {
+        "asset": "tv",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 2
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "room-coin-11",
+      "kind": "coin",
+      "x": 13345,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "furniture-12",
+      "kind": "decoration",
+      "x": 13494,
+      "y": 409,
+      "w": 108,
+      "h": 39,
+      "visual": {
+        "asset": "table",
+        "depth": -8
+      }
+    },
+    {
+      "id": "room-coin-12",
+      "kind": "coin",
+      "x": 13577,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "furniture-13",
+      "kind": "decoration",
+      "x": 13726,
+      "y": 357,
+      "w": 69,
+      "h": 91,
+      "visual": {
+        "asset": "plant",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "fps": 2
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "room-coin-13",
+      "kind": "coin",
+      "x": 13809,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "furniture-14",
+      "kind": "decoration",
+      "x": 13958,
+      "y": 303,
+      "w": 110,
+      "h": 145,
+      "visual": {
+        "asset": "bookcase",
+        "depth": -8
+      }
+    },
+    {
+      "id": "room-coin-14",
+      "kind": "coin",
+      "x": 14041,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "furniture-15",
+      "kind": "decoration",
+      "x": 14190,
+      "y": 371,
+      "w": 158,
+      "h": 77,
+      "visual": {
+        "asset": "sofa",
+        "depth": -8
+      }
+    },
+    {
+      "id": "room-coin-15",
+      "kind": "coin",
+      "x": 14273,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "furniture-16",
+      "kind": "decoration",
+      "x": 14422,
+      "y": 357,
+      "w": 105,
+      "h": 91,
+      "visual": {
+        "asset": "tv",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 2
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "room-coin-16",
+      "kind": "coin",
+      "x": 14505,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "furniture-17",
+      "kind": "decoration",
+      "x": 14654,
+      "y": 409,
+      "w": 108,
+      "h": 39,
+      "visual": {
+        "asset": "table",
+        "depth": -8
+      }
+    },
+    {
+      "id": "room-coin-17",
+      "kind": "coin",
+      "x": 14737,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "furniture-18",
+      "kind": "decoration",
+      "x": 14886,
+      "y": 357,
+      "w": 69,
+      "h": 91,
+      "visual": {
+        "asset": "plant",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "fps": 2
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "room-coin-18",
+      "kind": "coin",
+      "x": 14969,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "furniture-19",
+      "kind": "decoration",
+      "x": 15118,
+      "y": 303,
+      "w": 110,
+      "h": 145,
+      "visual": {
+        "asset": "bookcase",
+        "depth": -8
+      }
+    },
+    {
+      "id": "room-coin-19",
+      "kind": "coin",
+      "x": 15201,
+      "y": 420,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "serum-cabinet",
+      "kind": "chest",
+      "x": 15110,
+      "y": 342,
+      "w": 104,
+      "h": 110,
+      "visual": {
+        "asset": "wardrobe",
+        "animations": {
+          "open": {
+            "frames": [
+              1
+            ]
+          }
+        }
+      },
+      "chest": {
+        "rewards": [
+          {
+            "kind": "key",
+            "key": "serum"
+          },
+          {
+            "kind": "bonus"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rescue",
+      "kind": "finish",
+      "x": 15390,
+      "y": 388,
+      "w": 44,
+      "h": 64,
+      "visual": {
+        "asset": "finish"
+      }
+    }
+  ],
+  "audio": {
+    "effects": {
+      "door": "transfer",
+      "enemy": "alien-hit",
+      "finish": "hope"
+    }
+  }
+}

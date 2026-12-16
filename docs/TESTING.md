@@ -175,3 +175,7 @@ Hayden en Jenthe · pink-paradise v1 · Medium · branch level/pink-paradise.
 - Eigen pixelart, animaties en retro-geluidseffecten worden gegenereerd door scripts/generate-pink-paradise.mjs. De ontvangen ontwerpafbeelding is verwerkt in het kleurenpalet, de regenboog, het kasteel, de lollybomen, de roze glacering en de teckels. De gedeelde HUD behoudt zijn eigen opmaak. Cupcake krijgt haar hoorn tijdens het spel pas terug na het gevecht, volgens de bouwprompt.
 - Twee volledige automatische speelruns met gesimuleerde standaardbediening, inclusief een run met gedwongen levensverlies op het checkpoint, eindigden na 47,87 seconden. Gerichte tests controleren de lollyteller, misser, drie afzonderlijke treffers, herstel, val, bonusster en Game Over. Levelvalidatie en alle 116 automatische tests slagen.
 - De ingebouwde browser kreeg een time-out bij de lokale preview. Handmatige browsercontrole, audio in de browser, vijf screenshots en een definitieve visuele beoordeling zijn nog open. Het level staat lokaal; productie vereist een nieuwe enginebuild wegens de lollymechaniek.
+
+## 2026-12-16 — The Last Portal
+
+Drie volledige automatische invoerruns in 58,99 s, 58,66 s en 58,95 s, inclusief herstel vóór en na het portaal. Geïsoleerde tests bevestigen scorebehoud en éénmalige beloning bij de verborgen kast en de serumkast. De browser kreeg een time-out op de lokale preview. Zie [route en testbewijs](THE_LAST_PORTAL.md).

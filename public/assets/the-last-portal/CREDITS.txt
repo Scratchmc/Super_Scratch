@@ -1,0 +1,5 @@
+De eigen speelsprites, animaties en geluiden zijn procedureel gemaakt met scripts/generate-last-portal.mjs.
+
+illustrated-cover.png is gemaakt met ingebouwde image_gen. De WhatsApp-ontwerpkaart van 16 december 2026 is alleen als visuele referentie gebruikt.
+
+Prompt: Create a NEW original landscape 16:9 pixel-art cover illustration for the reference image's game The Last Portal. The reference is a visual design reference only, do not edit or recreate its text or map layout. An ordinary scruffy male survivor with dark jacket and backpack stands on a shattered lab platform holding a flashlight, violet-blue black hole with brilliant rim centered, biomechanical red-eyed alien crawling out of the ruined laboratory shadows, glowing cyan and green tanks, pipes, cables, and in a glimpse through the vortex on the right, warmly lit orange living room with red sofa and cabinet housing a luminous cyan glass vial. Detailed handcrafted retro pixel art, crisp pixels, richly layered scene with atmospheric darkness, high focal contrast and evocative composition. No letters, no titles, no HUD, no borders, no logos.

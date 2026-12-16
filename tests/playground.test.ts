@@ -28,6 +28,7 @@ describe('Playground', () => {
       'angry-ants/level.json',
       'jaap-thomas-voedselafval/level.json',
       'pink-paradise/level.json',
+      'the-last-portal/level.json',
     ]);
     expect(levelSchema.safeParse(makeZone(zones[0])).success).toBe(false);
   });
