@@ -183,3 +183,7 @@ Drie volledige automatische invoerruns in 58,99 s, 58,66 s en 58,95 s, inclusief
 ## 2026-12-16 — The Dragon’s Key
 
 Volledige gesimuleerde route 57,53 s. Met opzettelijk levensverlies na de eerste treffer op de draak 60,65 s. Waterval, bonus, sleutel, cel, finish en tijdelijk schild automatisch getest. De browser kreeg een time-out op de lokale preview. Zie [route en testbewijs](THE_DRAGONS_KEY.md).
+
+## 2026-12-16 — APOCALYPS
+
+De volledige simulatie met standaardbediening duurde 45,33 s, en 77,86 s inclusief opzettelijk levensverlies bij de arena en een tweede route vanaf de start. Gerichte tests bevestigen de puinwaarschuwing, hinderlaag, noodpers, blijvend geopende ontsnappingsdeur en eenmalige beloning van de voorraadkamer. De ingebouwde browser gaf een time-out op de lokale preview. Zie [route en testbewijs](APOCALYPS.md).

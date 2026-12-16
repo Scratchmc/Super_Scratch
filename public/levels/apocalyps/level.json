@@ -1,0 +1,5340 @@
+{
+  "id": "apocalyps",
+  "version": 1,
+  "name": "APOCALYPS",
+  "difficulty": "Hard",
+  "tutorial": false,
+  "targetTime": 48,
+  "makers": [
+    {
+      "name": "Max",
+      "avatar": "#536E66",
+      "avatarAsset": "avatar"
+    }
+  ],
+  "story": "Alex zit vast in een verlaten bunker. Zombies patrouilleren tussen het puin, bewakingsrobots vergrendelen de gangen en achter de groene tanks klinkt iets menselijks. Naar de uitgang leidt alleen de weg door de arena van de Grote Mutant.",
+  "goal": "Ontsnap uit de bunker voordat alles instort!",
+  "instructions": "← → bewegen · Spatie springen · ↑ ladders, luik, kist en noodpers. Rode lampen waarschuwen voor vallend puin.",
+  "palette": {
+    "sky": "#19232c",
+    "far": "#25323a",
+    "near": "#344941",
+    "ground": "#333b43",
+    "accent": "#a8e97b"
+  },
+  "character": {
+    "name": "Alex",
+    "color": "#b2a274",
+    "visual": {
+      "asset": "alex",
+      "fit": "native",
+      "offsetX": -9,
+      "offsetY": -12,
+      "animations": {
+        "idle": {
+          "frames": [
+            0
+          ],
+          "fps": 6,
+          "repeat": -1
+        },
+        "walk": {
+          "frames": [
+            0,
+            1,
+            0,
+            2
+          ],
+          "fps": 10,
+          "repeat": -1
+        },
+        "jump": {
+          "frames": [
+            3
+          ],
+          "fps": 6,
+          "repeat": -1
+        },
+        "fall": {
+          "frames": [
+            4
+          ],
+          "fps": 6,
+          "repeat": -1
+        },
+        "hurt": {
+          "frames": [
+            5
+          ],
+          "fps": 6,
+          "repeat": -1
+        },
+        "victory": {
+          "frames": [
+            6,
+            7
+          ],
+          "fps": 4,
+          "repeat": -1
+        }
+      }
+    }
+  },
+  "spawn": {
+    "x": 68,
+    "y": 422
+  },
+  "world": {
+    "width": 12030,
+    "height": 540
+  },
+  "music": {
+    "tempo": 113,
+    "notes": [
+      43,
+      43,
+      50,
+      46,
+      42,
+      42,
+      49,
+      46,
+      41,
+      41,
+      48,
+      44,
+      40,
+      40,
+      47,
+      42
+    ]
+  },
+  "assets": {
+    "alex": {
+      "type": "sheet",
+      "src": "assets/apocalyps/alex.png",
+      "frameWidth": 60,
+      "frameHeight": 43,
+      "frameCount": 8
+    },
+    "zombie": {
+      "type": "sheet",
+      "src": "assets/apocalyps/zombie.png",
+      "frameWidth": 49,
+      "frameHeight": 50,
+      "frameCount": 2
+    },
+    "mutant": {
+      "type": "sheet",
+      "src": "assets/apocalyps/mutant.png",
+      "frameWidth": 49,
+      "frameHeight": 50,
+      "frameCount": 2
+    },
+    "mutant-green": {
+      "type": "sheet",
+      "src": "assets/apocalyps/mutant-green.png",
+      "frameWidth": 49,
+      "frameHeight": 50,
+      "frameCount": 2
+    },
+    "ambush": {
+      "type": "sheet",
+      "src": "assets/apocalyps/ambush.png",
+      "frameWidth": 49,
+      "frameHeight": 50,
+      "frameCount": 6
+    },
+    "boss": {
+      "type": "sheet",
+      "src": "assets/apocalyps/boss.png",
+      "frameWidth": 49,
+      "frameHeight": 50,
+      "frameCount": 6
+    },
+    "robot": {
+      "type": "sheet",
+      "src": "assets/apocalyps/robot.png",
+      "frameWidth": 60,
+      "frameHeight": 34,
+      "frameCount": 3
+    },
+    "floor": {
+      "type": "image",
+      "src": "assets/apocalyps/floor.png"
+    },
+    "concrete": {
+      "type": "image",
+      "src": "assets/apocalyps/concrete.png"
+    },
+    "spike": {
+      "type": "image",
+      "src": "assets/apocalyps/spike.png"
+    },
+    "crate": {
+      "type": "image",
+      "src": "assets/apocalyps/crate.png"
+    },
+    "tank": {
+      "type": "sheet",
+      "src": "assets/apocalyps/tank.png",
+      "frameWidth": 64,
+      "frameHeight": 96,
+      "frameCount": 6
+    },
+    "panel": {
+      "type": "sheet",
+      "src": "assets/apocalyps/panel.png",
+      "frameWidth": 70,
+      "frameHeight": 55,
+      "frameCount": 4
+    },
+    "fan": {
+      "type": "sheet",
+      "src": "assets/apocalyps/fan.png",
+      "frameWidth": 71,
+      "frameHeight": 71,
+      "frameCount": 8
+    },
+    "lamp": {
+      "type": "sheet",
+      "src": "assets/apocalyps/lamp.png",
+      "frameWidth": 76,
+      "frameHeight": 59,
+      "frameCount": 6
+    },
+    "rubble": {
+      "type": "sheet",
+      "src": "assets/apocalyps/rubble.png",
+      "frameWidth": 51,
+      "frameHeight": 35,
+      "frameCount": 5
+    },
+    "ladder": {
+      "type": "image",
+      "src": "assets/apocalyps/ladder.png"
+    },
+    "hatch": {
+      "type": "image",
+      "src": "assets/apocalyps/hatch.png"
+    },
+    "chest": {
+      "type": "sheet",
+      "src": "assets/apocalyps/chest.png",
+      "frameWidth": 65,
+      "frameHeight": 51,
+      "frameCount": 2
+    },
+    "door": {
+      "type": "sheet",
+      "src": "assets/apocalyps/door.png",
+      "frameWidth": 58,
+      "frameHeight": 110,
+      "frameCount": 2
+    },
+    "lever": {
+      "type": "sheet",
+      "src": "assets/apocalyps/lever.png",
+      "frameWidth": 36,
+      "frameHeight": 44,
+      "frameCount": 2
+    },
+    "press": {
+      "type": "sheet",
+      "src": "assets/apocalyps/press.png",
+      "frameWidth": 120,
+      "frameHeight": 44,
+      "frameCount": 2
+    },
+    "press-guide": {
+      "type": "image",
+      "src": "assets/apocalyps/press-guide.png"
+    },
+    "shot": {
+      "type": "image",
+      "src": "assets/apocalyps/shot.png"
+    },
+    "avatar": {
+      "type": "image",
+      "src": "assets/apocalyps/avatar.png"
+    },
+    "distance": {
+      "type": "image",
+      "src": "assets/apocalyps/distance.png"
+    },
+    "storage": {
+      "type": "image",
+      "src": "assets/apocalyps/storage.png"
+    },
+    "lab": {
+      "type": "image",
+      "src": "assets/apocalyps/lab.png"
+    },
+    "arena": {
+      "type": "image",
+      "src": "assets/apocalyps/arena.png"
+    },
+    "vault": {
+      "type": "image",
+      "src": "assets/apocalyps/vault.png"
+    },
+    "foreground": {
+      "type": "image",
+      "src": "assets/apocalyps/foreground.png"
+    },
+    "ending": {
+      "type": "image",
+      "src": "assets/apocalyps/ending.png"
+    },
+    "illustrated-cover": {
+      "type": "image",
+      "src": "assets/apocalyps/illustrated-cover.png"
+    }
+  },
+  "styles": {
+    "projectile": {
+      "asset": "shot"
+    }
+  },
+  "goals": [
+    {
+      "condition": {
+        "type": "enemies",
+        "ids": [
+          "great-mutant"
+        ]
+      },
+      "label": "Versla de Grote Mutant met de noodpers"
+    }
+  ],
+  "events": [
+    {
+      "id": "ceiling-warning-0",
+      "when": [
+        {
+          "condition": {
+            "type": "visit",
+            "ids": [
+              "warning-sensor-0"
+            ]
+          },
+          "label": "Bereik de zone"
+        }
+      ],
+      "actions": [
+        {
+          "type": "message",
+          "text": "KRAK! Rode lamp. Pas op voor vallend puin."
+        },
+        {
+          "type": "object",
+          "target": "ceiling-rubble-0",
+          "action": "enable"
+        }
+      ]
+    },
+    {
+      "id": "ceiling-warning-1",
+      "when": [
+        {
+          "condition": {
+            "type": "visit",
+            "ids": [
+              "warning-sensor-1"
+            ]
+          },
+          "label": "Bereik de zone"
+        }
+      ],
+      "actions": [
+        {
+          "type": "message",
+          "text": "KRAK! Rode lamp. Pas op voor vallend puin."
+        },
+        {
+          "type": "object",
+          "target": "ceiling-rubble-1",
+          "action": "enable"
+        }
+      ]
+    },
+    {
+      "id": "ceiling-warning-2",
+      "when": [
+        {
+          "condition": {
+            "type": "visit",
+            "ids": [
+              "warning-sensor-2"
+            ]
+          },
+          "label": "Bereik de zone"
+        }
+      ],
+      "actions": [
+        {
+          "type": "message",
+          "text": "KRAK! Rode lamp. Pas op voor vallend puin."
+        },
+        {
+          "type": "object",
+          "target": "ceiling-rubble-2",
+          "action": "enable"
+        }
+      ]
+    },
+    {
+      "id": "ambush-warning-event",
+      "when": [
+        {
+          "condition": {
+            "type": "visit",
+            "ids": [
+              "ambush-sensor"
+            ]
+          },
+          "label": "Bereik de zone"
+        }
+      ],
+      "actions": [
+        {
+          "type": "message",
+          "text": "Er bonst iets achter het beschadigde paneel…"
+        }
+      ]
+    },
+    {
+      "id": "ambush-reveal",
+      "when": [
+        {
+          "condition": {
+            "type": "visit",
+            "ids": [
+              "wall-sensor"
+            ]
+          },
+          "label": "Bereik de zone"
+        }
+      ],
+      "actions": [
+        {
+          "type": "object",
+          "target": "ambush-wall",
+          "action": "hide"
+        },
+        {
+          "type": "object",
+          "target": "hidden-mutant",
+          "action": "enable"
+        },
+        {
+          "type": "message",
+          "text": "Achter de muur! Spring over de mutant of ontwijk hem."
+        }
+      ]
+    },
+    {
+      "id": "arena-music",
+      "when": [
+        {
+          "condition": {
+            "type": "visit",
+            "ids": [
+              "arena-entry"
+            ]
+          },
+          "label": "Bereik de zone"
+        }
+      ],
+      "actions": [
+        {
+          "type": "music",
+          "tempo": 143,
+          "notes": [
+            40,
+            40,
+            46,
+            43,
+            40,
+            48,
+            41,
+            46
+          ]
+        }
+      ]
+    }
+  ],
+  "presentation": {
+    "card": "illustrated-cover",
+    "story": "illustrated-cover",
+    "completion": "ending"
+  },
+  "background": {
+    "layers": [
+      {
+        "id": "distant-pipes",
+        "visual": {
+          "asset": "distance"
+        },
+        "width": 960,
+        "height": 540,
+        "parallax": 0.25
+      },
+      {
+        "id": "storage-0",
+        "x": 0,
+        "width": 1920,
+        "height": 540,
+        "visual": {
+          "asset": "storage",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": false
+      },
+      {
+        "id": "storage-1920",
+        "x": 1920,
+        "width": 1480,
+        "height": 540,
+        "visual": {
+          "asset": "storage",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": false
+      },
+      {
+        "id": "lab-3400",
+        "x": 3400,
+        "width": 1920,
+        "height": 540,
+        "visual": {
+          "asset": "lab",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": false
+      },
+      {
+        "id": "lab-5320",
+        "x": 5320,
+        "width": 1920,
+        "height": 540,
+        "visual": {
+          "asset": "lab",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": false
+      },
+      {
+        "id": "lab-7240",
+        "x": 7240,
+        "width": 510,
+        "height": 540,
+        "visual": {
+          "asset": "lab",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": false
+      },
+      {
+        "id": "arena-7750",
+        "x": 7750,
+        "width": 1920,
+        "height": 540,
+        "visual": {
+          "asset": "arena",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": false
+      },
+      {
+        "id": "arena-9670",
+        "x": 9670,
+        "width": 1690,
+        "height": 540,
+        "visual": {
+          "asset": "arena",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": false
+      },
+      {
+        "id": "vault-11360",
+        "x": 11360,
+        "width": 670,
+        "height": 540,
+        "visual": {
+          "asset": "vault",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": false
+      },
+      {
+        "id": "foreground-0",
+        "x": 0,
+        "width": 1920,
+        "height": 540,
+        "visual": {
+          "asset": "foreground",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": true
+      },
+      {
+        "id": "foreground-1920",
+        "x": 1920,
+        "width": 1920,
+        "height": 540,
+        "visual": {
+          "asset": "foreground",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": true
+      },
+      {
+        "id": "foreground-3840",
+        "x": 3840,
+        "width": 1920,
+        "height": 540,
+        "visual": {
+          "asset": "foreground",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": true
+      },
+      {
+        "id": "foreground-5760",
+        "x": 5760,
+        "width": 1920,
+        "height": 540,
+        "visual": {
+          "asset": "foreground",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": true
+      },
+      {
+        "id": "foreground-7680",
+        "x": 7680,
+        "width": 1920,
+        "height": 540,
+        "visual": {
+          "asset": "foreground",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": true
+      },
+      {
+        "id": "foreground-9600",
+        "x": 9600,
+        "width": 1670,
+        "height": 540,
+        "visual": {
+          "asset": "foreground",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": true
+      }
+    ]
+  },
+  "objects": [
+    {
+      "id": "floor-0",
+      "kind": "ground",
+      "x": 0,
+      "y": 452,
+      "w": 750,
+      "h": 74,
+      "visual": {
+        "asset": "floor",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "pit-0",
+      "kind": "spikes",
+      "x": 752,
+      "y": 515,
+      "w": 120,
+      "h": 24,
+      "visual": {
+        "asset": "spike",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "lift-0",
+      "kind": "movingY",
+      "x": 789,
+      "y": 411,
+      "w": 61,
+      "h": 19,
+      "range": 16,
+      "speed": 30,
+      "visual": {
+        "asset": "floor"
+      }
+    },
+    {
+      "id": "guide-0",
+      "kind": "coin",
+      "x": 805,
+      "y": 369,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "floor-1",
+      "kind": "ground",
+      "x": 876,
+      "y": 452,
+      "w": 654,
+      "h": 74,
+      "visual": {
+        "asset": "floor",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "pit-1",
+      "kind": "spikes",
+      "x": 1532,
+      "y": 515,
+      "w": 120,
+      "h": 24,
+      "visual": {
+        "asset": "spike",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "lift-1",
+      "kind": "movingX",
+      "x": 1569,
+      "y": 411,
+      "w": 61,
+      "h": 19,
+      "range": 16,
+      "speed": 30,
+      "visual": {
+        "asset": "floor"
+      }
+    },
+    {
+      "id": "guide-1",
+      "kind": "coin",
+      "x": 1585,
+      "y": 369,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "floor-2",
+      "kind": "ground",
+      "x": 1656,
+      "y": 452,
+      "w": 484,
+      "h": 74,
+      "visual": {
+        "asset": "floor",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "pit-2",
+      "kind": "spikes",
+      "x": 2142,
+      "y": 515,
+      "w": 120,
+      "h": 24,
+      "visual": {
+        "asset": "spike",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "lift-2",
+      "kind": "movingY",
+      "x": 2179,
+      "y": 411,
+      "w": 61,
+      "h": 19,
+      "range": 16,
+      "speed": 30,
+      "visual": {
+        "asset": "floor"
+      }
+    },
+    {
+      "id": "guide-2",
+      "kind": "coin",
+      "x": 2195,
+      "y": 369,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "floor-3",
+      "kind": "ground",
+      "x": 2266,
+      "y": 452,
+      "w": 884,
+      "h": 74,
+      "visual": {
+        "asset": "floor",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "pit-3",
+      "kind": "spikes",
+      "x": 3152,
+      "y": 515,
+      "w": 120,
+      "h": 24,
+      "visual": {
+        "asset": "spike",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "lift-3",
+      "kind": "movingX",
+      "x": 3189,
+      "y": 411,
+      "w": 61,
+      "h": 19,
+      "range": 16,
+      "speed": 30,
+      "visual": {
+        "asset": "floor"
+      }
+    },
+    {
+      "id": "guide-3",
+      "kind": "coin",
+      "x": 3205,
+      "y": 369,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "floor-4",
+      "kind": "ground",
+      "x": 3276,
+      "y": 452,
+      "w": 584,
+      "h": 74,
+      "visual": {
+        "asset": "floor",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "pit-4",
+      "kind": "spikes",
+      "x": 3862,
+      "y": 515,
+      "w": 120,
+      "h": 24,
+      "visual": {
+        "asset": "spike",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "lift-4",
+      "kind": "movingY",
+      "x": 3899,
+      "y": 411,
+      "w": 61,
+      "h": 19,
+      "range": 16,
+      "speed": 30,
+      "visual": {
+        "asset": "floor"
+      }
+    },
+    {
+      "id": "guide-4",
+      "kind": "coin",
+      "x": 3915,
+      "y": 369,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "floor-5",
+      "kind": "ground",
+      "x": 3986,
+      "y": 452,
+      "w": 594,
+      "h": 74,
+      "visual": {
+        "asset": "floor",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "pit-5",
+      "kind": "spikes",
+      "x": 4582,
+      "y": 515,
+      "w": 120,
+      "h": 24,
+      "visual": {
+        "asset": "spike",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "lift-5",
+      "kind": "movingX",
+      "x": 4619,
+      "y": 411,
+      "w": 61,
+      "h": 19,
+      "range": 16,
+      "speed": 30,
+      "visual": {
+        "asset": "floor"
+      }
+    },
+    {
+      "id": "guide-5",
+      "kind": "coin",
+      "x": 4635,
+      "y": 369,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "floor-6",
+      "kind": "ground",
+      "x": 4706,
+      "y": 452,
+      "w": 704,
+      "h": 74,
+      "visual": {
+        "asset": "floor",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "pit-6",
+      "kind": "spikes",
+      "x": 5412,
+      "y": 515,
+      "w": 120,
+      "h": 24,
+      "visual": {
+        "asset": "spike",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "lift-6",
+      "kind": "movingY",
+      "x": 5449,
+      "y": 411,
+      "w": 61,
+      "h": 19,
+      "range": 16,
+      "speed": 30,
+      "visual": {
+        "asset": "floor"
+      }
+    },
+    {
+      "id": "guide-6",
+      "kind": "coin",
+      "x": 5465,
+      "y": 369,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "floor-7",
+      "kind": "ground",
+      "x": 5536,
+      "y": 452,
+      "w": 664,
+      "h": 74,
+      "visual": {
+        "asset": "floor",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "pit-7",
+      "kind": "spikes",
+      "x": 6202,
+      "y": 515,
+      "w": 120,
+      "h": 24,
+      "visual": {
+        "asset": "spike",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "lift-7",
+      "kind": "movingX",
+      "x": 6239,
+      "y": 411,
+      "w": 61,
+      "h": 19,
+      "range": 16,
+      "speed": 30,
+      "visual": {
+        "asset": "floor"
+      }
+    },
+    {
+      "id": "guide-7",
+      "kind": "coin",
+      "x": 6255,
+      "y": 369,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "floor-8",
+      "kind": "ground",
+      "x": 6326,
+      "y": 452,
+      "w": 754,
+      "h": 74,
+      "visual": {
+        "asset": "floor",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "pit-8",
+      "kind": "spikes",
+      "x": 7082,
+      "y": 515,
+      "w": 120,
+      "h": 24,
+      "visual": {
+        "asset": "spike",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "lift-8",
+      "kind": "movingY",
+      "x": 7119,
+      "y": 411,
+      "w": 61,
+      "h": 19,
+      "range": 16,
+      "speed": 30,
+      "visual": {
+        "asset": "floor"
+      }
+    },
+    {
+      "id": "guide-8",
+      "kind": "coin",
+      "x": 7135,
+      "y": 369,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "floor-9",
+      "kind": "ground",
+      "x": 7206,
+      "y": 452,
+      "w": 2404,
+      "h": 74,
+      "visual": {
+        "asset": "floor",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "pit-9",
+      "kind": "spikes",
+      "x": 9612,
+      "y": 515,
+      "w": 120,
+      "h": 24,
+      "visual": {
+        "asset": "spike",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "lift-9",
+      "kind": "movingX",
+      "x": 9649,
+      "y": 411,
+      "w": 61,
+      "h": 19,
+      "range": 16,
+      "speed": 30,
+      "visual": {
+        "asset": "floor"
+      }
+    },
+    {
+      "id": "guide-9",
+      "kind": "coin",
+      "x": 9665,
+      "y": 369,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "floor-10",
+      "kind": "ground",
+      "x": 9736,
+      "y": 452,
+      "w": 374,
+      "h": 74,
+      "visual": {
+        "asset": "floor",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "pit-10",
+      "kind": "spikes",
+      "x": 10112,
+      "y": 515,
+      "w": 120,
+      "h": 24,
+      "visual": {
+        "asset": "spike",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "lift-10",
+      "kind": "movingY",
+      "x": 10149,
+      "y": 411,
+      "w": 61,
+      "h": 19,
+      "range": 16,
+      "speed": 30,
+      "visual": {
+        "asset": "floor"
+      }
+    },
+    {
+      "id": "guide-10",
+      "kind": "coin",
+      "x": 10165,
+      "y": 369,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "floor-11",
+      "kind": "ground",
+      "x": 10236,
+      "y": 452,
+      "w": 394,
+      "h": 74,
+      "visual": {
+        "asset": "floor",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "pit-11",
+      "kind": "spikes",
+      "x": 10632,
+      "y": 515,
+      "w": 120,
+      "h": 24,
+      "visual": {
+        "asset": "spike",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "lift-11",
+      "kind": "movingX",
+      "x": 10669,
+      "y": 411,
+      "w": 61,
+      "h": 19,
+      "range": 16,
+      "speed": 30,
+      "visual": {
+        "asset": "floor"
+      }
+    },
+    {
+      "id": "guide-11",
+      "kind": "coin",
+      "x": 10685,
+      "y": 369,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "exit-floor",
+      "kind": "ground",
+      "x": 10756,
+      "y": 452,
+      "w": 514,
+      "h": 74,
+      "visual": {
+        "asset": "floor",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "vault-floor",
+      "kind": "platform",
+      "x": 11530,
+      "y": 452,
+      "w": 500,
+      "h": 74,
+      "visual": {
+        "asset": "floor",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "upper-0",
+      "kind": "platform",
+      "x": 310,
+      "y": 387,
+      "w": 114,
+      "h": 21,
+      "visual": {
+        "asset": "floor"
+      }
+    },
+    {
+      "id": "ledge-coin-0",
+      "kind": "coin",
+      "x": 365,
+      "y": 352,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "upper-1",
+      "kind": "platform",
+      "x": 940,
+      "y": 380,
+      "w": 114,
+      "h": 21,
+      "visual": {
+        "asset": "floor"
+      }
+    },
+    {
+      "id": "ledge-coin-1",
+      "kind": "coin",
+      "x": 995,
+      "y": 345,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "upper-2",
+      "kind": "platform",
+      "x": 1750,
+      "y": 373,
+      "w": 114,
+      "h": 21,
+      "visual": {
+        "asset": "floor"
+      }
+    },
+    {
+      "id": "ledge-coin-2",
+      "kind": "coin",
+      "x": 1805,
+      "y": 338,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "upper-3",
+      "kind": "platform",
+      "x": 2440,
+      "y": 387,
+      "w": 114,
+      "h": 21,
+      "visual": {
+        "asset": "floor"
+      }
+    },
+    {
+      "id": "ledge-coin-3",
+      "kind": "coin",
+      "x": 2495,
+      "y": 352,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "upper-4",
+      "kind": "platform",
+      "x": 3550,
+      "y": 380,
+      "w": 114,
+      "h": 21,
+      "visual": {
+        "asset": "floor"
+      }
+    },
+    {
+      "id": "ledge-coin-4",
+      "kind": "coin",
+      "x": 3605,
+      "y": 345,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "upper-5",
+      "kind": "platform",
+      "x": 4310,
+      "y": 373,
+      "w": 114,
+      "h": 21,
+      "visual": {
+        "asset": "floor"
+      }
+    },
+    {
+      "id": "ledge-coin-5",
+      "kind": "coin",
+      "x": 4365,
+      "y": 338,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "upper-6",
+      "kind": "platform",
+      "x": 5170,
+      "y": 387,
+      "w": 114,
+      "h": 21,
+      "visual": {
+        "asset": "floor"
+      }
+    },
+    {
+      "id": "ledge-coin-6",
+      "kind": "coin",
+      "x": 5225,
+      "y": 352,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "upper-7",
+      "kind": "platform",
+      "x": 5980,
+      "y": 380,
+      "w": 114,
+      "h": 21,
+      "visual": {
+        "asset": "floor"
+      }
+    },
+    {
+      "id": "ledge-coin-7",
+      "kind": "coin",
+      "x": 6035,
+      "y": 345,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "upper-8",
+      "kind": "platform",
+      "x": 6500,
+      "y": 373,
+      "w": 114,
+      "h": 21,
+      "visual": {
+        "asset": "floor"
+      }
+    },
+    {
+      "id": "ledge-coin-8",
+      "kind": "coin",
+      "x": 6555,
+      "y": 338,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "upper-9",
+      "kind": "platform",
+      "x": 7480,
+      "y": 387,
+      "w": 114,
+      "h": 21,
+      "visual": {
+        "asset": "floor"
+      }
+    },
+    {
+      "id": "ledge-coin-9",
+      "kind": "coin",
+      "x": 7535,
+      "y": 352,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "upper-10",
+      "kind": "platform",
+      "x": 7790,
+      "y": 380,
+      "w": 180,
+      "h": 21,
+      "visual": {
+        "asset": "floor"
+      }
+    },
+    {
+      "id": "ledge-coin-10",
+      "kind": "coin",
+      "x": 7845,
+      "y": 345,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "upper-11",
+      "kind": "platform",
+      "x": 8530,
+      "y": 373,
+      "w": 180,
+      "h": 21,
+      "visual": {
+        "asset": "floor"
+      }
+    },
+    {
+      "id": "ledge-coin-11",
+      "kind": "coin",
+      "x": 8585,
+      "y": 338,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "upper-12",
+      "kind": "platform",
+      "x": 9270,
+      "y": 387,
+      "w": 114,
+      "h": 21,
+      "visual": {
+        "asset": "floor"
+      }
+    },
+    {
+      "id": "ledge-coin-12",
+      "kind": "coin",
+      "x": 9325,
+      "y": 352,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "upper-13",
+      "kind": "platform",
+      "x": 9815,
+      "y": 380,
+      "w": 114,
+      "h": 21,
+      "visual": {
+        "asset": "floor"
+      }
+    },
+    {
+      "id": "ledge-coin-13",
+      "kind": "coin",
+      "x": 9870,
+      "y": 345,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "upper-14",
+      "kind": "platform",
+      "x": 10365,
+      "y": 373,
+      "w": 114,
+      "h": 21,
+      "visual": {
+        "asset": "floor"
+      }
+    },
+    {
+      "id": "ledge-coin-14",
+      "kind": "coin",
+      "x": 10420,
+      "y": 338,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "patrol-0",
+      "kind": "enemy",
+      "x": 545,
+      "y": 409,
+      "w": 34,
+      "h": 43,
+      "visual": {
+        "asset": "zombie",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 6,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 6,
+            "repeat": -1
+          }
+        }
+      },
+      "enemy": {
+        "name": "Zombie",
+        "behavior": {
+          "move": "patrol",
+          "range": 35,
+          "speed": 32
+        }
+      }
+    },
+    {
+      "id": "patrol-1",
+      "kind": "enemy",
+      "x": 1260,
+      "y": 409,
+      "w": 34,
+      "h": 43,
+      "visual": {
+        "asset": "zombie",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 6,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 6,
+            "repeat": -1
+          }
+        }
+      },
+      "enemy": {
+        "name": "Zombie",
+        "behavior": {
+          "move": "patrol",
+          "range": 35,
+          "speed": 34
+        }
+      }
+    },
+    {
+      "id": "patrol-2",
+      "kind": "enemy",
+      "x": 1970,
+      "y": 422,
+      "w": 47,
+      "h": 30,
+      "visual": {
+        "asset": "robot",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 6,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 6,
+            "repeat": -1
+          }
+        }
+      },
+      "enemy": {
+        "name": "Bewakingsrobot",
+        "behavior": {
+          "move": "patrol",
+          "range": 35,
+          "speed": 47,
+          "shoot": {
+            "speed": 152,
+            "direction": "horizontal"
+          },
+          "detect": 200,
+          "interval": 3.2
+        }
+      }
+    },
+    {
+      "id": "patrol-3",
+      "kind": "enemy",
+      "x": 2790,
+      "y": 409,
+      "w": 34,
+      "h": 43,
+      "visual": {
+        "asset": "zombie",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 6,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 6,
+            "repeat": -1
+          }
+        }
+      },
+      "enemy": {
+        "name": "Zombie",
+        "behavior": {
+          "move": "patrol",
+          "range": 35,
+          "speed": 36
+        }
+      }
+    },
+    {
+      "id": "patrol-4",
+      "kind": "enemy",
+      "x": 4160,
+      "y": 398,
+      "w": 48,
+      "h": 54,
+      "visual": {
+        "asset": "mutant",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 6,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 6,
+            "repeat": -1
+          }
+        }
+      },
+      "enemy": {
+        "name": "Mutant",
+        "behavior": {
+          "move": "patrol",
+          "range": 35,
+          "speed": 65
+        }
+      }
+    },
+    {
+      "id": "patrol-5",
+      "kind": "enemy",
+      "x": 4960,
+      "y": 422,
+      "w": 47,
+      "h": 30,
+      "visual": {
+        "asset": "robot",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 6,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 6,
+            "repeat": -1
+          }
+        }
+      },
+      "enemy": {
+        "name": "Bewakingsrobot",
+        "behavior": {
+          "move": "patrol",
+          "range": 35,
+          "speed": 49,
+          "shoot": {
+            "speed": 152,
+            "direction": "horizontal"
+          },
+          "detect": 200,
+          "interval": 3.2
+        }
+      }
+    },
+    {
+      "id": "patrol-6",
+      "kind": "enemy",
+      "x": 5680,
+      "y": 403,
+      "w": 44,
+      "h": 49,
+      "visual": {
+        "asset": "mutant-green",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 6,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 6,
+            "repeat": -1
+          }
+        }
+      },
+      "enemy": {
+        "name": "Mutant",
+        "behavior": {
+          "move": "patrol",
+          "range": 35,
+          "speed": 61
+        }
+      }
+    },
+    {
+      "id": "prop-0",
+      "kind": "decoration",
+      "x": 160,
+      "y": 375,
+      "w": 69,
+      "h": 70,
+      "visual": {
+        "asset": "crate",
+        "depth": -8
+      }
+    },
+    {
+      "id": "lamp-0",
+      "kind": "decoration",
+      "x": 204,
+      "y": 103,
+      "w": 80,
+      "h": 61,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "corridor-0",
+      "kind": "coin",
+      "x": 255,
+      "y": 423,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "dust-0",
+      "kind": "decoration",
+      "x": 260,
+      "y": 284,
+      "w": 12,
+      "h": 9,
+      "visual": {
+        "asset": "rubble",
+        "alpha": 0.5
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 19,
+        "period": 3
+      }
+    },
+    {
+      "id": "prop-1",
+      "kind": "decoration",
+      "x": 476,
+      "y": 372,
+      "w": 73,
+      "h": 73,
+      "visual": {
+        "asset": "fan",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "fps": 13,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "fps": 13,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lamp-1",
+      "kind": "decoration",
+      "x": 520,
+      "y": 87,
+      "w": 80,
+      "h": 61,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "prop-2",
+      "kind": "decoration",
+      "x": 792,
+      "y": 370,
+      "w": 95,
+      "h": 75,
+      "visual": {
+        "asset": "panel",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lamp-2",
+      "kind": "decoration",
+      "x": 836,
+      "y": 71,
+      "w": 80,
+      "h": 61,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "corridor-2",
+      "kind": "coin",
+      "x": 887,
+      "y": 423,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "prop-3",
+      "kind": "decoration",
+      "x": 1108,
+      "y": 375,
+      "w": 69,
+      "h": 70,
+      "visual": {
+        "asset": "crate",
+        "depth": -8
+      }
+    },
+    {
+      "id": "lamp-3",
+      "kind": "decoration",
+      "x": 1152,
+      "y": 103,
+      "w": 80,
+      "h": 61,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "prop-4",
+      "kind": "decoration",
+      "x": 1424,
+      "y": 372,
+      "w": 73,
+      "h": 73,
+      "visual": {
+        "asset": "fan",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "fps": 13,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "fps": 13,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lamp-4",
+      "kind": "decoration",
+      "x": 1468,
+      "y": 87,
+      "w": 80,
+      "h": 61,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "corridor-4",
+      "kind": "coin",
+      "x": 1519,
+      "y": 423,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "dust-4",
+      "kind": "decoration",
+      "x": 1524,
+      "y": 284,
+      "w": 12,
+      "h": 9,
+      "visual": {
+        "asset": "rubble",
+        "alpha": 0.5
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 19,
+        "period": 4
+      }
+    },
+    {
+      "id": "prop-5",
+      "kind": "decoration",
+      "x": 1740,
+      "y": 370,
+      "w": 95,
+      "h": 75,
+      "visual": {
+        "asset": "panel",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lamp-5",
+      "kind": "decoration",
+      "x": 1784,
+      "y": 71,
+      "w": 80,
+      "h": 61,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "prop-6",
+      "kind": "decoration",
+      "x": 2056,
+      "y": 375,
+      "w": 69,
+      "h": 70,
+      "visual": {
+        "asset": "crate",
+        "depth": -8
+      }
+    },
+    {
+      "id": "lamp-6",
+      "kind": "decoration",
+      "x": 2100,
+      "y": 103,
+      "w": 80,
+      "h": 61,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "corridor-6",
+      "kind": "coin",
+      "x": 2151,
+      "y": 423,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "prop-7",
+      "kind": "decoration",
+      "x": 2372,
+      "y": 372,
+      "w": 73,
+      "h": 73,
+      "visual": {
+        "asset": "fan",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "fps": 13,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "fps": 13,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lamp-7",
+      "kind": "decoration",
+      "x": 2416,
+      "y": 87,
+      "w": 80,
+      "h": 61,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "prop-8",
+      "kind": "decoration",
+      "x": 2688,
+      "y": 370,
+      "w": 95,
+      "h": 75,
+      "visual": {
+        "asset": "panel",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lamp-8",
+      "kind": "decoration",
+      "x": 2732,
+      "y": 71,
+      "w": 80,
+      "h": 61,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "corridor-8",
+      "kind": "coin",
+      "x": 2783,
+      "y": 423,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "dust-8",
+      "kind": "decoration",
+      "x": 2788,
+      "y": 284,
+      "w": 12,
+      "h": 9,
+      "visual": {
+        "asset": "rubble",
+        "alpha": 0.5
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 19,
+        "period": 5
+      }
+    },
+    {
+      "id": "prop-9",
+      "kind": "decoration",
+      "x": 3004,
+      "y": 375,
+      "w": 69,
+      "h": 70,
+      "visual": {
+        "asset": "crate",
+        "depth": -8
+      }
+    },
+    {
+      "id": "lamp-9",
+      "kind": "decoration",
+      "x": 3048,
+      "y": 103,
+      "w": 80,
+      "h": 61,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "prop-10",
+      "kind": "decoration",
+      "x": 3320,
+      "y": 372,
+      "w": 73,
+      "h": 73,
+      "visual": {
+        "asset": "fan",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "fps": 13,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "fps": 13,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lamp-10",
+      "kind": "decoration",
+      "x": 3364,
+      "y": 87,
+      "w": 80,
+      "h": 61,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "corridor-10",
+      "kind": "coin",
+      "x": 3415,
+      "y": 423,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "prop-11",
+      "kind": "decoration",
+      "x": 3636,
+      "y": 372,
+      "w": 73,
+      "h": 73,
+      "visual": {
+        "asset": "fan",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "fps": 13,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "fps": 13,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lamp-11",
+      "kind": "decoration",
+      "x": 3680,
+      "y": 71,
+      "w": 80,
+      "h": 61,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "prop-12",
+      "kind": "decoration",
+      "x": 3952,
+      "y": 324,
+      "w": 81,
+      "h": 121,
+      "visual": {
+        "asset": "tank",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "fps": 5,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "fps": 5,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lamp-12",
+      "kind": "decoration",
+      "x": 3996,
+      "y": 103,
+      "w": 80,
+      "h": 61,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "corridor-12",
+      "kind": "coin",
+      "x": 4047,
+      "y": 423,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "dust-12",
+      "kind": "decoration",
+      "x": 4052,
+      "y": 284,
+      "w": 12,
+      "h": 9,
+      "visual": {
+        "asset": "rubble",
+        "alpha": 0.5
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 19,
+        "period": 3
+      }
+    },
+    {
+      "id": "prop-13",
+      "kind": "decoration",
+      "x": 4268,
+      "y": 370,
+      "w": 95,
+      "h": 75,
+      "visual": {
+        "asset": "panel",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lamp-13",
+      "kind": "decoration",
+      "x": 4312,
+      "y": 87,
+      "w": 80,
+      "h": 61,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "prop-14",
+      "kind": "decoration",
+      "x": 4584,
+      "y": 372,
+      "w": 73,
+      "h": 73,
+      "visual": {
+        "asset": "fan",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "fps": 13,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "fps": 13,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lamp-14",
+      "kind": "decoration",
+      "x": 4628,
+      "y": 71,
+      "w": 80,
+      "h": 61,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "corridor-14",
+      "kind": "coin",
+      "x": 4679,
+      "y": 423,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "prop-15",
+      "kind": "decoration",
+      "x": 4900,
+      "y": 324,
+      "w": 81,
+      "h": 121,
+      "visual": {
+        "asset": "tank",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "fps": 5,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "fps": 5,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lamp-15",
+      "kind": "decoration",
+      "x": 4944,
+      "y": 103,
+      "w": 80,
+      "h": 61,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "prop-16",
+      "kind": "decoration",
+      "x": 5216,
+      "y": 370,
+      "w": 95,
+      "h": 75,
+      "visual": {
+        "asset": "panel",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lamp-16",
+      "kind": "decoration",
+      "x": 5260,
+      "y": 87,
+      "w": 80,
+      "h": 61,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "corridor-16",
+      "kind": "coin",
+      "x": 5311,
+      "y": 423,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "dust-16",
+      "kind": "decoration",
+      "x": 5316,
+      "y": 284,
+      "w": 12,
+      "h": 9,
+      "visual": {
+        "asset": "rubble",
+        "alpha": 0.5
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 19,
+        "period": 4
+      }
+    },
+    {
+      "id": "prop-17",
+      "kind": "decoration",
+      "x": 5532,
+      "y": 372,
+      "w": 73,
+      "h": 73,
+      "visual": {
+        "asset": "fan",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "fps": 13,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "fps": 13,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lamp-17",
+      "kind": "decoration",
+      "x": 5576,
+      "y": 71,
+      "w": 80,
+      "h": 61,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "prop-18",
+      "kind": "decoration",
+      "x": 5848,
+      "y": 324,
+      "w": 81,
+      "h": 121,
+      "visual": {
+        "asset": "tank",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "fps": 5,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "fps": 5,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lamp-18",
+      "kind": "decoration",
+      "x": 5892,
+      "y": 103,
+      "w": 80,
+      "h": 61,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "corridor-18",
+      "kind": "coin",
+      "x": 5943,
+      "y": 423,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "prop-19",
+      "kind": "decoration",
+      "x": 6164,
+      "y": 370,
+      "w": 95,
+      "h": 75,
+      "visual": {
+        "asset": "panel",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lamp-19",
+      "kind": "decoration",
+      "x": 6208,
+      "y": 87,
+      "w": 80,
+      "h": 61,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "prop-20",
+      "kind": "decoration",
+      "x": 6480,
+      "y": 372,
+      "w": 73,
+      "h": 73,
+      "visual": {
+        "asset": "fan",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "fps": 13,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "fps": 13,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lamp-20",
+      "kind": "decoration",
+      "x": 6524,
+      "y": 71,
+      "w": 80,
+      "h": 61,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "corridor-20",
+      "kind": "coin",
+      "x": 6575,
+      "y": 423,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "dust-20",
+      "kind": "decoration",
+      "x": 6580,
+      "y": 284,
+      "w": 12,
+      "h": 9,
+      "visual": {
+        "asset": "rubble",
+        "alpha": 0.5
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 19,
+        "period": 5
+      }
+    },
+    {
+      "id": "prop-21",
+      "kind": "decoration",
+      "x": 6796,
+      "y": 324,
+      "w": 81,
+      "h": 121,
+      "visual": {
+        "asset": "tank",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "fps": 5,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "fps": 5,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lamp-21",
+      "kind": "decoration",
+      "x": 6840,
+      "y": 103,
+      "w": 80,
+      "h": 61,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "prop-22",
+      "kind": "decoration",
+      "x": 7112,
+      "y": 370,
+      "w": 95,
+      "h": 75,
+      "visual": {
+        "asset": "panel",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lamp-22",
+      "kind": "decoration",
+      "x": 7156,
+      "y": 87,
+      "w": 80,
+      "h": 61,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "corridor-22",
+      "kind": "coin",
+      "x": 7207,
+      "y": 423,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "prop-23",
+      "kind": "decoration",
+      "x": 7428,
+      "y": 372,
+      "w": 73,
+      "h": 73,
+      "visual": {
+        "asset": "fan",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "fps": 13,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "fps": 13,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lamp-23",
+      "kind": "decoration",
+      "x": 7472,
+      "y": 71,
+      "w": 80,
+      "h": 61,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "prop-24",
+      "kind": "decoration",
+      "x": 7744,
+      "y": 324,
+      "w": 81,
+      "h": 121,
+      "visual": {
+        "asset": "tank",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "fps": 5,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "fps": 5,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lamp-24",
+      "kind": "decoration",
+      "x": 7788,
+      "y": 103,
+      "w": 80,
+      "h": 61,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "corridor-24",
+      "kind": "coin",
+      "x": 7839,
+      "y": 423,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "dust-24",
+      "kind": "decoration",
+      "x": 7844,
+      "y": 284,
+      "w": 12,
+      "h": 9,
+      "visual": {
+        "asset": "rubble",
+        "alpha": 0.5
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 19,
+        "period": 3
+      }
+    },
+    {
+      "id": "prop-25",
+      "kind": "decoration",
+      "x": 8060,
+      "y": 370,
+      "w": 95,
+      "h": 75,
+      "visual": {
+        "asset": "panel",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lamp-25",
+      "kind": "decoration",
+      "x": 8104,
+      "y": 87,
+      "w": 80,
+      "h": 61,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              3,
+              3,
+              4,
+              5,
+              3
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              3,
+              3,
+              4,
+              5,
+              3
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "prop-26",
+      "kind": "decoration",
+      "x": 8376,
+      "y": 375,
+      "w": 69,
+      "h": 70,
+      "visual": {
+        "asset": "crate",
+        "depth": -8
+      }
+    },
+    {
+      "id": "lamp-26",
+      "kind": "decoration",
+      "x": 8420,
+      "y": 71,
+      "w": 80,
+      "h": 61,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              3,
+              3,
+              4,
+              5,
+              3
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              3,
+              3,
+              4,
+              5,
+              3
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "corridor-26",
+      "kind": "coin",
+      "x": 8471,
+      "y": 423,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "prop-27",
+      "kind": "decoration",
+      "x": 8692,
+      "y": 372,
+      "w": 73,
+      "h": 73,
+      "visual": {
+        "asset": "fan",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "fps": 13,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "fps": 13,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lamp-27",
+      "kind": "decoration",
+      "x": 8736,
+      "y": 103,
+      "w": 80,
+      "h": 61,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              3,
+              3,
+              4,
+              5,
+              3
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              3,
+              3,
+              4,
+              5,
+              3
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "prop-28",
+      "kind": "decoration",
+      "x": 9008,
+      "y": 370,
+      "w": 95,
+      "h": 75,
+      "visual": {
+        "asset": "panel",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lamp-28",
+      "kind": "decoration",
+      "x": 9052,
+      "y": 87,
+      "w": 80,
+      "h": 61,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              3,
+              3,
+              4,
+              5,
+              3
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              3,
+              3,
+              4,
+              5,
+              3
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "corridor-28",
+      "kind": "coin",
+      "x": 9103,
+      "y": 423,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "dust-28",
+      "kind": "decoration",
+      "x": 9108,
+      "y": 284,
+      "w": 12,
+      "h": 9,
+      "visual": {
+        "asset": "rubble",
+        "alpha": 0.5
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 19,
+        "period": 4
+      }
+    },
+    {
+      "id": "prop-29",
+      "kind": "decoration",
+      "x": 9324,
+      "y": 375,
+      "w": 69,
+      "h": 70,
+      "visual": {
+        "asset": "crate",
+        "depth": -8
+      }
+    },
+    {
+      "id": "lamp-29",
+      "kind": "decoration",
+      "x": 9368,
+      "y": 71,
+      "w": 80,
+      "h": 61,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              3,
+              3,
+              4,
+              5,
+              3
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              3,
+              3,
+              4,
+              5,
+              3
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "prop-30",
+      "kind": "decoration",
+      "x": 9640,
+      "y": 372,
+      "w": 73,
+      "h": 73,
+      "visual": {
+        "asset": "fan",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "fps": 13,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "fps": 13,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lamp-30",
+      "kind": "decoration",
+      "x": 9684,
+      "y": 103,
+      "w": 80,
+      "h": 61,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              3,
+              3,
+              4,
+              5,
+              3
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              3,
+              3,
+              4,
+              5,
+              3
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "corridor-30",
+      "kind": "coin",
+      "x": 9735,
+      "y": 423,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "prop-31",
+      "kind": "decoration",
+      "x": 9956,
+      "y": 370,
+      "w": 95,
+      "h": 75,
+      "visual": {
+        "asset": "panel",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 5,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lamp-31",
+      "kind": "decoration",
+      "x": 10000,
+      "y": 87,
+      "w": 80,
+      "h": 61,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              3,
+              3,
+              4,
+              5,
+              3
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              3,
+              3,
+              4,
+              5,
+              3
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "prop-32",
+      "kind": "decoration",
+      "x": 10272,
+      "y": 375,
+      "w": 69,
+      "h": 70,
+      "visual": {
+        "asset": "crate",
+        "depth": -8
+      }
+    },
+    {
+      "id": "lamp-32",
+      "kind": "decoration",
+      "x": 10316,
+      "y": 71,
+      "w": 80,
+      "h": 61,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              3,
+              3,
+              4,
+              5,
+              3
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              3,
+              3,
+              4,
+              5,
+              3
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "corridor-32",
+      "kind": "coin",
+      "x": 10367,
+      "y": 423,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "dust-32",
+      "kind": "decoration",
+      "x": 10372,
+      "y": 284,
+      "w": 12,
+      "h": 9,
+      "visual": {
+        "asset": "rubble",
+        "alpha": 0.5
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 19,
+        "period": 5
+      }
+    },
+    {
+      "id": "prop-33",
+      "kind": "decoration",
+      "x": 10588,
+      "y": 372,
+      "w": 73,
+      "h": 73,
+      "visual": {
+        "asset": "fan",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "fps": 13,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "fps": 13,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "lamp-33",
+      "kind": "decoration",
+      "x": 10632,
+      "y": 103,
+      "w": 80,
+      "h": 61,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              3,
+              3,
+              4,
+              5,
+              3
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              3,
+              3,
+              4,
+              5,
+              3
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "intro",
+      "kind": "decoration",
+      "x": 99,
+      "y": 309,
+      "w": 62,
+      "h": 48,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 6,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 6,
+            "repeat": -1
+          }
+        }
+      },
+      "text": "Ontsnap uit de bunker voordat alles instort!"
+    },
+    {
+      "id": "warning-sensor-0",
+      "kind": "objective",
+      "x": 2020,
+      "y": 326,
+      "w": 76,
+      "h": 126
+    },
+    {
+      "id": "warning-light-0",
+      "kind": "decoration",
+      "x": 2200,
+      "y": 190,
+      "w": 69,
+      "h": 55,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 7,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 7,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "ceiling-rubble-0",
+      "kind": "falling",
+      "x": 2320,
+      "y": 187,
+      "w": 45,
+      "h": 32,
+      "enabled": false,
+      "visual": {
+        "asset": "rubble"
+      }
+    },
+    {
+      "id": "warning-sensor-1",
+      "kind": "objective",
+      "x": 3410,
+      "y": 326,
+      "w": 76,
+      "h": 126
+    },
+    {
+      "id": "warning-light-1",
+      "kind": "decoration",
+      "x": 3590,
+      "y": 190,
+      "w": 69,
+      "h": 55,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 7,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 7,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "ceiling-rubble-1",
+      "kind": "falling",
+      "x": 3710,
+      "y": 187,
+      "w": 45,
+      "h": 32,
+      "enabled": false,
+      "visual": {
+        "asset": "rubble"
+      }
+    },
+    {
+      "id": "warning-sensor-2",
+      "kind": "objective",
+      "x": 5230,
+      "y": 326,
+      "w": 76,
+      "h": 126
+    },
+    {
+      "id": "warning-light-2",
+      "kind": "decoration",
+      "x": 5410,
+      "y": 190,
+      "w": 69,
+      "h": 55,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 7,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 7,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "ceiling-rubble-2",
+      "kind": "falling",
+      "x": 5530,
+      "y": 187,
+      "w": 45,
+      "h": 32,
+      "enabled": false,
+      "visual": {
+        "asset": "rubble"
+      }
+    },
+    {
+      "id": "ladder-balcony-0",
+      "kind": "platform",
+      "x": 1689,
+      "y": 337,
+      "w": 112,
+      "h": 21,
+      "visual": {
+        "asset": "floor"
+      }
+    },
+    {
+      "id": "ladder-0",
+      "kind": "ladder",
+      "x": 1670,
+      "y": 326,
+      "w": 26,
+      "h": 126,
+      "ladder": {
+        "speed": 146
+      },
+      "visual": {
+        "asset": "ladder",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "balcony-coin-0",
+      "kind": "coin",
+      "x": 1746,
+      "y": 307,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "ladder-balcony-1",
+      "kind": "platform",
+      "x": 4769,
+      "y": 337,
+      "w": 112,
+      "h": 21,
+      "visual": {
+        "asset": "floor"
+      }
+    },
+    {
+      "id": "ladder-1",
+      "kind": "ladder",
+      "x": 4750,
+      "y": 326,
+      "w": 26,
+      "h": 126,
+      "ladder": {
+        "speed": 146
+      },
+      "visual": {
+        "asset": "ladder",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "balcony-coin-1",
+      "kind": "coin",
+      "x": 4826,
+      "y": 307,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "ladder-balcony-2",
+      "kind": "platform",
+      "x": 6389,
+      "y": 337,
+      "w": 112,
+      "h": 21,
+      "visual": {
+        "asset": "floor"
+      }
+    },
+    {
+      "id": "ladder-2",
+      "kind": "ladder",
+      "x": 6370,
+      "y": 326,
+      "w": 26,
+      "h": 126,
+      "ladder": {
+        "speed": 146
+      },
+      "visual": {
+        "asset": "ladder",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "balcony-coin-2",
+      "kind": "coin",
+      "x": 6446,
+      "y": 307,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "ambush-sensor",
+      "kind": "objective",
+      "x": 5900,
+      "y": 339,
+      "w": 110,
+      "h": 113
+    },
+    {
+      "id": "ambush-warning",
+      "kind": "decoration",
+      "x": 6100,
+      "y": 220,
+      "w": 70,
+      "h": 55,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 9,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 9,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "ambush-wall",
+      "kind": "decoration",
+      "x": 6343,
+      "y": 313,
+      "w": 78,
+      "h": 139,
+      "visual": {
+        "asset": "concrete",
+        "mode": "tile",
+        "depth": 5
+      }
+    },
+    {
+      "id": "wall-sensor",
+      "kind": "objective",
+      "x": 6035,
+      "y": 324,
+      "w": 82,
+      "h": 128
+    },
+    {
+      "id": "hidden-mutant",
+      "kind": "enemy",
+      "x": 6355,
+      "y": 401,
+      "w": 42,
+      "h": 51,
+      "enabled": false,
+      "visual": {
+        "asset": "ambush",
+        "animations": {
+          "inactive": {
+            "frames": [
+              5
+            ],
+            "fps": 6,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 8,
+            "repeat": -1
+          }
+        }
+      },
+      "enemy": {
+        "name": "Verborgen mutant",
+        "behavior": {
+          "move": "patrol",
+          "range": 30,
+          "speed": 57
+        },
+        "damage": 1
+      }
+    },
+    {
+      "id": "secret-latch",
+      "kind": "teleporter",
+      "x": 6810,
+      "y": 419,
+      "w": 76,
+      "h": 33,
+      "visual": {
+        "asset": "hatch"
+      },
+      "portal": {
+        "destination": {
+          "x": 11625,
+          "y": 422
+        }
+      }
+    },
+    {
+      "id": "vault-secret",
+      "kind": "secret",
+      "x": 11618,
+      "y": 398,
+      "w": 70,
+      "h": 54,
+      "visual": {
+        "asset": "hatch",
+        "alpha": 0
+      },
+      "text": "Verborgen voorraadruimte!"
+    },
+    {
+      "id": "vault-return",
+      "kind": "teleporter",
+      "x": 11550,
+      "y": 387,
+      "w": 46,
+      "h": 65,
+      "visual": {
+        "asset": "ladder"
+      },
+      "portal": {
+        "destination": {
+          "x": 6920,
+          "y": 422
+        }
+      }
+    },
+    {
+      "id": "vault-chest",
+      "kind": "chest",
+      "x": 11893,
+      "y": 405,
+      "w": 69,
+      "h": 47,
+      "visual": {
+        "asset": "chest",
+        "animations": {
+          "open": {
+            "frames": [
+              1
+            ],
+            "fps": 6,
+            "repeat": -1
+          }
+        }
+      },
+      "chest": {
+        "rewards": [
+          {
+            "kind": "coin",
+            "amount": 12
+          },
+          {
+            "kind": "bonus"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vault-coin-0",
+      "kind": "coin",
+      "x": 11695,
+      "y": 422,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "vault-coin-1",
+      "kind": "coin",
+      "x": 11720,
+      "y": 422,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "vault-coin-2",
+      "kind": "coin",
+      "x": 11745,
+      "y": 422,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "vault-coin-3",
+      "kind": "coin",
+      "x": 11770,
+      "y": 422,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "vault-coin-4",
+      "kind": "coin",
+      "x": 11795,
+      "y": 422,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "vault-coin-5",
+      "kind": "coin",
+      "x": 11820,
+      "y": 422,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "vault-coin-6",
+      "kind": "coin",
+      "x": 11845,
+      "y": 422,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "vault-coin-7",
+      "kind": "coin",
+      "x": 11870,
+      "y": 422,
+      "w": 19,
+      "h": 20
+    },
+    {
+      "id": "arena-hint",
+      "kind": "decoration",
+      "x": 7800,
+      "y": 291,
+      "w": 70,
+      "h": 54,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 6,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 6,
+            "repeat": -1
+          }
+        }
+      },
+      "text": "Ontwijk de mutant. Bedien de noodpers aan de overkant met ↑."
+    },
+    {
+      "id": "arena-entry",
+      "kind": "objective",
+      "x": 7860,
+      "y": 325,
+      "w": 81,
+      "h": 127
+    },
+    {
+      "id": "press-guide-0",
+      "kind": "decoration",
+      "x": 8140,
+      "y": 27,
+      "w": 51,
+      "h": 234,
+      "visual": {
+        "asset": "press-guide",
+        "depth": -6
+      }
+    },
+    {
+      "id": "press-guide-1",
+      "kind": "decoration",
+      "x": 8191,
+      "y": 27,
+      "w": 51,
+      "h": 234,
+      "visual": {
+        "asset": "press-guide",
+        "depth": -6
+      }
+    },
+    {
+      "id": "press-guide-2",
+      "kind": "decoration",
+      "x": 8242,
+      "y": 27,
+      "w": 51,
+      "h": 234,
+      "visual": {
+        "asset": "press-guide",
+        "depth": -6
+      }
+    },
+    {
+      "id": "press-guide-3",
+      "kind": "decoration",
+      "x": 8293,
+      "y": 27,
+      "w": 51,
+      "h": 234,
+      "visual": {
+        "asset": "press-guide",
+        "depth": -6
+      }
+    },
+    {
+      "id": "press-guide-4",
+      "kind": "decoration",
+      "x": 8344,
+      "y": 27,
+      "w": 51,
+      "h": 234,
+      "visual": {
+        "asset": "press-guide",
+        "depth": -6
+      }
+    },
+    {
+      "id": "press-guide-5",
+      "kind": "decoration",
+      "x": 8395,
+      "y": 27,
+      "w": 51,
+      "h": 234,
+      "visual": {
+        "asset": "press-guide",
+        "depth": -6
+      }
+    },
+    {
+      "id": "crusher",
+      "kind": "decoration",
+      "x": 8140,
+      "y": 132,
+      "w": 318,
+      "h": 64,
+      "visual": {
+        "asset": "press"
+      }
+    },
+    {
+      "id": "crusher-fall",
+      "kind": "decoration",
+      "x": 8140,
+      "y": 342,
+      "w": 318,
+      "h": 64,
+      "enabled": false,
+      "visual": {
+        "asset": "press",
+        "animations": {
+          "inactive": {
+            "frames": [
+              1
+            ],
+            "fps": 6,
+            "repeat": -1
+          }
+        },
+        "depth": 3
+      }
+    },
+    {
+      "id": "great-mutant",
+      "kind": "enemy",
+      "x": 8240,
+      "y": 378,
+      "w": 144,
+      "h": 74,
+      "visual": {
+        "asset": "boss",
+        "animations": {
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 5,
+            "repeat": -1
+          },
+          "attack": {
+            "frames": [
+              3
+            ],
+            "fps": 6,
+            "repeat": -1
+          },
+          "defeat": {
+            "frames": [
+              4,
+              5
+            ],
+            "fps": 5,
+            "repeat": 0
+          }
+        }
+      },
+      "enemy": {
+        "name": "De Grote Mutant",
+        "boss": true,
+        "bar": true,
+        "hp": 1,
+        "accepts": [
+          "event"
+        ],
+        "intro": "De Grote Mutant! De noodpers is je uitweg.",
+        "behavior": {
+          "move": "patrol",
+          "range": 78,
+          "speed": 48,
+          "detect": 520,
+          "interval": 2.1,
+          "shoot": {
+            "speed": 174,
+            "direction": "horizontal"
+          }
+        },
+        "defeated": [
+          {
+            "type": "object",
+            "target": "blast-door",
+            "action": "open"
+          },
+          {
+            "type": "object",
+            "target": "crusher",
+            "action": "hide"
+          },
+          {
+            "type": "object",
+            "target": "crusher-fall",
+            "action": "enable"
+          },
+          {
+            "type": "object",
+            "target": "escape-rubble-0",
+            "action": "enable"
+          },
+          {
+            "type": "object",
+            "target": "escape-rubble-1",
+            "action": "enable"
+          },
+          {
+            "type": "object",
+            "target": "escape-rubble-2",
+            "action": "enable"
+          },
+          {
+            "type": "object",
+            "target": "escape-rubble-3",
+            "action": "enable"
+          },
+          {
+            "type": "message",
+            "text": "De noodpers heeft de mutant verslagen. De bunker stort in. Ren!"
+          }
+        ]
+      }
+    },
+    {
+      "id": "crusher-lever",
+      "kind": "switch",
+      "x": 8855,
+      "y": 397,
+      "w": 41,
+      "h": 55,
+      "visual": {
+        "asset": "lever",
+        "animations": {
+          "active": {
+            "frames": [
+              1
+            ],
+            "fps": 6,
+            "repeat": -1
+          }
+        }
+      },
+      "trigger": {
+        "mode": "once",
+        "on": [
+          {
+            "type": "object",
+            "target": "great-mutant",
+            "action": "damage"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blast-door",
+      "kind": "door",
+      "x": 9030,
+      "y": 0,
+      "w": 39,
+      "h": 452,
+      "visual": {
+        "asset": "door",
+        "animations": {
+          "open": {
+            "frames": [
+              1
+            ],
+            "fps": 6,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "escape-warning-0",
+      "kind": "decoration",
+      "x": 9062,
+      "y": 187,
+      "w": 70,
+      "h": 55,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 8,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 8,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "escape-rubble-0",
+      "kind": "falling",
+      "x": 9210,
+      "y": 172,
+      "w": 49,
+      "h": 39,
+      "enabled": false,
+      "visual": {
+        "asset": "rubble",
+        "animations": {
+          "inactive": {
+            "frames": [
+              4
+            ],
+            "fps": 6,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "escape-warning-1",
+      "kind": "decoration",
+      "x": 9622,
+      "y": 187,
+      "w": 70,
+      "h": 55,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 8,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 8,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "escape-rubble-1",
+      "kind": "falling",
+      "x": 9770,
+      "y": 172,
+      "w": 49,
+      "h": 39,
+      "enabled": false,
+      "visual": {
+        "asset": "rubble",
+        "animations": {
+          "inactive": {
+            "frames": [
+              4
+            ],
+            "fps": 6,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "escape-warning-2",
+      "kind": "decoration",
+      "x": 10117,
+      "y": 187,
+      "w": 70,
+      "h": 55,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 8,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 8,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "escape-rubble-2",
+      "kind": "falling",
+      "x": 10265,
+      "y": 172,
+      "w": 49,
+      "h": 39,
+      "enabled": false,
+      "visual": {
+        "asset": "rubble",
+        "animations": {
+          "inactive": {
+            "frames": [
+              4
+            ],
+            "fps": 6,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "escape-warning-3",
+      "kind": "decoration",
+      "x": 10672,
+      "y": 187,
+      "w": 70,
+      "h": 55,
+      "visual": {
+        "asset": "lamp",
+        "animations": {
+          "idle": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 8,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 8,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "escape-rubble-3",
+      "kind": "falling",
+      "x": 10820,
+      "y": 172,
+      "w": 49,
+      "h": 39,
+      "enabled": false,
+      "visual": {
+        "asset": "rubble",
+        "animations": {
+          "inactive": {
+            "frames": [
+              4
+            ],
+            "fps": 6,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "finish",
+      "kind": "finish",
+      "x": 11112,
+      "y": 342,
+      "w": 66,
+      "h": 110,
+      "visual": {
+        "asset": "door",
+        "frame": 1
+      }
+    }
+  ]
+}
