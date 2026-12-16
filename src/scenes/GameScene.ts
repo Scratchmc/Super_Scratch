@@ -28,7 +28,14 @@ type Obj = Block & {
   attackUntil?: number;
   defeatedAt?: number;
 };
-type Shot = Rect & { vx: number; vy: number; ttl: number; damage?: number; target?: string };
+type Shot = Rect & {
+  vx: number;
+  vy: number;
+  ttl: number;
+  damage?: number;
+  target?: string;
+  shooter?: string;
+};
 export type GameHooks = {
   hud: (
     run: Run,
@@ -1056,7 +1063,10 @@ export class GameScene extends Phaser.Scene {
         !this.assetRenderer?.draw(
           `shot:${i}`,
           s,
-          this.level.styles?.[s.target ? 'playerProjectile' : 'projectile'],
+          s.target
+            ? this.level.styles?.playerProjectile
+            : ((s.shooter ? this.level.styles?.['projectile:' + s.shooter] : undefined) ??
+                this.level.styles?.projectile),
           'idle',
           artTime,
           this.cam,

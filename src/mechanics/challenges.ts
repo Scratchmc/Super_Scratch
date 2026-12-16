@@ -199,6 +199,7 @@ export class Challenges {
               vy: Math.sin(angle + offset) * b.shoot.speed,
               ttl: 4,
               damage: e.damage,
+              shooter: o.id,
             });
           o.attackUntil = h.elapsed + 0.3;
         }

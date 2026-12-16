@@ -187,3 +187,7 @@ Volledige gesimuleerde route 57,53 s. Met opzettelijk levensverlies na de eerste
 ## 2026-12-16 — APOCALYPS
 
 De volledige simulatie met standaardbediening duurde 45,33 s, en 77,86 s inclusief opzettelijk levensverlies bij de arena en een tweede route vanaf de start. Gerichte tests bevestigen de puinwaarschuwing, hinderlaag, noodpers, blijvend geopende ontsnappingsdeur en eenmalige beloning van de voorraadkamer. De ingebouwde browser gaf een time-out op de lokale preview. Zie [route en testbewijs](APOCALYPS.md).
+
+## 2026-12-16 — RUN TO THE GYM
+
+Hoofdroute met gesimuleerde bediening 35,47 s. Met opzettelijk levensverlies vóór en bij het checkpoint respectievelijk 42,62 s en 37,54 s. Geheime kamer, de drie power-ups, herkenbare projectielen, herstel en finish automatisch gecontroleerd. De ingebouwde browser gaf een time-out op de lokale preview. Zie [route en testbewijs](RUN_TO_THE_GYM.md).

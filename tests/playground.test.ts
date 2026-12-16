@@ -31,6 +31,7 @@ describe('Playground', () => {
       'the-last-portal/level.json',
       'the-dragons-key/level.json',
       'apocalyps/level.json',
+      'run-to-the-gym/level.json',
     ]);
     expect(levelSchema.safeParse(makeZone(zones[0])).success).toBe(false);
   });

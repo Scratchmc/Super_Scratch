@@ -1,0 +1,3338 @@
+{
+  "id": "run-to-the-gym",
+  "version": 1,
+  "name": "RUN TO THE GYM",
+  "difficulty": "Medium",
+  "tutorial": false,
+  "targetTime": 42,
+  "makers": [
+    {
+      "name": "Nina",
+      "avatar": "#E498B3",
+      "avatarAsset": "nina"
+    },
+    {
+      "name": "Hugo",
+      "avatar": "#7BB1A5",
+      "avatarAsset": "hugo"
+    }
+  ],
+  "story": "Mike wil naar de sportschool. Joep, Sam en Bo staan langs de winkelstraat met een andere warming-up in gedachten: burgers en pizza’s gooien. Ontwijk het eten, ontdek de achterdeur van de snackbar en sprint naar Mike’s Gym voor je medaille.",
+  "goal": "Bereik Mike’s Gym en verdien je medaille.",
+  "instructions": "← → bewegen · Spatie springen · ↑ bij de achterdeur van de snackbar. Pak sneakers, wortel of water voor een tijdelijke boost.",
+  "palette": {
+    "sky": "#614885",
+    "far": "#92508a",
+    "near": "#a16576",
+    "ground": "#954b58",
+    "accent": "#ffd36d"
+  },
+  "character": {
+    "name": "Mike",
+    "color": "#9b83b9",
+    "visual": {
+      "asset": "mike",
+      "fit": "native",
+      "offsetX": -11,
+      "offsetY": -17,
+      "animations": {
+        "idle": {
+          "frames": [
+            0
+          ],
+          "fps": 6,
+          "repeat": -1
+        },
+        "walk": {
+          "frames": [
+            0,
+            1,
+            0,
+            2
+          ],
+          "fps": 12,
+          "repeat": -1
+        },
+        "jump": {
+          "frames": [
+            3
+          ],
+          "fps": 6,
+          "repeat": -1
+        },
+        "fall": {
+          "frames": [
+            4
+          ],
+          "fps": 6,
+          "repeat": -1
+        },
+        "hurt": {
+          "frames": [
+            5
+          ],
+          "fps": 6,
+          "repeat": -1
+        },
+        "victory": {
+          "frames": [
+            6,
+            7
+          ],
+          "fps": 5,
+          "repeat": -1
+        }
+      }
+    }
+  },
+  "spawn": {
+    "x": 64,
+    "y": 422
+  },
+  "world": {
+    "width": 10360,
+    "height": 540
+  },
+  "music": {
+    "tempo": 154,
+    "notes": [
+      60,
+      64,
+      67,
+      72,
+      69,
+      67,
+      64,
+      67,
+      62,
+      65,
+      69,
+      74,
+      72,
+      69,
+      65,
+      67
+    ]
+  },
+  "assets": {
+    "mike": {
+      "type": "sheet",
+      "src": "assets/run-to-the-gym/mike.png",
+      "frameWidth": 44,
+      "frameHeight": 48,
+      "frameCount": 8
+    },
+    "friend-0": {
+      "type": "sheet",
+      "src": "assets/run-to-the-gym/friend-0.png",
+      "frameWidth": 43,
+      "frameHeight": 46,
+      "frameCount": 2
+    },
+    "friend-1": {
+      "type": "sheet",
+      "src": "assets/run-to-the-gym/friend-1.png",
+      "frameWidth": 43,
+      "frameHeight": 46,
+      "frameCount": 2
+    },
+    "friend-2": {
+      "type": "sheet",
+      "src": "assets/run-to-the-gym/friend-2.png",
+      "frameWidth": 43,
+      "frameHeight": 46,
+      "frameCount": 2
+    },
+    "burger": {
+      "type": "image",
+      "src": "assets/run-to-the-gym/burger.png"
+    },
+    "pizza": {
+      "type": "image",
+      "src": "assets/run-to-the-gym/pizza.png"
+    },
+    "sneaker": {
+      "type": "image",
+      "src": "assets/run-to-the-gym/sneaker.png"
+    },
+    "carrot": {
+      "type": "image",
+      "src": "assets/run-to-the-gym/carrot.png"
+    },
+    "bottle": {
+      "type": "image",
+      "src": "assets/run-to-the-gym/bottle.png"
+    },
+    "medal": {
+      "type": "image",
+      "src": "assets/run-to-the-gym/medal.png"
+    },
+    "brick": {
+      "type": "image",
+      "src": "assets/run-to-the-gym/brick.png"
+    },
+    "lift": {
+      "type": "image",
+      "src": "assets/run-to-the-gym/lift.png"
+    },
+    "spring": {
+      "type": "image",
+      "src": "assets/run-to-the-gym/spring.png"
+    },
+    "flag": {
+      "type": "sheet",
+      "src": "assets/run-to-the-gym/flag.png",
+      "frameWidth": 44,
+      "frameHeight": 65,
+      "frameCount": 2
+    },
+    "car": {
+      "type": "sheet",
+      "src": "assets/run-to-the-gym/car.png",
+      "frameWidth": 112,
+      "frameHeight": 50,
+      "frameCount": 2
+    },
+    "bike": {
+      "type": "image",
+      "src": "assets/run-to-the-gym/bike.png"
+    },
+    "terrace": {
+      "type": "sheet",
+      "src": "assets/run-to-the-gym/terrace.png",
+      "frameWidth": 98,
+      "frameHeight": 95,
+      "frameCount": 2
+    },
+    "bird": {
+      "type": "sheet",
+      "src": "assets/run-to-the-gym/bird.png",
+      "frameWidth": 34,
+      "frameHeight": 16,
+      "frameCount": 3
+    },
+    "steam": {
+      "type": "sheet",
+      "src": "assets/run-to-the-gym/steam.png",
+      "frameWidth": 48,
+      "frameHeight": 58,
+      "frameCount": 6
+    },
+    "planter": {
+      "type": "image",
+      "src": "assets/run-to-the-gym/planter.png"
+    },
+    "shop": {
+      "type": "sheet",
+      "src": "assets/run-to-the-gym/shop.png",
+      "frameWidth": 160,
+      "frameHeight": 126,
+      "frameCount": 2
+    },
+    "back-door": {
+      "type": "sheet",
+      "src": "assets/run-to-the-gym/back-door.png",
+      "frameWidth": 61,
+      "frameHeight": 100,
+      "frameCount": 2
+    },
+    "gym": {
+      "type": "sheet",
+      "src": "assets/run-to-the-gym/gym.png",
+      "frameWidth": 150,
+      "frameHeight": 142,
+      "frameCount": 2
+    },
+    "gym-door": {
+      "type": "sheet",
+      "src": "assets/run-to-the-gym/gym-door.png",
+      "frameWidth": 62,
+      "frameHeight": 114,
+      "frameCount": 2
+    },
+    "city": {
+      "type": "image",
+      "src": "assets/run-to-the-gym/city.png"
+    },
+    "shops": {
+      "type": "image",
+      "src": "assets/run-to-the-gym/shops.png"
+    },
+    "vault-wall": {
+      "type": "image",
+      "src": "assets/run-to-the-gym/vault-wall.png"
+    },
+    "foreground": {
+      "type": "image",
+      "src": "assets/run-to-the-gym/foreground.png"
+    },
+    "nina": {
+      "type": "image",
+      "src": "assets/run-to-the-gym/nina.png"
+    },
+    "hugo": {
+      "type": "image",
+      "src": "assets/run-to-the-gym/hugo.png"
+    },
+    "ending-hero": {
+      "type": "image",
+      "src": "assets/run-to-the-gym/ending-hero.png"
+    },
+    "victory": {
+      "type": "image",
+      "src": "assets/run-to-the-gym/victory.png"
+    },
+    "illustrated-cover": {
+      "type": "image",
+      "src": "assets/run-to-the-gym/illustrated-cover.png"
+    }
+  },
+  "styles": {
+    "projectile": {
+      "asset": "burger",
+      "fit": "native",
+      "offsetX": -6,
+      "offsetY": -6
+    },
+    "projectile:joep-first": {
+      "asset": "burger",
+      "fit": "native",
+      "offsetX": -7,
+      "offsetY": -6
+    },
+    "projectile:sam-first": {
+      "asset": "pizza",
+      "fit": "native",
+      "offsetX": -7,
+      "offsetY": -6
+    },
+    "projectile:joep-sprint": {
+      "asset": "burger",
+      "fit": "native",
+      "offsetX": -7,
+      "offsetY": -6
+    },
+    "projectile:sam-sprint": {
+      "asset": "pizza",
+      "fit": "native",
+      "offsetX": -7,
+      "offsetY": -6
+    },
+    "projectile:bo-sprint": {
+      "asset": "burger",
+      "fit": "native",
+      "offsetX": -7,
+      "offsetY": -6
+    }
+  },
+  "events": [
+    {
+      "id": "open-gym",
+      "when": [
+        {
+          "condition": {
+            "type": "visit",
+            "ids": [
+              "gym-approach"
+            ]
+          },
+          "label": "Bereik Mike’s Gym"
+        }
+      ],
+      "actions": [
+        {
+          "type": "object",
+          "target": "gym-doors",
+          "action": "open"
+        },
+        {
+          "type": "message",
+          "text": "Missie voltooid! Je medaille ligt klaar."
+        }
+      ]
+    }
+  ],
+  "presentation": {
+    "card": "illustrated-cover",
+    "story": "illustrated-cover",
+    "completion": "victory"
+  },
+  "background": {
+    "layers": [
+      {
+        "id": "city-sky",
+        "visual": {
+          "asset": "city"
+        },
+        "width": 960,
+        "height": 540,
+        "parallax": 0.16
+      },
+      {
+        "id": "near-shopfronts",
+        "visual": {
+          "asset": "shops"
+        },
+        "width": 960,
+        "height": 540,
+        "parallax": 0.62
+      },
+      {
+        "id": "vault-wall-9740",
+        "x": 9740,
+        "width": 620,
+        "height": 540,
+        "visual": {
+          "asset": "vault-wall",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": false
+      },
+      {
+        "id": "foreground-0",
+        "x": 0,
+        "width": 1920,
+        "height": 540,
+        "visual": {
+          "asset": "foreground",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": true
+      },
+      {
+        "id": "foreground-1920",
+        "x": 1920,
+        "width": 1920,
+        "height": 540,
+        "visual": {
+          "asset": "foreground",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": true
+      },
+      {
+        "id": "foreground-3840",
+        "x": 3840,
+        "width": 1920,
+        "height": 540,
+        "visual": {
+          "asset": "foreground",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": true
+      },
+      {
+        "id": "foreground-5760",
+        "x": 5760,
+        "width": 1920,
+        "height": 540,
+        "visual": {
+          "asset": "foreground",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": true
+      },
+      {
+        "id": "foreground-7680",
+        "x": 7680,
+        "width": 1830,
+        "height": 540,
+        "visual": {
+          "asset": "foreground",
+          "mode": "tile",
+          "scale": 2
+        },
+        "parallax": 1,
+        "repeatX": false,
+        "foreground": true
+      }
+    ]
+  },
+  "objects": [
+    {
+      "id": "street-0",
+      "kind": "ground",
+      "x": 0,
+      "y": 452,
+      "w": 960,
+      "h": 74,
+      "visual": {
+        "asset": "brick",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "bridge-0",
+      "kind": "movingY",
+      "x": 1000,
+      "y": 411,
+      "w": 61,
+      "h": 18,
+      "range": 12,
+      "speed": 27,
+      "visual": {
+        "asset": "lift"
+      }
+    },
+    {
+      "id": "guide-0",
+      "kind": "coin",
+      "x": 1015,
+      "y": 369,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-1",
+      "kind": "ground",
+      "x": 1087,
+      "y": 452,
+      "w": 703,
+      "h": 74,
+      "visual": {
+        "asset": "brick",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "bridge-1",
+      "kind": "movingX",
+      "x": 1830,
+      "y": 411,
+      "w": 61,
+      "h": 18,
+      "range": 12,
+      "speed": 27,
+      "visual": {
+        "asset": "lift"
+      }
+    },
+    {
+      "id": "guide-1",
+      "kind": "coin",
+      "x": 1845,
+      "y": 369,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-2",
+      "kind": "ground",
+      "x": 1917,
+      "y": 452,
+      "w": 613,
+      "h": 74,
+      "visual": {
+        "asset": "brick",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "bridge-2",
+      "kind": "movingY",
+      "x": 2570,
+      "y": 411,
+      "w": 61,
+      "h": 18,
+      "range": 12,
+      "speed": 27,
+      "visual": {
+        "asset": "lift"
+      }
+    },
+    {
+      "id": "guide-2",
+      "kind": "coin",
+      "x": 2585,
+      "y": 369,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-3",
+      "kind": "ground",
+      "x": 2657,
+      "y": 452,
+      "w": 833,
+      "h": 74,
+      "visual": {
+        "asset": "brick",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "bridge-3",
+      "kind": "movingX",
+      "x": 3530,
+      "y": 411,
+      "w": 61,
+      "h": 18,
+      "range": 12,
+      "speed": 27,
+      "visual": {
+        "asset": "lift"
+      }
+    },
+    {
+      "id": "guide-3",
+      "kind": "coin",
+      "x": 3545,
+      "y": 369,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-4",
+      "kind": "ground",
+      "x": 3617,
+      "y": 452,
+      "w": 673,
+      "h": 74,
+      "visual": {
+        "asset": "brick",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "bridge-4",
+      "kind": "movingY",
+      "x": 4330,
+      "y": 411,
+      "w": 61,
+      "h": 18,
+      "range": 19,
+      "speed": 34,
+      "visual": {
+        "asset": "lift"
+      }
+    },
+    {
+      "id": "guide-4",
+      "kind": "coin",
+      "x": 4345,
+      "y": 369,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-5",
+      "kind": "ground",
+      "x": 4417,
+      "y": 452,
+      "w": 1133,
+      "h": 74,
+      "visual": {
+        "asset": "brick",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "bridge-5",
+      "kind": "movingX",
+      "x": 5590,
+      "y": 411,
+      "w": 61,
+      "h": 18,
+      "range": 19,
+      "speed": 34,
+      "visual": {
+        "asset": "lift"
+      }
+    },
+    {
+      "id": "guide-5",
+      "kind": "coin",
+      "x": 5605,
+      "y": 369,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-6",
+      "kind": "ground",
+      "x": 5677,
+      "y": 452,
+      "w": 563,
+      "h": 74,
+      "visual": {
+        "asset": "brick",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "bridge-6",
+      "kind": "movingY",
+      "x": 6280,
+      "y": 411,
+      "w": 61,
+      "h": 18,
+      "range": 19,
+      "speed": 34,
+      "visual": {
+        "asset": "lift"
+      }
+    },
+    {
+      "id": "guide-6",
+      "kind": "coin",
+      "x": 6295,
+      "y": 369,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-7",
+      "kind": "ground",
+      "x": 6367,
+      "y": 452,
+      "w": 603,
+      "h": 74,
+      "visual": {
+        "asset": "brick",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "bridge-7",
+      "kind": "movingX",
+      "x": 7010,
+      "y": 411,
+      "w": 61,
+      "h": 18,
+      "range": 19,
+      "speed": 34,
+      "visual": {
+        "asset": "lift"
+      }
+    },
+    {
+      "id": "guide-7",
+      "kind": "coin",
+      "x": 7025,
+      "y": 369,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-8",
+      "kind": "ground",
+      "x": 7097,
+      "y": 452,
+      "w": 613,
+      "h": 74,
+      "visual": {
+        "asset": "brick",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "bridge-8",
+      "kind": "movingY",
+      "x": 7750,
+      "y": 411,
+      "w": 61,
+      "h": 18,
+      "range": 19,
+      "speed": 34,
+      "visual": {
+        "asset": "lift"
+      }
+    },
+    {
+      "id": "guide-8",
+      "kind": "coin",
+      "x": 7765,
+      "y": 369,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-9",
+      "kind": "ground",
+      "x": 7837,
+      "y": 452,
+      "w": 633,
+      "h": 74,
+      "visual": {
+        "asset": "brick",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "bridge-9",
+      "kind": "movingX",
+      "x": 8510,
+      "y": 411,
+      "w": 61,
+      "h": 18,
+      "range": 19,
+      "speed": 34,
+      "visual": {
+        "asset": "lift"
+      }
+    },
+    {
+      "id": "guide-9",
+      "kind": "coin",
+      "x": 8525,
+      "y": 369,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "gym-street",
+      "kind": "ground",
+      "x": 8597,
+      "y": 452,
+      "w": 903,
+      "h": 74,
+      "visual": {
+        "asset": "brick",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "bonus-floor",
+      "kind": "platform",
+      "x": 9800,
+      "y": 452,
+      "w": 530,
+      "h": 74,
+      "visual": {
+        "asset": "brick",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "ledge-0",
+      "kind": "platform",
+      "x": 470,
+      "y": 386,
+      "w": 112,
+      "h": 21,
+      "visual": {
+        "asset": "brick"
+      }
+    },
+    {
+      "id": "high-coin-0",
+      "kind": "coin",
+      "x": 525,
+      "y": 352,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "ledge-1",
+      "kind": "platform",
+      "x": 1230,
+      "y": 378,
+      "w": 112,
+      "h": 21,
+      "visual": {
+        "asset": "lift"
+      }
+    },
+    {
+      "id": "high-coin-1",
+      "kind": "coin",
+      "x": 1285,
+      "y": 344,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "ledge-2",
+      "kind": "platform",
+      "x": 2000,
+      "y": 370,
+      "w": 112,
+      "h": 21,
+      "visual": {
+        "asset": "brick"
+      }
+    },
+    {
+      "id": "high-coin-2",
+      "kind": "coin",
+      "x": 2055,
+      "y": 336,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "ledge-3",
+      "kind": "platform",
+      "x": 2680,
+      "y": 386,
+      "w": 112,
+      "h": 21,
+      "visual": {
+        "asset": "lift"
+      }
+    },
+    {
+      "id": "high-coin-3",
+      "kind": "coin",
+      "x": 2735,
+      "y": 352,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "ledge-4",
+      "kind": "platform",
+      "x": 3190,
+      "y": 378,
+      "w": 112,
+      "h": 21,
+      "visual": {
+        "asset": "brick"
+      }
+    },
+    {
+      "id": "high-coin-4",
+      "kind": "coin",
+      "x": 3245,
+      "y": 344,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "ledge-5",
+      "kind": "platform",
+      "x": 3770,
+      "y": 370,
+      "w": 112,
+      "h": 21,
+      "visual": {
+        "asset": "lift"
+      }
+    },
+    {
+      "id": "high-coin-5",
+      "kind": "coin",
+      "x": 3825,
+      "y": 336,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "ledge-6",
+      "kind": "platform",
+      "x": 4520,
+      "y": 386,
+      "w": 112,
+      "h": 21,
+      "visual": {
+        "asset": "brick"
+      }
+    },
+    {
+      "id": "high-coin-6",
+      "kind": "coin",
+      "x": 4575,
+      "y": 352,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "ledge-7",
+      "kind": "platform",
+      "x": 5230,
+      "y": 378,
+      "w": 112,
+      "h": 21,
+      "visual": {
+        "asset": "lift"
+      }
+    },
+    {
+      "id": "high-coin-7",
+      "kind": "coin",
+      "x": 5285,
+      "y": 344,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "ledge-8",
+      "kind": "platform",
+      "x": 5740,
+      "y": 370,
+      "w": 112,
+      "h": 21,
+      "visual": {
+        "asset": "brick"
+      }
+    },
+    {
+      "id": "high-coin-8",
+      "kind": "coin",
+      "x": 5795,
+      "y": 336,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "ledge-9",
+      "kind": "platform",
+      "x": 6510,
+      "y": 386,
+      "w": 112,
+      "h": 21,
+      "visual": {
+        "asset": "lift"
+      }
+    },
+    {
+      "id": "high-coin-9",
+      "kind": "coin",
+      "x": 6565,
+      "y": 352,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "ledge-10",
+      "kind": "platform",
+      "x": 7180,
+      "y": 378,
+      "w": 112,
+      "h": 21,
+      "visual": {
+        "asset": "brick"
+      }
+    },
+    {
+      "id": "high-coin-10",
+      "kind": "coin",
+      "x": 7235,
+      "y": 344,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "ledge-11",
+      "kind": "platform",
+      "x": 7930,
+      "y": 370,
+      "w": 112,
+      "h": 21,
+      "visual": {
+        "asset": "lift"
+      }
+    },
+    {
+      "id": "high-coin-11",
+      "kind": "coin",
+      "x": 7985,
+      "y": 336,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "ledge-12",
+      "kind": "platform",
+      "x": 8780,
+      "y": 386,
+      "w": 112,
+      "h": 21,
+      "visual": {
+        "asset": "brick"
+      }
+    },
+    {
+      "id": "high-coin-12",
+      "kind": "coin",
+      "x": 8835,
+      "y": 352,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "spring-0",
+      "kind": "spring",
+      "x": 310,
+      "y": 425,
+      "w": 36,
+      "h": 27,
+      "visual": {
+        "asset": "spring"
+      }
+    },
+    {
+      "id": "spring-coin-0",
+      "kind": "coin",
+      "x": 412,
+      "y": 307,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "spring-1",
+      "kind": "spring",
+      "x": 1430,
+      "y": 425,
+      "w": 36,
+      "h": 27,
+      "visual": {
+        "asset": "spring"
+      }
+    },
+    {
+      "id": "spring-coin-1",
+      "kind": "coin",
+      "x": 1532,
+      "y": 307,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "spring-2",
+      "kind": "spring",
+      "x": 2950,
+      "y": 425,
+      "w": 36,
+      "h": 27,
+      "visual": {
+        "asset": "spring"
+      }
+    },
+    {
+      "id": "spring-coin-2",
+      "kind": "coin",
+      "x": 3052,
+      "y": 307,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "spring-3",
+      "kind": "spring",
+      "x": 5900,
+      "y": 425,
+      "w": 36,
+      "h": 27,
+      "visual": {
+        "asset": "spring"
+      }
+    },
+    {
+      "id": "spring-coin-3",
+      "kind": "coin",
+      "x": 6002,
+      "y": 307,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "spring-4",
+      "kind": "spring",
+      "x": 7440,
+      "y": 425,
+      "w": 36,
+      "h": 27,
+      "visual": {
+        "asset": "spring"
+      }
+    },
+    {
+      "id": "spring-coin-4",
+      "kind": "coin",
+      "x": 7542,
+      "y": 307,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-prop-0",
+      "kind": "decoration",
+      "x": 130,
+      "y": 401,
+      "w": 59,
+      "h": 47,
+      "visual": {
+        "asset": "planter",
+        "depth": -8
+      }
+    },
+    {
+      "id": "car-0",
+      "kind": "decoration",
+      "x": 203,
+      "y": 468,
+      "w": 113,
+      "h": 49,
+      "visual": {
+        "asset": "car",
+        "frame": 0
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 65,
+        "period": 7
+      }
+    },
+    {
+      "id": "bird-0",
+      "kind": "decoration",
+      "x": 225,
+      "y": 141,
+      "w": 35,
+      "h": 17,
+      "visual": {
+        "asset": "bird",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 8,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 8,
+            "repeat": -1
+          }
+        }
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 70,
+        "period": 5
+      }
+    },
+    {
+      "id": "street-coin-0",
+      "kind": "coin",
+      "x": 240,
+      "y": 421,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-prop-1",
+      "kind": "decoration",
+      "x": 436,
+      "y": 399,
+      "w": 90,
+      "h": 49,
+      "visual": {
+        "asset": "bike",
+        "depth": 8
+      }
+    },
+    {
+      "id": "street-coin-1",
+      "kind": "coin",
+      "x": 546,
+      "y": 421,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-prop-2",
+      "kind": "decoration",
+      "x": 742,
+      "y": 330,
+      "w": 123,
+      "h": 118,
+      "visual": {
+        "asset": "terrace",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 2,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 2,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "street-coin-2",
+      "kind": "coin",
+      "x": 852,
+      "y": 421,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-prop-3",
+      "kind": "decoration",
+      "x": 1048,
+      "y": 401,
+      "w": 59,
+      "h": 47,
+      "visual": {
+        "asset": "planter",
+        "depth": -8
+      }
+    },
+    {
+      "id": "car-3",
+      "kind": "decoration",
+      "x": 1121,
+      "y": 468,
+      "w": 113,
+      "h": 49,
+      "visual": {
+        "asset": "car",
+        "frame": 1
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 65,
+        "period": 10
+      }
+    },
+    {
+      "id": "street-coin-3",
+      "kind": "coin",
+      "x": 1158,
+      "y": 421,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-prop-4",
+      "kind": "decoration",
+      "x": 1354,
+      "y": 399,
+      "w": 90,
+      "h": 49,
+      "visual": {
+        "asset": "bike",
+        "depth": 8
+      }
+    },
+    {
+      "id": "bird-4",
+      "kind": "decoration",
+      "x": 1449,
+      "y": 178,
+      "w": 35,
+      "h": 17,
+      "visual": {
+        "asset": "bird",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 8,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 8,
+            "repeat": -1
+          }
+        }
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 70,
+        "period": 6
+      }
+    },
+    {
+      "id": "street-coin-4",
+      "kind": "coin",
+      "x": 1464,
+      "y": 421,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-prop-5",
+      "kind": "decoration",
+      "x": 1660,
+      "y": 330,
+      "w": 123,
+      "h": 118,
+      "visual": {
+        "asset": "terrace",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 2,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 2,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "street-coin-5",
+      "kind": "coin",
+      "x": 1770,
+      "y": 421,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-prop-6",
+      "kind": "decoration",
+      "x": 1966,
+      "y": 401,
+      "w": 59,
+      "h": 47,
+      "visual": {
+        "asset": "planter",
+        "depth": -8
+      }
+    },
+    {
+      "id": "car-6",
+      "kind": "decoration",
+      "x": 2039,
+      "y": 468,
+      "w": 113,
+      "h": 49,
+      "visual": {
+        "asset": "car",
+        "frame": 0
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 65,
+        "period": 9
+      }
+    },
+    {
+      "id": "street-coin-6",
+      "kind": "coin",
+      "x": 2076,
+      "y": 421,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-prop-7",
+      "kind": "decoration",
+      "x": 2272,
+      "y": 399,
+      "w": 90,
+      "h": 49,
+      "visual": {
+        "asset": "bike",
+        "depth": 8
+      }
+    },
+    {
+      "id": "street-coin-7",
+      "kind": "coin",
+      "x": 2382,
+      "y": 421,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-prop-8",
+      "kind": "decoration",
+      "x": 2578,
+      "y": 330,
+      "w": 123,
+      "h": 118,
+      "visual": {
+        "asset": "terrace",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 2,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 2,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "bird-8",
+      "kind": "decoration",
+      "x": 2673,
+      "y": 215,
+      "w": 35,
+      "h": 17,
+      "visual": {
+        "asset": "bird",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 8,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 8,
+            "repeat": -1
+          }
+        }
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 70,
+        "period": 7
+      }
+    },
+    {
+      "id": "street-coin-8",
+      "kind": "coin",
+      "x": 2688,
+      "y": 421,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-prop-9",
+      "kind": "decoration",
+      "x": 2884,
+      "y": 401,
+      "w": 59,
+      "h": 47,
+      "visual": {
+        "asset": "planter",
+        "depth": -8
+      }
+    },
+    {
+      "id": "car-9",
+      "kind": "decoration",
+      "x": 2957,
+      "y": 468,
+      "w": 113,
+      "h": 49,
+      "visual": {
+        "asset": "car",
+        "frame": 1
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 65,
+        "period": 8
+      }
+    },
+    {
+      "id": "street-coin-9",
+      "kind": "coin",
+      "x": 2994,
+      "y": 421,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-prop-10",
+      "kind": "decoration",
+      "x": 3190,
+      "y": 399,
+      "w": 90,
+      "h": 49,
+      "visual": {
+        "asset": "bike",
+        "depth": 8
+      }
+    },
+    {
+      "id": "street-coin-10",
+      "kind": "coin",
+      "x": 3300,
+      "y": 421,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-prop-11",
+      "kind": "decoration",
+      "x": 3496,
+      "y": 330,
+      "w": 123,
+      "h": 118,
+      "visual": {
+        "asset": "terrace",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 2,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 2,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "street-coin-11",
+      "kind": "coin",
+      "x": 3606,
+      "y": 421,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-prop-12",
+      "kind": "decoration",
+      "x": 3802,
+      "y": 401,
+      "w": 59,
+      "h": 47,
+      "visual": {
+        "asset": "planter",
+        "depth": -8
+      }
+    },
+    {
+      "id": "car-12",
+      "kind": "decoration",
+      "x": 3875,
+      "y": 468,
+      "w": 113,
+      "h": 49,
+      "visual": {
+        "asset": "car",
+        "frame": 0
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 65,
+        "period": 7
+      }
+    },
+    {
+      "id": "bird-12",
+      "kind": "decoration",
+      "x": 3897,
+      "y": 141,
+      "w": 35,
+      "h": 17,
+      "visual": {
+        "asset": "bird",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 8,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 8,
+            "repeat": -1
+          }
+        }
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 70,
+        "period": 5
+      }
+    },
+    {
+      "id": "street-coin-12",
+      "kind": "coin",
+      "x": 3912,
+      "y": 421,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-prop-13",
+      "kind": "decoration",
+      "x": 4108,
+      "y": 399,
+      "w": 90,
+      "h": 49,
+      "visual": {
+        "asset": "bike",
+        "depth": 8
+      }
+    },
+    {
+      "id": "street-coin-13",
+      "kind": "coin",
+      "x": 4218,
+      "y": 421,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-prop-14",
+      "kind": "decoration",
+      "x": 4414,
+      "y": 330,
+      "w": 123,
+      "h": 118,
+      "visual": {
+        "asset": "terrace",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 2,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 2,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "street-coin-14",
+      "kind": "coin",
+      "x": 4524,
+      "y": 421,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-prop-15",
+      "kind": "decoration",
+      "x": 4720,
+      "y": 401,
+      "w": 59,
+      "h": 47,
+      "visual": {
+        "asset": "planter",
+        "depth": -8
+      }
+    },
+    {
+      "id": "car-15",
+      "kind": "decoration",
+      "x": 4793,
+      "y": 468,
+      "w": 113,
+      "h": 49,
+      "visual": {
+        "asset": "car",
+        "frame": 1
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 65,
+        "period": 10
+      }
+    },
+    {
+      "id": "street-coin-15",
+      "kind": "coin",
+      "x": 4830,
+      "y": 421,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-prop-16",
+      "kind": "decoration",
+      "x": 5026,
+      "y": 399,
+      "w": 90,
+      "h": 49,
+      "visual": {
+        "asset": "bike",
+        "depth": 8
+      }
+    },
+    {
+      "id": "bird-16",
+      "kind": "decoration",
+      "x": 5121,
+      "y": 178,
+      "w": 35,
+      "h": 17,
+      "visual": {
+        "asset": "bird",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 8,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 8,
+            "repeat": -1
+          }
+        }
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 70,
+        "period": 6
+      }
+    },
+    {
+      "id": "street-coin-16",
+      "kind": "coin",
+      "x": 5136,
+      "y": 421,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-prop-17",
+      "kind": "decoration",
+      "x": 5332,
+      "y": 330,
+      "w": 123,
+      "h": 118,
+      "visual": {
+        "asset": "terrace",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 2,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 2,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "street-coin-17",
+      "kind": "coin",
+      "x": 5442,
+      "y": 421,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-prop-18",
+      "kind": "decoration",
+      "x": 5638,
+      "y": 401,
+      "w": 59,
+      "h": 47,
+      "visual": {
+        "asset": "planter",
+        "depth": -8
+      }
+    },
+    {
+      "id": "car-18",
+      "kind": "decoration",
+      "x": 5711,
+      "y": 468,
+      "w": 113,
+      "h": 49,
+      "visual": {
+        "asset": "car",
+        "frame": 0
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 65,
+        "period": 9
+      }
+    },
+    {
+      "id": "street-coin-18",
+      "kind": "coin",
+      "x": 5748,
+      "y": 421,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-prop-19",
+      "kind": "decoration",
+      "x": 5944,
+      "y": 399,
+      "w": 90,
+      "h": 49,
+      "visual": {
+        "asset": "bike",
+        "depth": 8
+      }
+    },
+    {
+      "id": "street-coin-19",
+      "kind": "coin",
+      "x": 6054,
+      "y": 421,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-prop-20",
+      "kind": "decoration",
+      "x": 6250,
+      "y": 330,
+      "w": 123,
+      "h": 118,
+      "visual": {
+        "asset": "terrace",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 2,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 2,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "bird-20",
+      "kind": "decoration",
+      "x": 6345,
+      "y": 215,
+      "w": 35,
+      "h": 17,
+      "visual": {
+        "asset": "bird",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 8,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 8,
+            "repeat": -1
+          }
+        }
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 70,
+        "period": 7
+      }
+    },
+    {
+      "id": "street-coin-20",
+      "kind": "coin",
+      "x": 6360,
+      "y": 421,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-prop-21",
+      "kind": "decoration",
+      "x": 6556,
+      "y": 401,
+      "w": 59,
+      "h": 47,
+      "visual": {
+        "asset": "planter",
+        "depth": -8
+      }
+    },
+    {
+      "id": "car-21",
+      "kind": "decoration",
+      "x": 6629,
+      "y": 468,
+      "w": 113,
+      "h": 49,
+      "visual": {
+        "asset": "car",
+        "frame": 1
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 65,
+        "period": 8
+      }
+    },
+    {
+      "id": "street-coin-21",
+      "kind": "coin",
+      "x": 6666,
+      "y": 421,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-prop-22",
+      "kind": "decoration",
+      "x": 6862,
+      "y": 399,
+      "w": 90,
+      "h": 49,
+      "visual": {
+        "asset": "bike",
+        "depth": 8
+      }
+    },
+    {
+      "id": "street-coin-22",
+      "kind": "coin",
+      "x": 6972,
+      "y": 421,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-prop-23",
+      "kind": "decoration",
+      "x": 7168,
+      "y": 330,
+      "w": 123,
+      "h": 118,
+      "visual": {
+        "asset": "terrace",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 2,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 2,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "street-coin-23",
+      "kind": "coin",
+      "x": 7278,
+      "y": 421,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-prop-24",
+      "kind": "decoration",
+      "x": 7474,
+      "y": 401,
+      "w": 59,
+      "h": 47,
+      "visual": {
+        "asset": "planter",
+        "depth": -8
+      }
+    },
+    {
+      "id": "car-24",
+      "kind": "decoration",
+      "x": 7547,
+      "y": 468,
+      "w": 113,
+      "h": 49,
+      "visual": {
+        "asset": "car",
+        "frame": 0
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 65,
+        "period": 7
+      }
+    },
+    {
+      "id": "bird-24",
+      "kind": "decoration",
+      "x": 7569,
+      "y": 141,
+      "w": 35,
+      "h": 17,
+      "visual": {
+        "asset": "bird",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 8,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 8,
+            "repeat": -1
+          }
+        }
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 70,
+        "period": 5
+      }
+    },
+    {
+      "id": "street-coin-24",
+      "kind": "coin",
+      "x": 7584,
+      "y": 421,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-prop-25",
+      "kind": "decoration",
+      "x": 7780,
+      "y": 399,
+      "w": 90,
+      "h": 49,
+      "visual": {
+        "asset": "bike",
+        "depth": 8
+      }
+    },
+    {
+      "id": "street-coin-25",
+      "kind": "coin",
+      "x": 7890,
+      "y": 421,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-prop-26",
+      "kind": "decoration",
+      "x": 8086,
+      "y": 330,
+      "w": 123,
+      "h": 118,
+      "visual": {
+        "asset": "terrace",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 2,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 2,
+            "repeat": -1
+          }
+        },
+        "depth": -8
+      }
+    },
+    {
+      "id": "street-coin-26",
+      "kind": "coin",
+      "x": 8196,
+      "y": 421,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-prop-27",
+      "kind": "decoration",
+      "x": 8392,
+      "y": 401,
+      "w": 59,
+      "h": 47,
+      "visual": {
+        "asset": "planter",
+        "depth": -8
+      }
+    },
+    {
+      "id": "car-27",
+      "kind": "decoration",
+      "x": 8465,
+      "y": 468,
+      "w": 113,
+      "h": 49,
+      "visual": {
+        "asset": "car",
+        "frame": 1
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 65,
+        "period": 10
+      }
+    },
+    {
+      "id": "street-coin-27",
+      "kind": "coin",
+      "x": 8502,
+      "y": 421,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "street-prop-28",
+      "kind": "decoration",
+      "x": 8698,
+      "y": 399,
+      "w": 90,
+      "h": 49,
+      "visual": {
+        "asset": "bike",
+        "depth": 8
+      }
+    },
+    {
+      "id": "bird-28",
+      "kind": "decoration",
+      "x": 8793,
+      "y": 178,
+      "w": 35,
+      "h": 17,
+      "visual": {
+        "asset": "bird",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 8,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 8,
+            "repeat": -1
+          }
+        }
+      },
+      "motion": {
+        "axis": "x",
+        "distance": 70,
+        "period": 6
+      }
+    },
+    {
+      "id": "street-coin-28",
+      "kind": "coin",
+      "x": 8808,
+      "y": 421,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "start-hint",
+      "kind": "decoration",
+      "x": 86,
+      "y": 328,
+      "w": 45,
+      "h": 65,
+      "visual": {
+        "asset": "flag"
+      },
+      "text": "Op naar Mike’s Gym! Volg de munten. Spatie = springen."
+    },
+    {
+      "id": "snackbar-0",
+      "kind": "decoration",
+      "x": 670,
+      "y": 213,
+      "w": 225,
+      "h": 222,
+      "visual": {
+        "asset": "shop",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "fps": 2,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "fps": 2,
+            "repeat": -1
+          }
+        },
+        "depth": -12
+      }
+    },
+    {
+      "id": "snack-steam-0",
+      "kind": "decoration",
+      "x": 797,
+      "y": 143,
+      "w": 54,
+      "h": 69,
+      "visual": {
+        "asset": "steam",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "fps": 7,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "fps": 7,
+            "repeat": -1
+          }
+        }
+      },
+      "motion": {
+        "axis": "y",
+        "distance": 11,
+        "period": 3
+      }
+    },
+    {
+      "id": "snackbar-1",
+      "kind": "decoration",
+      "x": 2320,
+      "y": 213,
+      "w": 225,
+      "h": 222,
+      "visual": {
+        "asset": "shop",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "fps": 2,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "fps": 2,
+            "repeat": -1
+          }
+        },
+        "depth": -12
+      }
+    },
+    {
+      "id": "snack-steam-1",
+      "kind": "decoration",
+      "x": 2447,
+      "y": 143,
+      "w": 54,
+      "h": 69,
+      "visual": {
+        "asset": "steam",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "fps": 7,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "fps": 7,
+            "repeat": -1
+          }
+        }
+      },
+      "motion": {
+        "axis": "y",
+        "distance": 11,
+        "period": 3
+      }
+    },
+    {
+      "id": "snackbar-2",
+      "kind": "decoration",
+      "x": 3990,
+      "y": 213,
+      "w": 225,
+      "h": 222,
+      "visual": {
+        "asset": "shop",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "fps": 2,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "fps": 2,
+            "repeat": -1
+          }
+        },
+        "depth": -12
+      }
+    },
+    {
+      "id": "snack-steam-2",
+      "kind": "decoration",
+      "x": 4117,
+      "y": 143,
+      "w": 54,
+      "h": 69,
+      "visual": {
+        "asset": "steam",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "fps": 7,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "fps": 7,
+            "repeat": -1
+          }
+        }
+      },
+      "motion": {
+        "axis": "y",
+        "distance": 11,
+        "period": 3
+      }
+    },
+    {
+      "id": "snackbar-3",
+      "kind": "decoration",
+      "x": 6280,
+      "y": 213,
+      "w": 225,
+      "h": 222,
+      "visual": {
+        "asset": "shop",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "fps": 2,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "fps": 2,
+            "repeat": -1
+          }
+        },
+        "depth": -12
+      }
+    },
+    {
+      "id": "snack-steam-3",
+      "kind": "decoration",
+      "x": 6407,
+      "y": 143,
+      "w": 54,
+      "h": 69,
+      "visual": {
+        "asset": "steam",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "fps": 7,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "fps": 7,
+            "repeat": -1
+          }
+        }
+      },
+      "motion": {
+        "axis": "y",
+        "distance": 11,
+        "period": 3
+      }
+    },
+    {
+      "id": "snackbar-4",
+      "kind": "decoration",
+      "x": 8000,
+      "y": 213,
+      "w": 225,
+      "h": 222,
+      "visual": {
+        "asset": "shop",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "fps": 2,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "fps": 2,
+            "repeat": -1
+          }
+        },
+        "depth": -12
+      }
+    },
+    {
+      "id": "snack-steam-4",
+      "kind": "decoration",
+      "x": 8127,
+      "y": 143,
+      "w": 54,
+      "h": 69,
+      "visual": {
+        "asset": "steam",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "fps": 7,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "fps": 7,
+            "repeat": -1
+          }
+        }
+      },
+      "motion": {
+        "axis": "y",
+        "distance": 11,
+        "period": 3
+      }
+    },
+    {
+      "id": "joep-first-perch",
+      "kind": "platform",
+      "x": 2137,
+      "y": 378,
+      "w": 112,
+      "h": 16,
+      "visual": {
+        "asset": "lift"
+      }
+    },
+    {
+      "id": "joep-first",
+      "kind": "enemy",
+      "x": 2135,
+      "y": 333,
+      "w": 43,
+      "h": 45,
+      "visual": {
+        "asset": "friend-0",
+        "animations": {
+          "idle": {
+            "frames": [
+              0
+            ],
+            "fps": 6,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0
+            ],
+            "fps": 6,
+            "repeat": -1
+          },
+          "attack": {
+            "frames": [
+              1
+            ],
+            "fps": 8,
+            "repeat": -1
+          }
+        }
+      },
+      "enemy": {
+        "name": "Joep",
+        "behavior": {
+          "move": "stand",
+          "speed": 0,
+          "detect": 300,
+          "reaction": 0.25,
+          "interval": 2.8,
+          "shoot": {
+            "speed": 145,
+            "direction": "aim"
+          }
+        }
+      }
+    },
+    {
+      "id": "sam-first-perch",
+      "kind": "platform",
+      "x": 3137,
+      "y": 378,
+      "w": 112,
+      "h": 16,
+      "visual": {
+        "asset": "lift"
+      }
+    },
+    {
+      "id": "sam-first",
+      "kind": "enemy",
+      "x": 3135,
+      "y": 334,
+      "w": 43,
+      "h": 44,
+      "visual": {
+        "asset": "friend-1",
+        "animations": {
+          "idle": {
+            "frames": [
+              0
+            ],
+            "fps": 6,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0
+            ],
+            "fps": 6,
+            "repeat": -1
+          },
+          "attack": {
+            "frames": [
+              1
+            ],
+            "fps": 8,
+            "repeat": -1
+          }
+        }
+      },
+      "enemy": {
+        "name": "Sam",
+        "behavior": {
+          "move": "stand",
+          "speed": 0,
+          "detect": 300,
+          "reaction": 0.25,
+          "interval": 3.4,
+          "shoot": {
+            "speed": 150,
+            "direction": "aim"
+          }
+        }
+      }
+    },
+    {
+      "id": "joep-sprint-perch",
+      "kind": "platform",
+      "x": 6052,
+      "y": 333,
+      "w": 112,
+      "h": 16,
+      "visual": {
+        "asset": "lift"
+      }
+    },
+    {
+      "id": "joep-sprint",
+      "kind": "enemy",
+      "x": 6050,
+      "y": 288,
+      "w": 43,
+      "h": 45,
+      "visual": {
+        "asset": "friend-0",
+        "animations": {
+          "idle": {
+            "frames": [
+              0
+            ],
+            "fps": 6,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0
+            ],
+            "fps": 6,
+            "repeat": -1
+          },
+          "attack": {
+            "frames": [
+              1
+            ],
+            "fps": 8,
+            "repeat": -1
+          }
+        }
+      },
+      "enemy": {
+        "name": "Joep",
+        "behavior": {
+          "move": "stand",
+          "speed": 0,
+          "detect": 410,
+          "reaction": 0.25,
+          "interval": 2.1,
+          "shoot": {
+            "speed": 153,
+            "direction": "aim"
+          }
+        }
+      }
+    },
+    {
+      "id": "sam-sprint-perch",
+      "kind": "platform",
+      "x": 6682,
+      "y": 306,
+      "w": 112,
+      "h": 16,
+      "visual": {
+        "asset": "lift"
+      }
+    },
+    {
+      "id": "sam-sprint",
+      "kind": "enemy",
+      "x": 6680,
+      "y": 258,
+      "w": 43,
+      "h": 48,
+      "visual": {
+        "asset": "friend-1",
+        "animations": {
+          "idle": {
+            "frames": [
+              0
+            ],
+            "fps": 6,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0
+            ],
+            "fps": 6,
+            "repeat": -1
+          },
+          "attack": {
+            "frames": [
+              1
+            ],
+            "fps": 8,
+            "repeat": -1
+          }
+        }
+      },
+      "enemy": {
+        "name": "Sam",
+        "behavior": {
+          "move": "stand",
+          "speed": 0,
+          "detect": 410,
+          "reaction": 0.25,
+          "interval": 2.3,
+          "shoot": {
+            "speed": 162,
+            "direction": "aim"
+          }
+        }
+      }
+    },
+    {
+      "id": "bo-sprint-perch",
+      "kind": "platform",
+      "x": 7572,
+      "y": 288,
+      "w": 112,
+      "h": 16,
+      "visual": {
+        "asset": "lift"
+      }
+    },
+    {
+      "id": "bo-sprint",
+      "kind": "enemy",
+      "x": 7570,
+      "y": 236,
+      "w": 43,
+      "h": 52,
+      "visual": {
+        "asset": "friend-2",
+        "animations": {
+          "idle": {
+            "frames": [
+              0
+            ],
+            "fps": 6,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              0
+            ],
+            "fps": 6,
+            "repeat": -1
+          },
+          "attack": {
+            "frames": [
+              1
+            ],
+            "fps": 8,
+            "repeat": -1
+          }
+        }
+      },
+      "enemy": {
+        "name": "Bo",
+        "behavior": {
+          "move": "stand",
+          "speed": 0,
+          "detect": 410,
+          "reaction": 0.25,
+          "interval": 1.9,
+          "shoot": {
+            "speed": 158,
+            "direction": "aim"
+          }
+        }
+      }
+    },
+    {
+      "id": "sneakers",
+      "kind": "jump",
+      "x": 1582,
+      "y": 367,
+      "w": 32,
+      "h": 25,
+      "duration": 7,
+      "visual": {
+        "asset": "sneaker"
+      }
+    },
+    {
+      "id": "carrot",
+      "kind": "speed",
+      "x": 4620,
+      "y": 420,
+      "w": 26,
+      "h": 29,
+      "duration": 6,
+      "visual": {
+        "asset": "carrot"
+      }
+    },
+    {
+      "id": "water",
+      "kind": "shield",
+      "x": 5310,
+      "y": 347,
+      "w": 24,
+      "h": 31,
+      "duration": 9,
+      "visual": {
+        "asset": "bottle"
+      }
+    },
+    {
+      "id": "secret-door",
+      "kind": "teleporter",
+      "x": 4130,
+      "y": 352,
+      "w": 55,
+      "h": 100,
+      "visual": {
+        "asset": "back-door"
+      },
+      "text": "De achterdeur klemt… probeer ↑.",
+      "portal": {
+        "destination": {
+          "x": 9900,
+          "y": 422
+        }
+      }
+    },
+    {
+      "id": "secret-reward",
+      "kind": "secret",
+      "x": 9895,
+      "y": 399,
+      "w": 58,
+      "h": 53,
+      "visual": {
+        "asset": "medal",
+        "alpha": 0
+      },
+      "text": "De geheime voorraad! Zelfs hier trainen de frietjes."
+    },
+    {
+      "id": "return-door",
+      "kind": "teleporter",
+      "x": 9820,
+      "y": 352,
+      "w": 57,
+      "h": 100,
+      "visual": {
+        "asset": "back-door",
+        "frame": 1
+      },
+      "portal": {
+        "destination": {
+          "x": 4212,
+          "y": 422
+        }
+      },
+      "text": "↑ Terug naar de winkelstraat"
+    },
+    {
+      "id": "snack-bonus-0",
+      "kind": "coin",
+      "x": 9956,
+      "y": 419,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "snack-bonus-1",
+      "kind": "coin",
+      "x": 9986,
+      "y": 419,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "snack-bonus-2",
+      "kind": "coin",
+      "x": 10016,
+      "y": 419,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "snack-bonus-3",
+      "kind": "coin",
+      "x": 10046,
+      "y": 419,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "snack-bonus-4",
+      "kind": "coin",
+      "x": 10076,
+      "y": 419,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "snack-bonus-5",
+      "kind": "coin",
+      "x": 10106,
+      "y": 419,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "snack-bonus-6",
+      "kind": "coin",
+      "x": 10136,
+      "y": 419,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "snack-bonus-7",
+      "kind": "coin",
+      "x": 10166,
+      "y": 419,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "snack-bonus-8",
+      "kind": "coin",
+      "x": 10196,
+      "y": 419,
+      "w": 20,
+      "h": 20
+    },
+    {
+      "id": "snack-extra",
+      "kind": "bonus",
+      "x": 10250,
+      "y": 401,
+      "w": 28,
+      "h": 32,
+      "visual": {
+        "asset": "medal"
+      }
+    },
+    {
+      "id": "checkpoint",
+      "kind": "checkpoint",
+      "x": 4870,
+      "y": 334,
+      "w": 155,
+      "h": 118,
+      "visual": {
+        "asset": "flag",
+        "fit": "native",
+        "offsetY": 53,
+        "animations": {
+          "active": {
+            "frames": [
+              1
+            ],
+            "fps": 6,
+            "repeat": -1
+          }
+        }
+      },
+      "respawn": {
+        "x": 4925,
+        "y": 422
+      }
+    },
+    {
+      "id": "gym-front",
+      "kind": "decoration",
+      "x": 8990,
+      "y": 153,
+      "w": 307,
+      "h": 299,
+      "visual": {
+        "asset": "gym",
+        "animations": {
+          "idle": {
+            "frames": [
+              1,
+              1,
+              1,
+              0,
+              1
+            ],
+            "fps": 4,
+            "repeat": -1
+          },
+          "walk": {
+            "frames": [
+              1,
+              1,
+              1,
+              0,
+              1
+            ],
+            "fps": 4,
+            "repeat": -1
+          }
+        },
+        "depth": -9
+      }
+    },
+    {
+      "id": "gym-approach",
+      "kind": "objective",
+      "x": 9085,
+      "y": 0,
+      "w": 66,
+      "h": 452
+    },
+    {
+      "id": "gym-doors",
+      "kind": "door",
+      "x": 9163,
+      "y": 331,
+      "w": 60,
+      "h": 121,
+      "visual": {
+        "asset": "gym-door",
+        "animations": {
+          "open": {
+            "frames": [
+              1
+            ],
+            "fps": 6,
+            "repeat": -1
+          }
+        }
+      }
+    },
+    {
+      "id": "gym-medal",
+      "kind": "decoration",
+      "x": 9250,
+      "y": 392,
+      "w": 29,
+      "h": 32,
+      "visual": {
+        "asset": "medal"
+      },
+      "motion": {
+        "axis": "y",
+        "distance": 5,
+        "period": 2
+      }
+    },
+    {
+      "id": "finish",
+      "kind": "finish",
+      "x": 9270,
+      "y": 373,
+      "w": 54,
+      "h": 79,
+      "visual": {
+        "asset": "flag",
+        "frame": 1
+      }
+    }
+  ]
+}
