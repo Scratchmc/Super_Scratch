@@ -122,7 +122,8 @@ const levelDataSchema = z.object({
   tutorial: z.boolean().default(false),
   makers: z
     .array(z.object({ name: z.string().min(1), avatar: color, avatarAsset: z.string().optional() }))
-    .length(2),
+    .min(1)
+    .max(2),
   palette: z.object({ sky: color, far: color, near: color, ground: color, accent: color }),
   character: z.object({
     name: z.string(),

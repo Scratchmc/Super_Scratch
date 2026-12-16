@@ -179,3 +179,7 @@ Hayden en Jenthe · pink-paradise v1 · Medium · branch level/pink-paradise.
 ## 2026-12-16 — The Last Portal
 
 Drie volledige automatische invoerruns in 58,99 s, 58,66 s en 58,95 s, inclusief herstel vóór en na het portaal. Geïsoleerde tests bevestigen scorebehoud en éénmalige beloning bij de verborgen kast en de serumkast. De browser kreeg een time-out op de lokale preview. Zie [route en testbewijs](THE_LAST_PORTAL.md).
+
+## 2026-12-16 — The Dragon’s Key
+
+Volledige gesimuleerde route 57,53 s. Met opzettelijk levensverlies na de eerste treffer op de draak 60,65 s. Waterval, bonus, sleutel, cel, finish en tijdelijk schild automatisch getest. De browser kreeg een time-out op de lokale preview. Zie [route en testbewijs](THE_DRAGONS_KEY.md).

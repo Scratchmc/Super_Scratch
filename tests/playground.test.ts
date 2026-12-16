@@ -29,6 +29,7 @@ describe('Playground', () => {
       'jaap-thomas-voedselafval/level.json',
       'pink-paradise/level.json',
       'the-last-portal/level.json',
+      'the-dragons-key/level.json',
     ]);
     expect(levelSchema.safeParse(makeZone(zones[0])).success).toBe(false);
   });
