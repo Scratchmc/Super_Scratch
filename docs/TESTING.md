@@ -165,3 +165,13 @@ Dit is geen langdurige geheugentest of meting op een tweede schoollaptop. Niet i
 ## 2026-12-11 — Jaap en Thomas: voedselafval (lokale preview)
 
 Levelvalidatie voor zeven levels, 112/112 automatische tests en productiebuild geslaagd. Negen nieuwe tests: vijf volledige invoersimulaties inclusief herstel bij beide checkpoints en voor/na boterhaminlevering; vier geïsoleerde interactie-/schade-/vijandtests. Hoofdroute 30,95 seconden. Tijdelijke registertoevoeging en verwijdering beide gevalideerd. Bestaande engine, assets en spelregels ongewijzigd. Browserrun, audio in browser, vijf screenshots en vergelijking met ontwerpbeelden nog NIET uitgevoerd: lokale browsertoegang ontbreekt en ontwerpafbeeldingen zijn niet aangeleverd. Details en beperkingen: [realisatieverslag](JAAP_THOMAS_REALISATIE.md). Niet gepubliceerd.
+
+## 2026-12-16 — Pink Paradise
+
+Hayden en Jenthe · pink-paradise v1 · Medium · branch level/pink-paradise.
+
+- Hoofdroute: lollybos, twee teckels, daarna drie teckels, drie lollies op verhoogde platforms, regenboogcheckpoint en de baas op de regenboogbrug. De bonusster vraagt een optionele sprong.
+- De lollyteller gebruikt bestaande leveldoelen. Omhoog vuurt in de buurt van de baas. Eén projectiel tegelijk gebruikt dezelfde botsingsberekening als vijandschoten. Een misser kan opnieuw worden geprobeerd. Drie treffers verslaan de baas, onthullen de hoorn en ontgrendelen de finish. Eerder verzamelde lollies en geldige treffers blijven behouden bij levensverlies.
+- Eigen pixelart, animaties en retro-geluidseffecten worden gegenereerd door scripts/generate-pink-paradise.mjs. De ontvangen ontwerpafbeelding is verwerkt in het kleurenpalet, de regenboog, het kasteel, de lollybomen, de roze glacering en de teckels. De gedeelde HUD behoudt zijn eigen opmaak. Cupcake krijgt haar hoorn tijdens het spel pas terug na het gevecht, volgens de bouwprompt.
+- Twee volledige automatische speelruns met gesimuleerde standaardbediening, inclusief een run met gedwongen levensverlies op het checkpoint, eindigden na 47,87 seconden. Gerichte tests controleren de lollyteller, misser, drie afzonderlijke treffers, herstel, val, bonusster en Game Over. Levelvalidatie en alle 116 automatische tests slagen.
+- De ingebouwde browser kreeg een time-out bij de lokale preview. Handmatige browsercontrole, audio in de browser, vijf screenshots en een definitieve visuele beoordeling zijn nog open. Het level staat lokaal; productie vereist een nieuwe enginebuild wegens de lollymechaniek.

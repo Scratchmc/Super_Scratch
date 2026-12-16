@@ -28,7 +28,7 @@ type Obj = Block & {
   attackUntil?: number;
   defeatedAt?: number;
 };
-type Shot = Rect & { vx: number; vy: number; ttl: number; damage?: number };
+type Shot = Rect & { vx: number; vy: number; ttl: number; damage?: number; target?: string };
 export type GameHooks = {
   hud: (
     run: Run,
@@ -160,6 +160,8 @@ export class GameScene extends Phaser.Scene {
         mechanics[this.level.mechanic],
         {
           player: () => this.p,
+          shoot: (target) => this.fireLevelShot(target),
+          play: (effect) => this.audio.play(effect),
           say: (text) => this.say(text),
           shake: (seconds) => {
             this.shakeTime = seconds;
@@ -581,7 +583,15 @@ export class GameScene extends Phaser.Scene {
       const dx = s.vx * dt,
         dy = s.vy * dt;
       const wall = shotSolids.reduce((t, b) => Math.min(t, impactTime(s, dx, dy, b)), Infinity);
-      const hit = impactTime(s, dx, dy, p);
+      if (s.target) {
+        const enemy = this.objects.find((object) => object.id === s.target && object.alive);
+        if (!enemy) return false;
+        if (impactTime(s, dx, dy, enemy) < wall) {
+          if (this.challenge.hit(enemy, 'throw', s) && !enemy.alive) this.audio.play('horn');
+          return false;
+        }
+      }
+      const hit = s.target ? Infinity : impactTime(s, dx, dy, p);
       if (hit < wall) {
         if (s.damage !== 0) this.hurt(s.x, s.damage);
         return false;
@@ -600,6 +610,18 @@ export class GameScene extends Phaser.Scene {
       return s.t > 0;
     });
     this.updateCamera(dt);
+  }
+  fireLevelShot(target: string) {
+    const enemy = this.objects.find(
+      (object) => object.id === target && object.alive && object.enemy?.boss,
+    );
+    const p = this.p;
+    if (!enemy || Math.abs(enemy.x - p.x) > 440 || this.shots.some((shot) => shot.target))
+      return false;
+    const x = p.x + (p.facing > 0 ? p.w : -10),
+      y = p.y + p.h / 2;
+    this.shots.push({ x, y, w: 10, h: 10, vx: p.facing * 470, vy: 0, ttl: 1, target });
+    return true;
   }
   updateCamera(dt: number, snap = false) {
     const at = cameraPosition(
@@ -1034,7 +1056,7 @@ export class GameScene extends Phaser.Scene {
         !this.assetRenderer?.draw(
           `shot:${i}`,
           s,
-          this.level.styles?.projectile,
+          this.level.styles?.[s.target ? 'playerProjectile' : 'projectile'],
           'idle',
           artTime,
           this.cam,
@@ -1044,21 +1066,23 @@ export class GameScene extends Phaser.Scene {
         rect(s.x, s.y, s.w, s.h, 0xffbb81);
     });
     for (const s of this.sparkles) rect(s.x, s.y, 4, 4, s.color);
-    const heroState = this.run.finished
-      ? 'victory'
-      : this.systems?.climbing
-        ? 'climb'
-        : this.systems?.swimming
-          ? 'swim'
-          : p.invuln > 0
-            ? 'hurt'
-            : p.vy < -20
-              ? 'jump'
-              : !p.grounded && p.vy > 20
-                ? 'fall'
-                : Math.abs(p.vx) > 20
-                  ? 'walk'
-                  : 'idle';
+    const heroState =
+      this.run.finished ||
+      (this.level.mechanic === 'lollipop-gun' && this.run.claimed.has('teckelbaas'))
+        ? 'victory'
+        : this.systems?.climbing
+          ? 'climb'
+          : this.systems?.swimming
+            ? 'swim'
+            : p.invuln > 0
+              ? 'hurt'
+              : p.vy < -20
+                ? 'jump'
+                : !p.grounded && p.vy > 20
+                  ? 'fall'
+                  : Math.abs(p.vx) > 20
+                    ? 'walk'
+                    : 'idle';
     const h = this.level.character.hitbox;
     const heroDrawn = this.assetRenderer?.draw(
       'player',

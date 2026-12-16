@@ -1,3 +1,4 @@
+import { lollipopGun } from './lollipop-gun';
 import { shoeboxShake } from './shoebox-shake';
 import type { Player } from '../entities/player';
 import type { Controls, WorldObject } from './world-types';
@@ -14,15 +15,18 @@ type Context = {
   say: (text: string) => void;
   shake?: (seconds: number) => void;
   music?: (tense: boolean) => void;
+  shoot?: (target: string) => boolean;
+  play?: (effect: string) => void;
   cleanup: (callback: () => void) => void;
 };
 type Mechanic = {
   update?: (dt: number, p: Player) => void;
   event?: (event: MechanicEvent) => void;
 };
-type Factory = (context: Context) => Mechanic;
+export type MechanicFactory = (context: Context) => Mechanic;
 
 export const mechanics = {
+  'lollipop-gun': lollipopGun,
   'shoebox-shake': shoeboxShake,
   wind: () => {
     let elapsed = 0;
@@ -33,14 +37,14 @@ export const mechanics = {
       },
     };
   },
-} satisfies Record<string, Factory>;
+} satisfies Record<string, MechanicFactory>;
 
 export class MechanicSession {
   private instance?: Mechanic;
   private cleanups: (() => void)[] = [];
   private disposed = false;
   constructor(
-    factory: Factory,
+    factory: MechanicFactory,
     context: Omit<Context, 'cleanup'>,
     private report: (error: unknown) => void,
   ) {

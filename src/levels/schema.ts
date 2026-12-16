@@ -140,7 +140,7 @@ const levelDataSchema = z.object({
   }),
   spawn: z.object(pos),
   targetTime: z.number().min(10).max(600),
-  mechanic: z.enum(['wind', 'shoebox-shake']).optional(),
+  mechanic: z.enum(['wind', 'shoebox-shake', 'lollipop-gun']).optional(),
   instructions: z.string().optional(),
   goals: z.array(goalSchema).max(16).optional(),
   events: z.array(eventSchema).max(32).optional(),

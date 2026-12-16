@@ -1,0 +1,1956 @@
+{
+  "id": "pink-paradise",
+  "version": 1,
+  "name": "Pink Paradise",
+  "difficulty": "Medium",
+  "tutorial": false,
+  "makers": [
+    {
+      "name": "Hayden",
+      "avatar": "#ffe49b"
+    },
+    {
+      "name": "Jenthe",
+      "avatar": "#6c8456"
+    }
+  ],
+  "story": "Koning Teckel heeft Cupcakes hoorn gestolen! Hayden en Jenthe rijden samen op Cupcake door Pink Paradise. Verzamel drie magische lollies en win de hoorn terug.",
+  "goal": "Verzamel drie lollies en raak Koning Teckel drie keer.",
+  "instructions": "← → lopen · Spatie springen · ↑ schiet in het eindgebied. Verzamel eerst alle drie de lollies. Een misser kost geen lolly.",
+  "palette": {
+    "sky": "#ffaacc",
+    "far": "#ffdbeb",
+    "near": "#c47eb2",
+    "ground": "#cb5798",
+    "accent": "#fff19a"
+  },
+  "character": {
+    "name": "Cupcake met Hayden en Jenthe",
+    "color": "#fff8ec",
+    "hitbox": {
+      "width": 36,
+      "height": 38
+    },
+    "visual": {
+      "asset": "cupcake",
+      "fit": "native",
+      "offsetX": -13,
+      "offsetY": -13,
+      "animations": {
+        "walk": {
+          "frames": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "fps": 10
+        },
+        "jump": {
+          "frames": [
+            1
+          ]
+        },
+        "fall": {
+          "frames": [
+            0
+          ]
+        },
+        "victory": {
+          "frames": [
+            4,
+            5
+          ],
+          "fps": 5
+        }
+      }
+    }
+  },
+  "world": {
+    "width": 8320,
+    "height": 540
+  },
+  "spawn": {
+    "x": 82,
+    "y": 414
+  },
+  "targetTime": 43,
+  "mechanic": "lollipop-gun",
+  "music": {
+    "tempo": 144,
+    "notes": [
+      72,
+      76,
+      79,
+      84,
+      81,
+      79,
+      76,
+      74,
+      72,
+      76,
+      81,
+      84,
+      79,
+      77,
+      74,
+      79
+    ]
+  },
+  "goals": [
+    {
+      "condition": {
+        "type": "items",
+        "ids": [
+          "lolly-1",
+          "lolly-2",
+          "lolly-3"
+        ]
+      },
+      "label": "Lollies"
+    },
+    {
+      "condition": {
+        "type": "enemies",
+        "ids": [
+          "teckelbaas"
+        ]
+      },
+      "label": "Koning Teckel"
+    }
+  ],
+  "styles": {
+    "playerProjectile": {
+      "asset": "lolly"
+    },
+    "projectile": {
+      "asset": "heart"
+    }
+  },
+  "background": {
+    "layers": [
+      {
+        "id": "rose-sky",
+        "visual": {
+          "asset": "sky"
+        },
+        "width": 960,
+        "height": 540,
+        "parallax": 0.12
+      },
+      {
+        "id": "cotton-mountains",
+        "visual": {
+          "asset": "mountains"
+        },
+        "width": 960,
+        "height": 540,
+        "parallax": 0.37
+      }
+    ]
+  },
+  "presentation": {
+    "card": "cover",
+    "story": "cover",
+    "completion": "victory"
+  },
+  "assets": {
+    "cupcake": {
+      "type": "sheet",
+      "src": "assets/pink-paradise/cupcake.png",
+      "frameWidth": 64,
+      "frameHeight": 52,
+      "frameCount": 6
+    },
+    "teckel": {
+      "type": "sheet",
+      "src": "assets/pink-paradise/teckel.png",
+      "frameWidth": 60,
+      "frameHeight": 28,
+      "frameCount": 2
+    },
+    "boss": {
+      "type": "sheet",
+      "src": "assets/pink-paradise/boss.png",
+      "frameWidth": 60,
+      "frameHeight": 38,
+      "frameCount": 2
+    },
+    "lolly": {
+      "type": "image",
+      "src": "assets/pink-paradise/lolly.png"
+    },
+    "star": {
+      "type": "sheet",
+      "src": "assets/pink-paradise/star.png",
+      "frameWidth": 24,
+      "frameHeight": 24,
+      "frameCount": 2
+    },
+    "heart": {
+      "type": "image",
+      "src": "assets/pink-paradise/heart.png"
+    },
+    "checkpoint": {
+      "type": "sheet",
+      "src": "assets/pink-paradise/checkpoint.png",
+      "frameWidth": 112,
+      "frameHeight": 80,
+      "frameCount": 2
+    },
+    "cloud": {
+      "type": "image",
+      "src": "assets/pink-paradise/cloud.png"
+    },
+    "mallow": {
+      "type": "image",
+      "src": "assets/pink-paradise/mallow.png"
+    },
+    "bridge": {
+      "type": "image",
+      "src": "assets/pink-paradise/bridge.png"
+    },
+    "tree": {
+      "type": "sheet",
+      "src": "assets/pink-paradise/tree.png",
+      "frameWidth": 64,
+      "frameHeight": 100,
+      "frameCount": 2
+    },
+    "sky": {
+      "type": "image",
+      "src": "assets/pink-paradise/sky.png"
+    },
+    "mountains": {
+      "type": "image",
+      "src": "assets/pink-paradise/mountains.png"
+    },
+    "cover": {
+      "type": "image",
+      "src": "assets/pink-paradise/cover.png"
+    },
+    "victory": {
+      "type": "image",
+      "src": "assets/pink-paradise/victory.png"
+    },
+    "pickup": {
+      "type": "audio",
+      "src": "assets/pink-paradise/pickup.wav"
+    },
+    "shot": {
+      "type": "audio",
+      "src": "assets/pink-paradise/shot.wav"
+    },
+    "horn": {
+      "type": "audio",
+      "src": "assets/pink-paradise/horn.wav"
+    }
+  },
+  "objects": [
+    {
+      "id": "shelf-0",
+      "kind": "ground",
+      "x": 0,
+      "y": 452,
+      "w": 990,
+      "h": 66,
+      "visual": {
+        "asset": "mallow",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "crumble-0",
+      "kind": "collapsePlatform",
+      "x": 1010,
+      "y": 414,
+      "w": 64,
+      "h": 22,
+      "collapse": {
+        "delay": 0.42,
+        "returnAfter": 2
+      },
+      "visual": {
+        "asset": "cloud"
+      }
+    },
+    {
+      "id": "shelf-1",
+      "kind": "ground",
+      "x": 1125,
+      "y": 452,
+      "w": 675,
+      "h": 66,
+      "visual": {
+        "asset": "mallow",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "crumble-1",
+      "kind": "collapsePlatform",
+      "x": 1820,
+      "y": 414,
+      "w": 64,
+      "h": 22,
+      "collapse": {
+        "delay": 0.42,
+        "returnAfter": 2
+      },
+      "visual": {
+        "asset": "cloud"
+      }
+    },
+    {
+      "id": "shelf-2",
+      "kind": "ground",
+      "x": 1935,
+      "y": 452,
+      "w": 1085,
+      "h": 66,
+      "visual": {
+        "asset": "mallow",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "crumble-2",
+      "kind": "collapsePlatform",
+      "x": 3040,
+      "y": 414,
+      "w": 64,
+      "h": 22,
+      "collapse": {
+        "delay": 0.42,
+        "returnAfter": 2
+      },
+      "visual": {
+        "asset": "cloud"
+      }
+    },
+    {
+      "id": "shelf-3",
+      "kind": "ground",
+      "x": 3155,
+      "y": 452,
+      "w": 1395,
+      "h": 66,
+      "visual": {
+        "asset": "mallow",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "crumble-3",
+      "kind": "collapsePlatform",
+      "x": 4570,
+      "y": 414,
+      "w": 64,
+      "h": 22,
+      "collapse": {
+        "delay": 0.42,
+        "returnAfter": 2
+      },
+      "visual": {
+        "asset": "cloud"
+      }
+    },
+    {
+      "id": "shelf-4",
+      "kind": "ground",
+      "x": 4685,
+      "y": 452,
+      "w": 535,
+      "h": 66,
+      "visual": {
+        "asset": "mallow",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "crumble-4",
+      "kind": "collapsePlatform",
+      "x": 5240,
+      "y": 414,
+      "w": 64,
+      "h": 22,
+      "collapse": {
+        "delay": 0.42,
+        "returnAfter": 2
+      },
+      "visual": {
+        "asset": "cloud"
+      }
+    },
+    {
+      "id": "shelf-5",
+      "kind": "ground",
+      "x": 5355,
+      "y": 452,
+      "w": 1075,
+      "h": 66,
+      "visual": {
+        "asset": "mallow",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "crumble-5",
+      "kind": "collapsePlatform",
+      "x": 6450,
+      "y": 414,
+      "w": 64,
+      "h": 22,
+      "collapse": {
+        "delay": 0.42,
+        "returnAfter": 2
+      },
+      "visual": {
+        "asset": "cloud"
+      }
+    },
+    {
+      "id": "approach",
+      "kind": "ground",
+      "x": 6565,
+      "y": 452,
+      "w": 765,
+      "h": 66,
+      "visual": {
+        "asset": "mallow",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "rainbow-bridge",
+      "kind": "ground",
+      "x": 7330,
+      "y": 452,
+      "w": 990,
+      "h": 66,
+      "visual": {
+        "asset": "bridge",
+        "mode": "tile"
+      }
+    },
+    {
+      "id": "teckel-1",
+      "kind": "enemy",
+      "x": 610,
+      "y": 418,
+      "w": 67,
+      "h": 34,
+      "visual": {
+        "asset": "teckel",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 4
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 8
+          }
+        }
+      },
+      "enemy": {
+        "name": "Teckel",
+        "behavior": {
+          "move": "patrol",
+          "speed": 43,
+          "range": 42
+        }
+      }
+    },
+    {
+      "id": "teckel-2",
+      "kind": "enemy",
+      "x": 775,
+      "y": 418,
+      "w": 67,
+      "h": 34,
+      "visual": {
+        "asset": "teckel",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 4
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 8
+          }
+        }
+      },
+      "enemy": {
+        "name": "Teckel",
+        "behavior": {
+          "move": "patrol",
+          "speed": 43,
+          "range": 42
+        }
+      }
+    },
+    {
+      "id": "teckel-3",
+      "kind": "enemy",
+      "x": 2040,
+      "y": 418,
+      "w": 67,
+      "h": 34,
+      "visual": {
+        "asset": "teckel",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 4
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 8
+          }
+        }
+      },
+      "enemy": {
+        "name": "Teckel",
+        "behavior": {
+          "move": "patrol",
+          "speed": 43,
+          "range": 42
+        }
+      }
+    },
+    {
+      "id": "teckel-4",
+      "kind": "enemy",
+      "x": 2230,
+      "y": 418,
+      "w": 67,
+      "h": 34,
+      "visual": {
+        "asset": "teckel",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 4
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 8
+          }
+        }
+      },
+      "enemy": {
+        "name": "Teckel",
+        "behavior": {
+          "move": "patrol",
+          "speed": 43,
+          "range": 42
+        }
+      }
+    },
+    {
+      "id": "teckel-5",
+      "kind": "enemy",
+      "x": 2440,
+      "y": 418,
+      "w": 67,
+      "h": 34,
+      "visual": {
+        "asset": "teckel",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 4
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 8
+          }
+        }
+      },
+      "enemy": {
+        "name": "Teckel",
+        "behavior": {
+          "move": "patrol",
+          "speed": 43,
+          "range": 42
+        }
+      }
+    },
+    {
+      "id": "lolly-stand-0",
+      "kind": "platform",
+      "x": 2770,
+      "y": 382,
+      "w": 135,
+      "h": 22,
+      "visual": {
+        "asset": "mallow"
+      }
+    },
+    {
+      "id": "lolly-1",
+      "kind": "bonus",
+      "x": 2803,
+      "y": 350,
+      "w": 28,
+      "h": 32,
+      "visual": {
+        "asset": "lolly"
+      }
+    },
+    {
+      "id": "lolly-stand-1",
+      "kind": "platform",
+      "x": 3840,
+      "y": 382,
+      "w": 135,
+      "h": 22,
+      "visual": {
+        "asset": "mallow"
+      }
+    },
+    {
+      "id": "lolly-2",
+      "kind": "bonus",
+      "x": 3873,
+      "y": 350,
+      "w": 28,
+      "h": 32,
+      "visual": {
+        "asset": "lolly"
+      }
+    },
+    {
+      "id": "lolly-stand-2",
+      "kind": "platform",
+      "x": 5690,
+      "y": 382,
+      "w": 135,
+      "h": 22,
+      "visual": {
+        "asset": "mallow"
+      }
+    },
+    {
+      "id": "lolly-3",
+      "kind": "bonus",
+      "x": 5723,
+      "y": 350,
+      "w": 28,
+      "h": 32,
+      "visual": {
+        "asset": "lolly"
+      }
+    },
+    {
+      "id": "lolly-tree-0",
+      "kind": "decoration",
+      "x": 150,
+      "y": 297,
+      "w": 86,
+      "h": 149,
+      "visual": {
+        "asset": "tree",
+        "frame": 0,
+        "depth": -10
+      }
+    },
+    {
+      "id": "floating-heart-0",
+      "kind": "decoration",
+      "x": 254,
+      "y": 220,
+      "w": 22,
+      "h": 19,
+      "visual": {
+        "asset": "heart"
+      },
+      "motion": {
+        "axis": "y",
+        "distance": 12,
+        "period": 3
+      }
+    },
+    {
+      "id": "sparkle-0",
+      "kind": "decoration",
+      "x": 302,
+      "y": 154,
+      "w": 18,
+      "h": 18,
+      "visual": {
+        "asset": "star",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 4
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 8
+          }
+        }
+      }
+    },
+    {
+      "id": "coin-0",
+      "kind": "coin",
+      "x": 192,
+      "y": 424,
+      "w": 20,
+      "h": 20,
+      "visual": {
+        "asset": "star"
+      }
+    },
+    {
+      "id": "lolly-tree-1",
+      "kind": "decoration",
+      "x": 620,
+      "y": 297,
+      "w": 86,
+      "h": 149,
+      "visual": {
+        "asset": "tree",
+        "frame": 1,
+        "depth": -10
+      }
+    },
+    {
+      "id": "floating-heart-1",
+      "kind": "decoration",
+      "x": 724,
+      "y": 250,
+      "w": 22,
+      "h": 19,
+      "visual": {
+        "asset": "heart"
+      },
+      "motion": {
+        "axis": "y",
+        "distance": 12,
+        "period": 4
+      }
+    },
+    {
+      "id": "sparkle-1",
+      "kind": "decoration",
+      "x": 772,
+      "y": 187,
+      "w": 18,
+      "h": 18,
+      "visual": {
+        "asset": "star",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 4
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 8
+          }
+        }
+      }
+    },
+    {
+      "id": "coin-1",
+      "kind": "coin",
+      "x": 662,
+      "y": 424,
+      "w": 20,
+      "h": 20,
+      "visual": {
+        "asset": "star"
+      }
+    },
+    {
+      "id": "lolly-tree-2",
+      "kind": "decoration",
+      "x": 1090,
+      "y": 297,
+      "w": 86,
+      "h": 149,
+      "visual": {
+        "asset": "tree",
+        "frame": 0,
+        "depth": -10
+      }
+    },
+    {
+      "id": "floating-heart-2",
+      "kind": "decoration",
+      "x": 1194,
+      "y": 280,
+      "w": 22,
+      "h": 19,
+      "visual": {
+        "asset": "heart"
+      },
+      "motion": {
+        "axis": "y",
+        "distance": 12,
+        "period": 5
+      }
+    },
+    {
+      "id": "sparkle-2",
+      "kind": "decoration",
+      "x": 1242,
+      "y": 220,
+      "w": 18,
+      "h": 18,
+      "visual": {
+        "asset": "star",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 4
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 8
+          }
+        }
+      }
+    },
+    {
+      "id": "coin-2",
+      "kind": "coin",
+      "x": 1132,
+      "y": 424,
+      "w": 20,
+      "h": 20,
+      "visual": {
+        "asset": "star"
+      }
+    },
+    {
+      "id": "lolly-tree-3",
+      "kind": "decoration",
+      "x": 1560,
+      "y": 297,
+      "w": 86,
+      "h": 149,
+      "visual": {
+        "asset": "tree",
+        "frame": 1,
+        "depth": -10
+      }
+    },
+    {
+      "id": "floating-heart-3",
+      "kind": "decoration",
+      "x": 1664,
+      "y": 220,
+      "w": 22,
+      "h": 19,
+      "visual": {
+        "asset": "heart"
+      },
+      "motion": {
+        "axis": "y",
+        "distance": 12,
+        "period": 3
+      }
+    },
+    {
+      "id": "sparkle-3",
+      "kind": "decoration",
+      "x": 1712,
+      "y": 154,
+      "w": 18,
+      "h": 18,
+      "visual": {
+        "asset": "star",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 4
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 8
+          }
+        }
+      }
+    },
+    {
+      "id": "coin-3",
+      "kind": "coin",
+      "x": 1602,
+      "y": 424,
+      "w": 20,
+      "h": 20,
+      "visual": {
+        "asset": "star"
+      }
+    },
+    {
+      "id": "lolly-tree-4",
+      "kind": "decoration",
+      "x": 2030,
+      "y": 297,
+      "w": 86,
+      "h": 149,
+      "visual": {
+        "asset": "tree",
+        "frame": 0,
+        "depth": -10
+      }
+    },
+    {
+      "id": "floating-heart-4",
+      "kind": "decoration",
+      "x": 2134,
+      "y": 250,
+      "w": 22,
+      "h": 19,
+      "visual": {
+        "asset": "heart"
+      },
+      "motion": {
+        "axis": "y",
+        "distance": 12,
+        "period": 4
+      }
+    },
+    {
+      "id": "sparkle-4",
+      "kind": "decoration",
+      "x": 2182,
+      "y": 187,
+      "w": 18,
+      "h": 18,
+      "visual": {
+        "asset": "star",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 4
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 8
+          }
+        }
+      }
+    },
+    {
+      "id": "coin-4",
+      "kind": "coin",
+      "x": 2072,
+      "y": 424,
+      "w": 20,
+      "h": 20,
+      "visual": {
+        "asset": "star"
+      }
+    },
+    {
+      "id": "lolly-tree-5",
+      "kind": "decoration",
+      "x": 2500,
+      "y": 297,
+      "w": 86,
+      "h": 149,
+      "visual": {
+        "asset": "tree",
+        "frame": 1,
+        "depth": -10
+      }
+    },
+    {
+      "id": "floating-heart-5",
+      "kind": "decoration",
+      "x": 2604,
+      "y": 280,
+      "w": 22,
+      "h": 19,
+      "visual": {
+        "asset": "heart"
+      },
+      "motion": {
+        "axis": "y",
+        "distance": 12,
+        "period": 5
+      }
+    },
+    {
+      "id": "sparkle-5",
+      "kind": "decoration",
+      "x": 2652,
+      "y": 220,
+      "w": 18,
+      "h": 18,
+      "visual": {
+        "asset": "star",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 4
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 8
+          }
+        }
+      }
+    },
+    {
+      "id": "coin-5",
+      "kind": "coin",
+      "x": 2542,
+      "y": 424,
+      "w": 20,
+      "h": 20,
+      "visual": {
+        "asset": "star"
+      }
+    },
+    {
+      "id": "lolly-tree-6",
+      "kind": "decoration",
+      "x": 2970,
+      "y": 297,
+      "w": 86,
+      "h": 149,
+      "visual": {
+        "asset": "tree",
+        "frame": 0,
+        "depth": -10
+      }
+    },
+    {
+      "id": "floating-heart-6",
+      "kind": "decoration",
+      "x": 3074,
+      "y": 220,
+      "w": 22,
+      "h": 19,
+      "visual": {
+        "asset": "heart"
+      },
+      "motion": {
+        "axis": "y",
+        "distance": 12,
+        "period": 3
+      }
+    },
+    {
+      "id": "sparkle-6",
+      "kind": "decoration",
+      "x": 3122,
+      "y": 154,
+      "w": 18,
+      "h": 18,
+      "visual": {
+        "asset": "star",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 4
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 8
+          }
+        }
+      }
+    },
+    {
+      "id": "coin-6",
+      "kind": "coin",
+      "x": 3012,
+      "y": 424,
+      "w": 20,
+      "h": 20,
+      "visual": {
+        "asset": "star"
+      }
+    },
+    {
+      "id": "lolly-tree-7",
+      "kind": "decoration",
+      "x": 3440,
+      "y": 297,
+      "w": 86,
+      "h": 149,
+      "visual": {
+        "asset": "tree",
+        "frame": 1,
+        "depth": -10
+      }
+    },
+    {
+      "id": "floating-heart-7",
+      "kind": "decoration",
+      "x": 3544,
+      "y": 250,
+      "w": 22,
+      "h": 19,
+      "visual": {
+        "asset": "heart"
+      },
+      "motion": {
+        "axis": "y",
+        "distance": 12,
+        "period": 4
+      }
+    },
+    {
+      "id": "sparkle-7",
+      "kind": "decoration",
+      "x": 3592,
+      "y": 187,
+      "w": 18,
+      "h": 18,
+      "visual": {
+        "asset": "star",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 4
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 8
+          }
+        }
+      }
+    },
+    {
+      "id": "coin-7",
+      "kind": "coin",
+      "x": 3482,
+      "y": 424,
+      "w": 20,
+      "h": 20,
+      "visual": {
+        "asset": "star"
+      }
+    },
+    {
+      "id": "lolly-tree-8",
+      "kind": "decoration",
+      "x": 3910,
+      "y": 297,
+      "w": 86,
+      "h": 149,
+      "visual": {
+        "asset": "tree",
+        "frame": 0,
+        "depth": -10
+      }
+    },
+    {
+      "id": "floating-heart-8",
+      "kind": "decoration",
+      "x": 4014,
+      "y": 280,
+      "w": 22,
+      "h": 19,
+      "visual": {
+        "asset": "heart"
+      },
+      "motion": {
+        "axis": "y",
+        "distance": 12,
+        "period": 5
+      }
+    },
+    {
+      "id": "sparkle-8",
+      "kind": "decoration",
+      "x": 4062,
+      "y": 220,
+      "w": 18,
+      "h": 18,
+      "visual": {
+        "asset": "star",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 4
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 8
+          }
+        }
+      }
+    },
+    {
+      "id": "coin-8",
+      "kind": "coin",
+      "x": 3952,
+      "y": 424,
+      "w": 20,
+      "h": 20,
+      "visual": {
+        "asset": "star"
+      }
+    },
+    {
+      "id": "lolly-tree-9",
+      "kind": "decoration",
+      "x": 4380,
+      "y": 297,
+      "w": 86,
+      "h": 149,
+      "visual": {
+        "asset": "tree",
+        "frame": 1,
+        "depth": -10
+      }
+    },
+    {
+      "id": "floating-heart-9",
+      "kind": "decoration",
+      "x": 4484,
+      "y": 220,
+      "w": 22,
+      "h": 19,
+      "visual": {
+        "asset": "heart"
+      },
+      "motion": {
+        "axis": "y",
+        "distance": 12,
+        "period": 3
+      }
+    },
+    {
+      "id": "sparkle-9",
+      "kind": "decoration",
+      "x": 4532,
+      "y": 154,
+      "w": 18,
+      "h": 18,
+      "visual": {
+        "asset": "star",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 4
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 8
+          }
+        }
+      }
+    },
+    {
+      "id": "coin-9",
+      "kind": "coin",
+      "x": 4422,
+      "y": 424,
+      "w": 20,
+      "h": 20,
+      "visual": {
+        "asset": "star"
+      }
+    },
+    {
+      "id": "lolly-tree-10",
+      "kind": "decoration",
+      "x": 4850,
+      "y": 297,
+      "w": 86,
+      "h": 149,
+      "visual": {
+        "asset": "tree",
+        "frame": 0,
+        "depth": -10
+      }
+    },
+    {
+      "id": "floating-heart-10",
+      "kind": "decoration",
+      "x": 4954,
+      "y": 250,
+      "w": 22,
+      "h": 19,
+      "visual": {
+        "asset": "heart"
+      },
+      "motion": {
+        "axis": "y",
+        "distance": 12,
+        "period": 4
+      }
+    },
+    {
+      "id": "sparkle-10",
+      "kind": "decoration",
+      "x": 5002,
+      "y": 187,
+      "w": 18,
+      "h": 18,
+      "visual": {
+        "asset": "star",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 4
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 8
+          }
+        }
+      }
+    },
+    {
+      "id": "coin-10",
+      "kind": "coin",
+      "x": 4892,
+      "y": 424,
+      "w": 20,
+      "h": 20,
+      "visual": {
+        "asset": "star"
+      }
+    },
+    {
+      "id": "lolly-tree-11",
+      "kind": "decoration",
+      "x": 5320,
+      "y": 297,
+      "w": 86,
+      "h": 149,
+      "visual": {
+        "asset": "tree",
+        "frame": 1,
+        "depth": -10
+      }
+    },
+    {
+      "id": "floating-heart-11",
+      "kind": "decoration",
+      "x": 5424,
+      "y": 280,
+      "w": 22,
+      "h": 19,
+      "visual": {
+        "asset": "heart"
+      },
+      "motion": {
+        "axis": "y",
+        "distance": 12,
+        "period": 5
+      }
+    },
+    {
+      "id": "sparkle-11",
+      "kind": "decoration",
+      "x": 5472,
+      "y": 220,
+      "w": 18,
+      "h": 18,
+      "visual": {
+        "asset": "star",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 4
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 8
+          }
+        }
+      }
+    },
+    {
+      "id": "coin-11",
+      "kind": "coin",
+      "x": 5362,
+      "y": 424,
+      "w": 20,
+      "h": 20,
+      "visual": {
+        "asset": "star"
+      }
+    },
+    {
+      "id": "lolly-tree-12",
+      "kind": "decoration",
+      "x": 5790,
+      "y": 297,
+      "w": 86,
+      "h": 149,
+      "visual": {
+        "asset": "tree",
+        "frame": 0,
+        "depth": -10
+      }
+    },
+    {
+      "id": "floating-heart-12",
+      "kind": "decoration",
+      "x": 5894,
+      "y": 220,
+      "w": 22,
+      "h": 19,
+      "visual": {
+        "asset": "heart"
+      },
+      "motion": {
+        "axis": "y",
+        "distance": 12,
+        "period": 3
+      }
+    },
+    {
+      "id": "sparkle-12",
+      "kind": "decoration",
+      "x": 5942,
+      "y": 154,
+      "w": 18,
+      "h": 18,
+      "visual": {
+        "asset": "star",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 4
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 8
+          }
+        }
+      }
+    },
+    {
+      "id": "coin-12",
+      "kind": "coin",
+      "x": 5832,
+      "y": 424,
+      "w": 20,
+      "h": 20,
+      "visual": {
+        "asset": "star"
+      }
+    },
+    {
+      "id": "lolly-tree-13",
+      "kind": "decoration",
+      "x": 6260,
+      "y": 297,
+      "w": 86,
+      "h": 149,
+      "visual": {
+        "asset": "tree",
+        "frame": 1,
+        "depth": -10
+      }
+    },
+    {
+      "id": "floating-heart-13",
+      "kind": "decoration",
+      "x": 6364,
+      "y": 250,
+      "w": 22,
+      "h": 19,
+      "visual": {
+        "asset": "heart"
+      },
+      "motion": {
+        "axis": "y",
+        "distance": 12,
+        "period": 4
+      }
+    },
+    {
+      "id": "sparkle-13",
+      "kind": "decoration",
+      "x": 6412,
+      "y": 187,
+      "w": 18,
+      "h": 18,
+      "visual": {
+        "asset": "star",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 4
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 8
+          }
+        }
+      }
+    },
+    {
+      "id": "coin-13",
+      "kind": "coin",
+      "x": 6302,
+      "y": 424,
+      "w": 20,
+      "h": 20,
+      "visual": {
+        "asset": "star"
+      }
+    },
+    {
+      "id": "lolly-tree-14",
+      "kind": "decoration",
+      "x": 6730,
+      "y": 297,
+      "w": 86,
+      "h": 149,
+      "visual": {
+        "asset": "tree",
+        "frame": 0,
+        "depth": -10
+      }
+    },
+    {
+      "id": "floating-heart-14",
+      "kind": "decoration",
+      "x": 6834,
+      "y": 280,
+      "w": 22,
+      "h": 19,
+      "visual": {
+        "asset": "heart"
+      },
+      "motion": {
+        "axis": "y",
+        "distance": 12,
+        "period": 5
+      }
+    },
+    {
+      "id": "sparkle-14",
+      "kind": "decoration",
+      "x": 6882,
+      "y": 220,
+      "w": 18,
+      "h": 18,
+      "visual": {
+        "asset": "star",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 4
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 8
+          }
+        }
+      }
+    },
+    {
+      "id": "coin-14",
+      "kind": "coin",
+      "x": 6772,
+      "y": 424,
+      "w": 20,
+      "h": 20,
+      "visual": {
+        "asset": "star"
+      }
+    },
+    {
+      "id": "lolly-tree-15",
+      "kind": "decoration",
+      "x": 7200,
+      "y": 297,
+      "w": 86,
+      "h": 149,
+      "visual": {
+        "asset": "tree",
+        "frame": 1,
+        "depth": -10
+      }
+    },
+    {
+      "id": "floating-heart-15",
+      "kind": "decoration",
+      "x": 7304,
+      "y": 220,
+      "w": 22,
+      "h": 19,
+      "visual": {
+        "asset": "heart"
+      },
+      "motion": {
+        "axis": "y",
+        "distance": 12,
+        "period": 3
+      }
+    },
+    {
+      "id": "sparkle-15",
+      "kind": "decoration",
+      "x": 7352,
+      "y": 154,
+      "w": 18,
+      "h": 18,
+      "visual": {
+        "asset": "star",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 4
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 8
+          }
+        }
+      }
+    },
+    {
+      "id": "coin-15",
+      "kind": "coin",
+      "x": 7242,
+      "y": 424,
+      "w": 20,
+      "h": 20,
+      "visual": {
+        "asset": "star"
+      }
+    },
+    {
+      "id": "lolly-tree-16",
+      "kind": "decoration",
+      "x": 7670,
+      "y": 297,
+      "w": 86,
+      "h": 149,
+      "visual": {
+        "asset": "tree",
+        "frame": 0,
+        "depth": -10
+      }
+    },
+    {
+      "id": "floating-heart-16",
+      "kind": "decoration",
+      "x": 7774,
+      "y": 250,
+      "w": 22,
+      "h": 19,
+      "visual": {
+        "asset": "heart"
+      },
+      "motion": {
+        "axis": "y",
+        "distance": 12,
+        "period": 4
+      }
+    },
+    {
+      "id": "sparkle-16",
+      "kind": "decoration",
+      "x": 7822,
+      "y": 187,
+      "w": 18,
+      "h": 18,
+      "visual": {
+        "asset": "star",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 4
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 8
+          }
+        }
+      }
+    },
+    {
+      "id": "coin-16",
+      "kind": "coin",
+      "x": 7712,
+      "y": 424,
+      "w": 20,
+      "h": 20,
+      "visual": {
+        "asset": "star"
+      }
+    },
+    {
+      "id": "rainbow-checkpoint",
+      "kind": "checkpoint",
+      "x": 4120,
+      "y": 341,
+      "w": 155,
+      "h": 111,
+      "visual": {
+        "asset": "checkpoint",
+        "animations": {
+          "active": {
+            "frames": [
+              1
+            ]
+          }
+        }
+      },
+      "respawn": {
+        "x": 4165,
+        "y": 414
+      }
+    },
+    {
+      "id": "bonus-platform",
+      "kind": "platform",
+      "x": 4890,
+      "y": 375,
+      "w": 110,
+      "h": 22,
+      "visual": {
+        "asset": "cloud"
+      }
+    },
+    {
+      "id": "bonus-star",
+      "kind": "secret",
+      "x": 4948,
+      "y": 344,
+      "w": 24,
+      "h": 24,
+      "visual": {
+        "asset": "star"
+      },
+      "text": "Verborgen gouden ster! +500"
+    },
+    {
+      "id": "approach-cloud",
+      "kind": "platform",
+      "x": 6860,
+      "y": 380,
+      "w": 110,
+      "h": 22,
+      "visual": {
+        "asset": "cloud"
+      }
+    },
+    {
+      "id": "gun-guide",
+      "kind": "decoration",
+      "x": 7355,
+      "y": 327,
+      "w": 32,
+      "h": 37,
+      "visual": {
+        "asset": "lolly"
+      },
+      "text": "Richt naar de teckelbaas en druk ↑ om een lolly af te vuren."
+    },
+    {
+      "id": "teckelbaas",
+      "kind": "enemy",
+      "x": 7740,
+      "y": 353,
+      "w": 158,
+      "h": 99,
+      "visual": {
+        "asset": "boss",
+        "animations": {
+          "idle": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 4
+          },
+          "walk": {
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 8
+          }
+        }
+      },
+      "enemy": {
+        "name": "Koning Teckel",
+        "boss": true,
+        "hp": 3,
+        "hitDelay": 0.25,
+        "accepts": [
+          "throw"
+        ],
+        "intro": "Koning Teckel bewaakt Cupcakes hoorn. Richt en schiet met ↑!",
+        "behavior": {
+          "move": "stand",
+          "speed": 0,
+          "detect": 340,
+          "interval": 2.4,
+          "shoot": {
+            "speed": 145,
+            "direction": "horizontal"
+          }
+        },
+        "defeated": [
+          {
+            "type": "message",
+            "text": "Cupcake heeft haar hoorn terug! Ga over de regenboog naar de finish."
+          }
+        ]
+      }
+    },
+    {
+      "id": "escaped",
+      "kind": "finish",
+      "x": 8160,
+      "y": 373,
+      "w": 60,
+      "h": 79,
+      "visual": {
+        "asset": "checkpoint"
+      }
+    }
+  ],
+  "audio": {
+    "effects": {
+      "lolly": "pickup",
+      "lolly-shot": "shot",
+      "horn": "horn"
+    }
+  }
+}
